@@ -12,6 +12,12 @@
 ### My R36S user manual (by Clitch77)
 > * https://1drv.ms/b/s!AiGazFXK2fBDk5l5n_7EKV8BMcrauQ
 
+
+
+
+### [SPANISH] Guia Definitiva De La Consola R36S
+> * https://docs.google.com/spreadsheets/d/1mtbLHeXZSgZ106EWqmR8cDZwB91QlSoBOc-2PkMOqPQ/edit?gid=1327482650#gid=1327482650
+
 ***
 
 # **Video Guides - Tutorials - How-To's**
