@@ -1,0 +1,11 @@
+## RetroArch Starter Guide (Core options, RetroAchievements, Cheats,...)
+* https://retrogamecorps.com/2022/02/28/retroarch-starter-guide/
+
+## Handheld Screen Settings (Overlays, Shaders, Colorization,...)
+* https://retrogamecorps.com/2021/01/28/guide-handheld-screen-settings-for-rg351-devices/
+
+## RetroArch NetPlay on Handheld Devices 
+* https://retrogamecorps.com/2021/01/12/guide-retroarch-netplay-on-handheld-devices/
+
+## Official RetroArch / Libretro Documentation
+* https://docs.libretro.com/
