@@ -50,7 +50,7 @@ The most recommended Firmwares are ArkOS and AmberELEC.
 > * https://www.lakka.tv/doc/Home/
 
 ***
-## Xorg / Xfce Desktop Environment on the R36S
+## Xorg / XFCE, LXDE and LXQT Desktop Environment on the R36S
 > ### Download
 > * https://github.com/OkJacket2022/R36S-Xorg/releases
 > ### Wiki / Documentation / FAQ / How-To
