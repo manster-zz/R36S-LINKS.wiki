@@ -1,0 +1,14 @@
+##  Handhelds Google Spreadsheet
+* https://docs.google.com/spreadsheets/d/1irg60f9qsZOkhp0cwOU7Cy4rJQeyusEUzTNQzhoTYTU/edit?gid=0#gid=0
+
+## Joey's Retro Handhelds List
+* https://joeysretrohandhelds.com/handheld-list/
+
+## Best price for each Handhelds Spreadsheet
+* https://docs.google.com/spreadsheets/d/1-3yJqvvcqd1hzTdHzBrL-mhuw0i6Aw6vXLq51sEGnhA/edit?gid=0#gid=0
+
+## Console to Screen Comparison Tool
+* https://shauninman.com/utils/screens/
+
+## Retrosizer - Compare and explore handheld gaming devices
+* https://retrosizer.com/
