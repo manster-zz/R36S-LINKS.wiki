@@ -1,0 +1,32 @@
+# **Written Guides - Tutorials - How-To's**
+
+
+### R3XS Beginners Comprehensive Guide (by AeolusUX)
+> * https://ko-fi.com/Post/R3XS-Comprehensive-Guide-X8X6UJY00
+
+
+### R36S new users guide (by KuvZz)
+> * https://docs.google.com/document/d/1TXIiTF2NsHRsSbUkRIKl5hbDRXB5qOFdIuEhmOaG_jE/edit#heading=h.ldazq3k939ff
+
+
+### My R36S user manual (by Clitch77)
+> * https://1drv.ms/b/s!AiGazFXK2fBDk5l5n_7EKV8BMcrauQ
+
+***
+
+# **Video Guides - Tutorials - How-To's**
+
+
+
+### R35S/R36S Ultimate Setup Guide - ArkOS, Roms and BIOS (by Joey's Retro Handhelds)
+> * https://www.youtube.com/watch?v=A1MQZVG8Dy8
+
+
+### R36S MASTER Starter Guide (by Javi Play Retro)
+> * https://www.youtube.com/watch?v=U_yJBN1Nqjo
+
+
+### R36s guide for beginners in 2024 (by Jacek Rusin)
+> * https://www.youtube.com/watch?v=Pm6OWx2awyM
+
+
