@@ -1,18 +1,30 @@
-Welcome to the R36S-LINKS wiki!
+Welcome to the R36S-LINKS wiki! The only bookmark you're going to need for the R36S Gaming Handheld!
+***
 
+
+![R36S](https://i.imgur.com/3Ps61HC.jpeg)
+
+***
+
+
+### [Guides ‐ Tutorials ‐ How‐To's](https://github.com/manster-zz/R36S-LINKS/wiki/Guides-%E2%80%90-Tutorials-%E2%80%90-How%E2%80%90To's)
+### [Custom Firmware ‐ Operating System (OS)](https://github.com/manster-zz/R36S-LINKS/wiki/Custom-Firmware-%E2%80%90-Operating-System-(OS))
+### [Hotkeys](https://github.com/manster-zz/R36S-LINKS/wiki/Hotkeys)
+### [SD Card and N64 ‐ PSP Compatibility](https://github.com/manster-zz/R36S-LINKS/wiki/SD-Card-and-N64-%E2%80%90-PSP-Compatibility)
+### [Themes, Bootlogos and Loading Screens](https://github.com/manster-zz/R36S-LINKS/wiki/Themes,-Bootlogos-and-Loading-Screens)
+### [Advanced Guides ‐ Tutorials ‐ How‐To's](https://github.com/manster-zz/R36S-LINKS/wiki/Advanced-Guides-%E2%80%90-Tutorials-%E2%80%90-How%E2%80%90To's)
+### [Various R36S Information](https://github.com/manster-zz/R36S-LINKS/wiki/Various-R36S-Information)
+### [Misc Links and Other Handhelds](https://github.com/manster-zz/R36S-LINKS/wiki/Misc-Links-and-Other-Handhelds)
 
 ***
 ![](https://i.imgur.com/pXxojUo.png)
 
-[r/R36S](https://www.reddit.com/r/R36S/)
+### [r/R36S](https://www.reddit.com/r/R36S/)
 
 ***
 
 ![](https://i.imgur.com/aYRrnMu.png)
 
-[Retro Handhelds Discord](https://discord.gg/retrohandhelds)
-
-***
+### [Retro Handhelds Discord](https://discord.gg/retrohandhelds)
 
 
-![R36S](https://i.imgur.com/3Ps61HC.jpeg)
