@@ -1,3 +1,6 @@
+## r/SBCGaming - SBC (Single Board Computers) Gaming & Retro Handhelds
+* https://www.reddit.com/r/SBCGaming/
+
 ##  Handhelds Google Spreadsheet
 * https://docs.google.com/spreadsheets/d/1irg60f9qsZOkhp0cwOU7Cy4rJQeyusEUzTNQzhoTYTU/edit?gid=0#gid=0
 
