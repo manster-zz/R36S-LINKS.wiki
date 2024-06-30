@@ -4,7 +4,7 @@ The most recommended Firmwares are ArkOS and AmberELEC.
 ***
 ## ArkOS Community Maintained Image (R35S / R36S)
 > ### Download
-> * https://github.com/AeolusUX/ArkOS-R3XS?tab=readme-ov-file#r35s--r36s
+> * https://github.com/AeolusUX/ArkOS-R3XS?tab=readme-ov-file#download-links
 > ### Wiki / Documentation / FAQ / How-To
 > * https://github.com/christianhaitian/arkos/wiki
 ***
