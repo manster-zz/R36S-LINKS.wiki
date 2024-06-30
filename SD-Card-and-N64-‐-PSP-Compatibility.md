@@ -5,7 +5,7 @@ The R36S has 2 microSD card slots. Users can choose between a 1 card and a 2 car
 
 * TF2 = Roms Card Slot (left)
 
-> [!TIP]  
+> [!NOTE]  
 > Any SD card should work in TF1 slot. 
 
 > [!CAUTION]  
