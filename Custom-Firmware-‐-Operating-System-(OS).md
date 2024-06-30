@@ -21,6 +21,13 @@ The most recommended Firmwares are ArkOS and AmberELEC.
 > * https://github.com/christianhaitian/arkos/wiki
 
 ***
+## cHAos multi panel R3xS (supports 3 different display panels, fork of AmberELEC)
+> ### Download
+> * https://github.com/tech4bot/r35s/releases
+> ### Wiki / Documentation / FAQ / How-To
+> * https://amberelec.org/guides/getting-started
+
+***
 ## ROCKNIX
 > ### Download
 > * https://github.com/ROCKNIX/distribution/releases
