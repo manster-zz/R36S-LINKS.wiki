@@ -1,3 +1,6 @@
+## Scraping Guide (Artbox, Screenshots, Preview Images,...)
+* https://www.youtube.com/watch?v=ZH1gSxvHmPU
+
 ## RetroArch Starter Guide (Core options, RetroAchievements, Cheats,...)
 * https://retrogamecorps.com/2022/02/28/retroarch-starter-guide/
 
