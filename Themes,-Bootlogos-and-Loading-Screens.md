@@ -11,6 +11,9 @@
 >[!TIP]
 >You can easily create your own logos. 640x480 - 24-bit color depth - .bmp format
 
+## Animated Loading Screen Collection (by francisjavi)
+* https://new.reddit.com/r/R36S/comments/1drl88c/my_loading_screen_collection/
+
 ## Mario Boot Logos and Loading Screens
 * https://github.com/PiqueLoco/Mario-35XX-BMP ([preview](https://preview.redd.it/mario-wallpaper-bmp-v0-z3hq93e3gz8d1.png?width=1511&format=png&auto=webp&s=a542296533e84c5522954d6c1439d49bc5fcb14c))
 
