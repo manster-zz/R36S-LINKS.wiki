@@ -12,3 +12,7 @@ Welcome to the R36S-LINKS wiki!
 
 [Retro Handhelds Discord](https://discord.gg/retrohandhelds)
 
+***
+
+
+![R36S](https://i.imgur.com/3Ps61HC.jpeg)
