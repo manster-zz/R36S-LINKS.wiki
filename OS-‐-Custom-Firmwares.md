@@ -25,7 +25,7 @@ The most recommended Firmwares are ArkOS and AmberELEC.
 > ### Download
 > * https://github.com/ROCKNIX/distribution/releases
 > ### Wiki / Documentation / FAQ / How-To
-> https://rocknix.org/
+> * https://rocknix.org/
 
 
 ***
@@ -33,12 +33,12 @@ The most recommended Firmwares are ArkOS and AmberELEC.
 > ### Download
 > * https://github.com/RetroGFX/UnofficialOS/releases
 > ### Wiki / Documentation / FAQ / How-To
-> https://github.com/RetroGFX/UnofficialOS/wiki
+> * https://github.com/RetroGFX/UnofficialOS/wiki
 
 ***
 ## Lakka (Outdated / Official RetroArch Linux distribution)
 > ### Download
 > * https://www.lakka.tv/get/macos/rg351mp/
 > ### Wiki / Documentation / FAQ / How-To
-> https://www.lakka.tv/doc/Home/
+> * https://www.lakka.tv/doc/Home/
 
