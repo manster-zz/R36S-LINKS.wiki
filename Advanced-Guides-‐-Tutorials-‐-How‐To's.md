@@ -1,3 +1,6 @@
+## R36S Recommendations Thread
+* https://www.reddit.com/r/R36S/comments/1bds569/recommendations_thread/
+
 ## Scraping Guide (Artbox, Screenshots, Preview Images,...)
 * https://www.youtube.com/watch?v=ZH1gSxvHmPU
 
