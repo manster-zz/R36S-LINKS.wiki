@@ -1,17 +1,17 @@
-## R36S Recommendations Thread
-* https://www.reddit.com/r/R36S/comments/1bds569/recommendations_thread/
+> ## R36S Recommendations Thread
+> * https://www.reddit.com/r/R36S/comments/1bds569/recommendations_thread/
 
-## Scraping Guide (Artbox, Screenshots, Preview Images,...)
-* https://www.youtube.com/watch?v=ZH1gSxvHmPU
+> ## Scraping Guide (Artbox, Screenshots, Preview Images,...)
+> * https://www.youtube.com/watch?v=ZH1gSxvHmPU
 
-## RetroArch Starter Guide (Core options, RetroAchievements, Cheats,...)
-* https://retrogamecorps.com/2022/02/28/retroarch-starter-guide/
+> ## RetroArch Starter Guide (Core options, RetroAchievements, Cheats,...)
+> * https://retrogamecorps.com/2022/02/28/retroarch-starter-guide/
 
-## Handheld Screen Settings (Overlays, Shaders, Colorization,...)
-* https://retrogamecorps.com/2021/01/28/guide-handheld-screen-settings-for-rg351-devices/
+> ## Handheld Screen Settings (Overlays, Shaders, Colorization,...)
+> * https://retrogamecorps.com/2021/01/28/guide-handheld-screen-settings-for-rg351-devices/
 
-## RetroArch NetPlay on Handheld Devices 
-* https://retrogamecorps.com/2021/01/12/guide-retroarch-netplay-on-handheld-devices/
+> ## RetroArch NetPlay on Handheld Devices 
+> * https://retrogamecorps.com/2021/01/12/guide-retroarch-netplay-on-handheld-devices/
 
-## Official RetroArch / Libretro Documentation
-* https://docs.libretro.com/
+> ## Official RetroArch / Libretro Documentation
+> * https://docs.libretro.com/
