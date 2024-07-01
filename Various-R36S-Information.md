@@ -107,5 +107,5 @@ Thanks to u/norucus for helping me in this section.
 
 ***
 
-## LTAB01 GAME CONSOLE
+## LTAB01 GAMING CONSOLE
 ![](https://i.imgur.com/16Nqoas.jpeg)
