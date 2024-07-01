@@ -5,16 +5,21 @@ Facts about the R36S Handheld Emulator Console.
 
 # Specs
 
-|              |                     |
-| ------------ | ------------------- |
-| CPU          | RK3326              |
-| GPU          | Mali-G31            |
-| RAM          | 1GB                 |
-| Screen       | 3.5"                |
-| Aspect Ratio | 4:3                 |
-| Screen Type  | IPS                 |
-| Dimensions   | 17.4 × 8.4 × 2.1 cm |
-| Weight       | 200 g               |
+
+| Specification      <br> | Detail                |
+| ----------------------- | --------------------- |
+| CPU<br>                 | Rockchip RK3326       |
+| GPU<br>                 | Mali-G31              |
+| RAM<br>                 | 1GB DDR3L             |
+| Screen<br>              | 3.5"                  |
+| Aspect Ratio            | 4:3                   |
+| Screen Type             | IPS                   |
+| Speaker                 | Mono 8W speaker       |
+| OS                      | Linux                 |
+| Storage                 | 2x microSD card slots |
+| Battery                 | 3200mAh               |
+| Dimensions              | 17.4 × 8.4 × 2.1 cm   |
+| Weight                  | 200 g<br>             |
 
 
 ***
