@@ -1,5 +1,5 @@
 # SD Cards
-The R36S has 2 microSD card slots. Users can choose between a 1 card and a 2 card setup (explained in the guides).
+The R36S has 2 microSD card slots. Users can choose between a 1 card and a 2 card setup (explained in the [guides](https://github.com/manster-zz/R36S-LINKS/wiki/Guides-%E2%80%90-Tutorials-%E2%80%90-How%E2%80%90To's)).
 
 * TF1 = OS Card Slot (right)
 
