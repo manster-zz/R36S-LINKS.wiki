@@ -1,11 +1,13 @@
-Welcome to my R36S wiki! The only bookmark you're going to need for the R36S Gaming Handheld!
-> [!NOTE]
-> If you have any suggestions or questions, please contact me [here](https://www.reddit.com/user/_manster_/). Thanks!
+<div align="center">🛠 Under Construction 🛠
+
+
+# Welcome to my R36S Handheld wiki!
+
+If you have any suggestions or questions, please contact me [here](https://www.reddit.com/user/_manster_/). Thanks!
 
 ***
+<img src="https://i.imgur.com/3Ps61HC.jpeg"  width="300" height="300" />
 
-
-![R36S](https://i.imgur.com/3Ps61HC.jpeg)
 
 ***
 
@@ -30,4 +32,5 @@ Welcome to my R36S wiki! The only bookmark you're going to need for the R36S Gam
 
 ### [Retro Handhelds Discord](https://discord.gg/retrohandhelds)
 
-
+🛠 Under Construction 🛠
+</div>
