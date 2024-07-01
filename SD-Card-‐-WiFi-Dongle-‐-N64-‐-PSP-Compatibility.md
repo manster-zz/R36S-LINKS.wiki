@@ -11,7 +11,7 @@ The R36S has 2 microSD card slots. Users can choose between a 1 card and a 2 car
 > [!CAUTION]  
 > Not every card will work in the TF2 slot, please refer to the following spreadsheet.
 
-## R3XS TF2 microSD Card Compatibility List
+## R3XS TF2 microSD Card and WiFi Dongle Compatibility List
 https://docs.google.com/spreadsheets/d/1gWxtr-GmwWop-_qGUq022RXxK2aTLpPg9Qra68TQLI8/edit?gid=0#gid=0
 
 
