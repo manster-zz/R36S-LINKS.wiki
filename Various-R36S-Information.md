@@ -21,6 +21,10 @@ Facts about the R36S Handheld Emulator Console.
 
 
 # Colors
+
+<details>
+<summary>CLICK HERE TO EXPAND</summary>
+
 ### White
 ![](https://i.imgur.com/Ys6cSrr.png)
 ### Transparent Black
@@ -33,17 +37,22 @@ Facts about the R36S Handheld Emulator Console.
 ![](https://i.imgur.com/kINxaER.jpg)
 ### Transparent Blue
 ![](https://i.imgur.com/njjeUX9.png)
+</details>
 
 ***
 
 # Different Boxes and Labels
+
 > [!NOTE]
 > The R36S has different manufacturers across china. Some devices get shipped without screen protector, quality control sticker and the back sticker. Earlier models even had a typo on the back label, Consoie instead of Console.
- 
-![](https://i.imgur.com/oL88LHt.png)
 
-Thanks to u/norucus for helping me in this section.
-***
+<details>
+<summary>CLICK HERE TO EXPAND</summary>
+ 
+Thanks to **u/norucus** for helping me in this section.
+
+## Typo on the back label
+![](https://i.imgur.com/oL88LHt.png)
 
 ## GAME MASTER
 ![](https://i.imgur.com/BK6wEf7.jpeg)
@@ -109,3 +118,5 @@ Thanks to u/norucus for helping me in this section.
 
 ## LTAB01 GAMING CONSOLE
 ![](https://i.imgur.com/16Nqoas.jpeg)
+
+</details>
