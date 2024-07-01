@@ -36,11 +36,13 @@ Facts about the R36S Handheld Emulator Console.
 
 ***
 
-# Different Boxes
+# Different Boxes and Labels
 > [!NOTE]
-> The R36S has different manufacturers across china. Some devices get shipped without screen protector, quality control sticker and the back sticker.
+> The R36S has different manufacturers across china. Some devices get shipped without screen protector, quality control sticker and the back sticker. Earlier models even had a typo on the back label, Consoie instead of Console.
+ 
+![](https://i.imgur.com/oL88LHt.png)
 
-Thanks to u/norucus for helping me here.
+Thanks to u/norucus for helping me in this section.
 ***
 
 ## GAME MASTER
