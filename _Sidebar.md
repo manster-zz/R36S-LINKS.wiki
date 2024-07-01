@@ -1,6 +1,7 @@
 ![](https://i.imgur.com/1pcyZyG.png)
 
 * [Home](https://github.com/manster-zz/R36S-LINKS/wiki)
+* [The R36S](https://github.com/manster-zz/R36S-LINKS/wiki/The-R36S)
 * [Guides ‐ Tutorials ‐ How‐To's](https://github.com/manster-zz/R36S-LINKS/wiki/Guides-%E2%80%90-Tutorials-%E2%80%90-How%E2%80%90To's)
    * [Written Guides](https://github.com/manster-zz/R36S-LINKS/wiki/Guides-%E2%80%90-Tutorials-%E2%80%90-How%E2%80%90To's#-written-guides---tutorials---how-tos)
    * [Video Guides](https://github.com/manster-zz/R36S-LINKS/wiki/Guides-%E2%80%90-Tutorials-%E2%80%90-How%E2%80%90To's#-video-guides---tutorials---how-tos)
@@ -13,5 +14,4 @@
    * [PSP Games](https://github.com/manster-zz/R36S-LINKS/wiki/SD-Card-%E2%80%90-WiFi-Dongle-%E2%80%90-N64-%E2%80%90-PSP-Compatibility#psp-compatability-list)
 * [Themes, Bootlogos and Loading Screens](https://github.com/manster-zz/R36S-LINKS/wiki/Themes,-Bootlogos-and-Loading-Screens)
 * [Advanced Guides ‐ Tutorials ‐ How‐To's](https://github.com/manster-zz/R36S-LINKS/wiki/Advanced-Guides-%E2%80%90-Tutorials-%E2%80%90-How%E2%80%90To's)
-* [Various R36S Information](https://github.com/manster-zz/R36S-LINKS/wiki/Various-R36S-Information)
 * [Misc Links and Other Handhelds](https://github.com/manster-zz/R36S-LINKS/wiki/Misc-Links-and-Other-Handhelds)
