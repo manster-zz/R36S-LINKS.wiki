@@ -1,6 +1,9 @@
 > ## R36S Recommendations Thread
 > * https://www.reddit.com/r/R36S/comments/1bds569/recommendations_thread/
 
+> ## WiFi connection via Phone / USB Tethering 
+> * https://www.youtube.com/watch?v=Z2PDC4LXUP0
+
 > ## Scraping Guide (Artbox, Screenshots, Preview Images,...)
 > * https://www.youtube.com/watch?v=ZH1gSxvHmPU
 
