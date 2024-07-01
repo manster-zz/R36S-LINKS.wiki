@@ -44,25 +44,42 @@ Facts about the R36S Handheld Emulator Console.
 
 ## GAME MASTER
 ![](https://i.imgur.com/BK6wEf7.jpeg)
+![](https://i.imgur.com/sZ4cluU.png)
 
 ***
 
-## GAME CONSOLE ("WOW")
+## GAME CONSOLE ("WOW") #1
 ![](https://i.imgur.com/Zi5oLPw.jpeg)
-![](https://i.imgur.com/vz6p7ZK.jpeg)
+![](https://i.imgur.com/5SVUFRQ.png)
+
+***
+
+## GAME CONSOLE ("WOW") #2
+![](https://i.imgur.com/Mgx0ThP.jpeg)
+
+***
+
+## GAME CONSOLE ("WOW") #3
+![](https://i.imgur.com/vsV2s7n.jpeg)
 
 ***
 
 ## GAME CONSOLE ("GO")
 ![](https://i.imgur.com/YQQqPRY.jpeg)
+![](https://i.imgur.com/RF4y2MA.png)
 
 ***
 
-## GAME CONSOLE
+## GAME CONSOLE #1
 ![](https://i.imgur.com/HzbYAbS.jpeg)
+
+***
+
+## GAME CONSOLE #2
+![](https://i.imgur.com/A5JPjkC.jpeg)
 
 ***
 
 ## HANDHELD GAMECONSOLE
 ![](https://i.imgur.com/qt0JU89.jpeg)
-
+![](blob:https://imgur.com/7fcf9ec5-eedc-45fa-8735-2800d6f9abb1)
