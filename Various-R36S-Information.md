@@ -83,3 +83,10 @@ Facts about the R36S Handheld Emulator Console.
 ## HANDHELD GAMECONSOLE
 ![](https://i.imgur.com/qt0JU89.jpeg)
 ![](blob:https://imgur.com/7fcf9ec5-eedc-45fa-8735-2800d6f9abb1)
+
+
+***
+
+## POCKET BOY 
+![](https://i.imgur.com/dIYiL8X.jpeg)
+![](https://i.imgur.com/qIkqTUD.jpeg)
