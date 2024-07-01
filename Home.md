@@ -15,7 +15,7 @@ If you have any suggestions or questions, please contact me [here](https://www.r
 ### [Guides ‐ Tutorials ‐ How‐To's](https://github.com/manster-zz/R36S-LINKS/wiki/Guides-%E2%80%90-Tutorials-%E2%80%90-How%E2%80%90To's)
 ### [Custom Firmware ‐ Operating System (OS)](https://github.com/manster-zz/R36S-LINKS/wiki/Custom-Firmware-%E2%80%90-Operating-System-(OS))
 ### [Hotkeys](https://github.com/manster-zz/R36S-LINKS/wiki/Hotkeys)
-### [SD Card ‐ WiFi Dongle ‐ N64 ‐ PSP Compatibility](https://github.com/manster-zz/R36S-LINKS/wiki/SD-Card-and-N64-%E2%80%90-PSP-Compatibility)
+### [SD Card ‐ WiFi Dongle ‐ N64 ‐ PSP Compatibility](https://github.com/manster-zz/R36S-LINKS/wiki/SD-Card-%E2%80%90-WiFi-Dongle-%E2%80%90-N64-%E2%80%90-PSP-Compatibility)
 ### [Themes, Bootlogos and Loading Screens](https://github.com/manster-zz/R36S-LINKS/wiki/Themes,-Bootlogos-and-Loading-Screens)
 ### [Advanced Guides ‐ Tutorials ‐ How‐To's](https://github.com/manster-zz/R36S-LINKS/wiki/Advanced-Guides-%E2%80%90-Tutorials-%E2%80%90-How%E2%80%90To's)
 ### [Various R36S Information](https://github.com/manster-zz/R36S-LINKS/wiki/Various-R36S-Information)
