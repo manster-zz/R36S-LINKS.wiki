@@ -82,7 +82,7 @@ Facts about the R36S Handheld Emulator Console.
 
 ## HANDHELD GAMECONSOLE
 ![](https://i.imgur.com/qt0JU89.jpeg)
-![](blob:https://imgur.com/7fcf9ec5-eedc-45fa-8735-2800d6f9abb1)
+![](https://i.imgur.com/FTgFz3J.png)
 
 
 ***
