@@ -1,5 +1,7 @@
 Facts about the R36S Handheld Emulator Console.
 
+***
+
 
 # Specs
 
@@ -15,6 +17,8 @@ Facts about the R36S Handheld Emulator Console.
 | Weight       | 200 g               |
 
 
+***
+
 
 # Colors
 ### White
@@ -29,3 +33,26 @@ Facts about the R36S Handheld Emulator Console.
 ![](https://i.imgur.com/kINxaER.jpg)
 ### Transparent Blue
 ![](https://i.imgur.com/njjeUX9.png)
+
+***
+
+# Different Boxes and Labels
+> [!NOTE]
+> The R36S has different manufacturers across china. Some devices get shipped without screen protector, quality control sticker and the back sticker.
+
+
+![](https://i.imgur.com/imK6oeJ.jpeg)
+
+***
+
+## GAME MASTER
+![](https://i.imgur.com/BK6wEf7.jpeg)
+
+***
+
+## GAME CONSOLE ("WOW")
+![](https://i.imgur.com/Zi5oLPw.jpeg)
+![](https://i.imgur.com/vz6p7ZK.jpeg)
+![](https://i.imgur.com/SCbckw5.jpeg)
+![](https://i.imgur.com/nlmIqQh.jpeg)
+![](https://i.imgur.com/HnTG1qp.jpeg)
