@@ -1,4 +1,4 @@
-![](https://i.imgur.com/1pcyZyG.png)
+![](https://i.imgur.com/srKre8U.png)
 
 * [Home](https://github.com/manster-zz/R36S-LINKS/wiki)
 * [The R36S](https://github.com/manster-zz/R36S-LINKS/wiki/The-R36S)
