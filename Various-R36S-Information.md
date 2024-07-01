@@ -40,9 +40,6 @@ Facts about the R36S Handheld Emulator Console.
 > [!NOTE]
 > The R36S has different manufacturers across china. Some devices get shipped without screen protector, quality control sticker and the back sticker.
 
-
-![](https://i.imgur.com/imK6oeJ.jpeg)
-
 ***
 
 ## GAME MASTER
@@ -53,6 +50,19 @@ Facts about the R36S Handheld Emulator Console.
 ## GAME CONSOLE ("WOW")
 ![](https://i.imgur.com/Zi5oLPw.jpeg)
 ![](https://i.imgur.com/vz6p7ZK.jpeg)
-![](https://i.imgur.com/SCbckw5.jpeg)
-![](https://i.imgur.com/nlmIqQh.jpeg)
-![](https://i.imgur.com/HnTG1qp.jpeg)
+
+***
+
+## GAME CONSOLE ("GO")
+![](https://i.imgur.com/YQQqPRY.jpeg)
+
+***
+
+## GAME CONSOLE
+![](https://i.imgur.com/HzbYAbS.jpeg)
+
+***
+
+### HANDHELD GAMECONSOLE
+![](https://i.imgur.com/qt0JU89.jpeg)
+
