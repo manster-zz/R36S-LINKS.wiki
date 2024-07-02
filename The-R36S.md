@@ -80,13 +80,14 @@ Price (average) : $40
 
 ***
 
-
 - [White](#white)
 - [Transparent Black](#transparent-black)
 - [Transparent purple](#transparent-purple)
 - [Red](#red)
 - [Transparent Orange](#transparent-orange)
 - [Transparent Blue](#transparent-blue)
+
+***
 
 ### White
 <img src="https://i.imgur.com/Ys6cSrr.png" width="300">
@@ -116,75 +117,101 @@ Price (average) : $40
 
 <details>
 <summary>CLICK HERE TO EXPAND</summary>
- 
+
+***
+
+- [Typo on the back label](#typo-on-the-back-label)
+- [GAME MASTER](#game-master)
+- [GAME CONSOLE ("WOW") #1](#game-console-wow-1)
+- [GAME CONSOLE ("WOW") #2](#game-console-wow-2)
+- [GAME CONSOLE ("WOW") #3](#game-console-wow-3)
+- [GAME CONSOLE #1](#game-console-1)
+- [GAME CONSOLE #2](#game-console-2)
+- [HANDHELD GAMECONSOLE](#handheld-gameconsole)
+- [POCKET BOY](#pocket-boy)
+- [GAME CONSOLE #3](#game-console-3)
+- [GAME CONSOLE #4](#game-console-4)
+- [LTAB01 GAMING CONSOLE](#ltab01-gaming-console)
+- [GAME CONSOLE ("GO")](#game-console-go)
+
+***
+
 Thanks to **u/norucus** for helping me in this section.
 
 ### Typo on the back label
-![](https://i.imgur.com/oL88LHt.png)
 
-##ä GAME MASTER
-![](https://i.imgur.com/BK6wEf7.jpeg)
-![](https://i.imgur.com/sZ4cluU.png)
+<img src="https://i.imgur.com/oL88LHt.png" width="300">
+
+### GAME MASTER
+
+> These often get shipped without the stickers and screen protector.
+
+<img src="https://i.imgur.com/BK6wEf7.jpeg" width="300">
+<img src="https://i.imgur.com/sZ4cluU.png" width="200">
 
 ***
 
 ### GAME CONSOLE ("WOW") #1
-![](https://i.imgur.com/Zi5oLPw.jpeg)
-![](https://i.imgur.com/5SVUFRQ.png)
+!<img src="https://i.imgur.com/Zi5oLPw.jpeg" width="300">
+<img src="https://i.imgur.com/5SVUFRQ.png" width="200">
 
 ***
 
 ### GAME CONSOLE ("WOW") #2
-![](https://i.imgur.com/Mgx0ThP.jpeg)
+<img src="https://i.imgur.com/Mgx0ThP.jpeg" width="300">
 
 ***
 
 ### GAME CONSOLE ("WOW") #3
-![](https://i.imgur.com/vsV2s7n.jpeg)
-
-***
-
-### GAME CONSOLE ("GO")
-![](https://i.imgur.com/YQQqPRY.jpeg)
-![](https://i.imgur.com/RF4y2MA.png)
+<img src="https://i.imgur.com/vsV2s7n.jpeg" width="300">
 
 ***
 
 ### GAME CONSOLE #1
-![](https://i.imgur.com/HzbYAbS.jpeg)
+<img src="https://i.imgur.com/HzbYAbS.jpeg" width="300">
 
 ***
 
 ### GAME CONSOLE #2
-![](https://i.imgur.com/A5JPjkC.jpeg)
-
-***
-
-### HANDHELD GAMECONSOLE
-![](https://i.imgur.com/qt0JU89.jpeg)
-![](https://i.imgur.com/FTgFz3J.png)
-
-
-***
-
-### POCKET BOY 
-![](https://i.imgur.com/dIYiL8X.jpeg)
-![](https://i.imgur.com/qIkqTUD.jpeg)
-
+<img src="https://i.imgur.com/A5JPjkC.jpeg" width="300">
 
 ***
 
 ### GAME CONSOLE #3
-![](https://i.imgur.com/gZQnLw2.jpeg)
+<img src="https://i.imgur.com/gZQnLw2.jpeg" width="300">
 
 ***
 
 ### GAME CONSOLE #4
-![](https://i.imgur.com/3Tus8DC.jpeg)
+<img src="https://i.imgur.com/3Tus8DC.jpeg" width="300">
+
+***
+
+### HANDHELD GAMECONSOLE
+<img src="https://i.imgur.com/qt0JU89.jpeg" width="300">
+<img src="https://i.imgur.com/FTgFz3J.png" width="200">
+
+***
+
+### POCKET BOY 
+
+> Transparent Blue devices get shipped in these usually
+
+<img src="https://i.imgur.com/dIYiL8X.jpeg" width="300">
+<img src="https://i.imgur.com/qIkqTUD.jpeg" width="200">
 
 ***
 
 ### LTAB01 GAMING CONSOLE
-![](https://i.imgur.com/16Nqoas.jpeg)
+<img src="https://i.imgur.com/16Nqoas.jpeg" width="300">
+
+***
+
+### GAME CONSOLE ("GO")
+
+> This is a clone of the R36S according to reddit, with different button feel. (07/2024)
+
+<img src="https://i.imgur.com/YQQqPRY.jpeg" width="300">
+<img src="https://i.imgur.com/RF4y2MA.png" width="200">
 
 </details>
