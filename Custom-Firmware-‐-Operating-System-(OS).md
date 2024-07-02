@@ -1,4 +1,17 @@
-The most recommended Firmwares are ArkOS and AmberELEC.
+# Table of Contents
+- [ArkOS Community Maintained Image](#arkos-community-maintained-image--r35s---r36s-)
+- [AmberELEC](#amberelec)
+- [ArkOS](#arkos)
+- [cHAos multi panel R3xS](#chaos-multi-panel-r3xs--supports-3-different-display-panels--fork-of-amberelec-)
+- [ROCKNIX](#rocknix)
+- [UnofficialOS](#unofficialos--outdated---last-update-apr-27--2023-)
+- [Lakka](#lakka--outdated---official-retroarch-linux-distribution-)
+- [Xorg](#xorg---xfce--lxde-and-lxqt-desktop-environment-on-the-r36s)
+
+
+***
+>[!TIP]
+> The most recommended Firmwares are Community Maintained ArkOS and AmberELEC.
 
 
 ***
