@@ -12,6 +12,7 @@
    * [WiFi Dongles](https://github.com/manster-zz/R36S-LINKS/wiki/SD-Card-%E2%80%90-WiFi-Dongle-%E2%80%90-N64-%E2%80%90-PSP-Compatibility#r3xs-tf2-microsd-card-and-wifi-dongle-compatibility-list)
    * [N64 Games](https://github.com/manster-zz/R36S-LINKS/wiki/SD-Card-%E2%80%90-WiFi-Dongle-%E2%80%90-N64-%E2%80%90-PSP-Compatibility#n64-compatability-list)
    * [PSP Games](https://github.com/manster-zz/R36S-LINKS/wiki/SD-Card-%E2%80%90-WiFi-Dongle-%E2%80%90-N64-%E2%80%90-PSP-Compatibility#psp-compatability-list)
+   * [Game Compatability Videos](https://github.com/manster-zz/R36S-LINKS/wiki/SD-Card-%E2%80%90-WiFi-Dongle-%E2%80%90-N64-%E2%80%90-PSP-Compatibility#game-compatability-videos)
 * [Themes, Bootlogos and Loading Screens](https://github.com/manster-zz/R36S-LINKS/wiki/Themes,-Bootlogos-and-Loading-Screens)
 * [Advanced Guides ‐ Tutorials ‐ How‐To's](https://github.com/manster-zz/R36S-LINKS/wiki/Advanced-Guides-%E2%80%90-Tutorials-%E2%80%90-How%E2%80%90To's)
 * [Misc Links and Other Handhelds](https://github.com/manster-zz/R36S-LINKS/wiki/Misc-Links-and-Other-Handhelds)
