@@ -175,3 +175,41 @@ https://docs.google.com/spreadsheets/d/1gWxtr-GmwWop-_qGUq022RXxK2aTLpPg9Qra68TQ
 * [16:07](https://www.youtube.com/watch?v=p8Yq-HuX6Uw&t=967s) minecraft different version 
 * [17:05](https://www.youtube.com/watch?v=p8Yq-HuX6Uw&t=1025s) Conclusion
 </details>
+
+
+### PSP (by Jacek Rusin) (02/2024)
+* https://www.youtube.com/watch?v=7La_l-Gmz_g
+<details>
+<summary>CLICK HERE for a game list</summary>
+
+* [00:00](https://www.youtube.com/watch?v=7La_l-Gmz_g&t=0s) let's go 
+* [01:33](https://www.youtube.com/watch?v=7La_l-Gmz_g&t=93s) X Man Legend 2
+* [04:17](https://www.youtube.com/watch?v=7La_l-Gmz_g&t=257s) The Con 
+* [06:57](https://www.youtube.com/watch?v=7La_l-Gmz_g&t=417s) Spectral vs Generation 
+* [08:55](https://www.youtube.com/watch?v=7La_l-Gmz_g&t=535s) Saint Seiya Omega
+* [11:33](https://www.youtube.com/watch?v=7La_l-Gmz_g&t=693s) One Epic Game
+* [14:04](https://www.youtube.com/watch?v=7La_l-Gmz_g&t=844s) Kingdom of Paradise
+* [18:07](https://www.youtube.com/watch?v=7La_l-Gmz_g&t=1087s) Legend of Mana - ps1
+* [20:06](https://www.youtube.com/watch?v=7La_l-Gmz_g&t=1206s) Blast Corps - N64 sound issues
+* [21:51](https://www.youtube.com/watch?v=7La_l-Gmz_g&t=1311s) Deep Core - Amiga 500
+* [24:38](https://www.youtube.com/watch?v=7La_l-Gmz_g&t=1478s) the end
+</details>
+
+### PSP | Dreamcast(by Jacek Rusin) (02/2024)
+* https://www.youtube.com/watch?v=PP16EeVhybI
+<details>
+<summary>CLICK HERE for a game list</summary>
+
+* [00:00](https://www.youtube.com/watch?v=PP16EeVhybI&t=0s) let's go 
+* [00:46](https://www.youtube.com/watch?v=PP16EeVhybI&t=46s) Dynamite Deka 2 - Dreamcast 
+* [04:23](https://www.youtube.com/watch?v=PP16EeVhybI&t=263s) Jet Grind Radio - Dreamcast 
+* [06:20](https://www.youtube.com/watch?v=PP16EeVhybI&t=380s) Final Fantasy Reishiki - PSP
+* [08:38](https://www.youtube.com/watch?v=PP16EeVhybI&t=518s) YS Seven - PSP
+* [12:26](https://www.youtube.com/watch?v=PP16EeVhybI&t=746s) Superbike Honda - psp
+* [14:10](https://www.youtube.com/watch?v=PP16EeVhybI&t=850s) Choutestsu Brinkier - Neo Geo 
+* [17:10](https://www.youtube.com/watch?v=PP16EeVhybI&t=1030s) Kizuna Encounter - Neo Geo 
+* [20:23](https://www.youtube.com/watch?v=PP16EeVhybI&t=1223s) Rent a Hero  - Dreamcast
+* [22:30](https://www.youtube.com/watch?v=PP16EeVhybI&t=1350s) Dantes Inferno - PSP 
+* [23:06](https://www.youtube.com/watch?v=PP16EeVhybI&t=1386s) Gundam - Dreamcast 
+* [24:54](https://www.youtube.com/watch?v=PP16EeVhybI&t=1494s) Conclusion
+</details>
