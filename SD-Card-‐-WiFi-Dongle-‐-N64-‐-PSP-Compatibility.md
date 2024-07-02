@@ -3,6 +3,7 @@
 - [R3XS TF2 microSD Card and WiFi Dongle Compatibility List](#r3xs-tf2-microsd-card-and-wifi-dongle-compatibility-list)
 - [N64 Compatability List](#n64-compatability-list)
 - [PSP Compatability List](#psp-compatability-list)
+- [Game Compatability Videos](#game-compatability-videos)
 
 ***
 
@@ -20,7 +21,8 @@ The R36S has 2 microSD card slots. Users can choose between a 1 card and a 2 car
 > ⚠️ Not every card will work in the TF2 slot, please refer to the following spreadsheet.
 
 # R3XS TF2 microSD Card and WiFi Dongle Compatibility List
-[![](https://github.com/manster-zz/R36S-LINKS/assets/876960/8ddaa6fb-a532-4335-9946-c065c97bcc73)](https://docs.google.com/spreadsheets/d/1gWxtr-GmwWop-_qGUq022RXxK2aTLpPg9Qra68TQLI8/edit?gid=0#gid=0)
+
+[<img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/8ddaa6fb-a532-4335-9946-c065c97bcc73"  width="250"  />](https://docs.google.com/spreadsheets/d/1gWxtr-GmwWop-_qGUq022RXxK2aTLpPg9Qra68TQLI8/edit?gid=0#gid=0)
 
 https://docs.google.com/spreadsheets/d/1gWxtr-GmwWop-_qGUq022RXxK2aTLpPg9Qra68TQLI8/edit?gid=0#gid=0
 
@@ -33,10 +35,143 @@ https://docs.google.com/spreadsheets/d/1gWxtr-GmwWop-_qGUq022RXxK2aTLpPg9Qra68TQ
 > Old list from a different handheld, but R36S has the same specs as the RG351. Firmware updates may have improved compatibility with different games.
 * https://docs.google.com/spreadsheets/d/e/2PACX-1vQrnqN-SW5xPtu9Apk9qw5jcROI4f0ibio_KxkwPKk4JK5O_I6qwBbmnxNz7FDNkZ32yplxzJjD8hu8/pubhtml#
 
-
 ***
 
 # PSP Compatability List
 > [!NOTE]  
 > Old list from a different handheld, but R36S has the same specs as the RG351. Firmware updates may have improved compatibility with different games.
 * https://github.com/jserodio/rg351p-ppsspp-settings/wiki
+
+***
+
+# Game Compatability Videos
+
+### PSP | N64 (by Jacek Rusin) (05/2024)
+* https://www.youtube.com/watch?v=pt3M6P0zzcc
+<details>
+<summary>CLICK HERE for a game list</summary>
+
+* [00:00](https://www.youtube.com/watch?v=pt3M6P0zzcc&t=0s) let's go 
+* [01:30](https://www.youtube.com/watch?v=pt3M6P0zzcc&t=90s) Final Fantasy IV
+* [04:04](https://www.youtube.com/watch?v=pt3M6P0zzcc&t=244s) Final Fantasy VII
+* [07:41](https://www.youtube.com/watch?v=pt3M6P0zzcc&t=461s) Gods Eater 
+* [09:23](https://www.youtube.com/watch?v=pt3M6P0zzcc&t=563s) Doom 64
+* [11:11](https://www.youtube.com/watch?v=pt3M6P0zzcc&t=671s) Duke Nukem 64
+* [12:44](https://www.youtube.com/watch?v=pt3M6P0zzcc&t=764s) Final Fantasy 20th Anniversary edition
+* [18:02](https://www.youtube.com/watch?v=pt3M6P0zzcc&t=1082s) Outrun - Saturn
+</details>
+
+### N64 (by Jacek Rusin) (04/2024)
+* https://www.youtube.com/watch?v=0tqANFiFy0I
+<details>
+<summary>CLICK HERE for a game list</summary>
+
+* [00:00](https://www.youtube.com/watch?v=0tqANFiFy0I&t=0s) let's go 
+* [00:48](https://www.youtube.com/watch?v=0tqANFiFy0I&t=48s) Super Mario 64
+* [03:26](https://www.youtube.com/watch?v=0tqANFiFy0I&t=206s) Emulator Setup guide
+* [03:59](https://www.youtube.com/watch?v=0tqANFiFy0I&t=239s) Tennis 99
+* [06:35](https://www.youtube.com/watch?v=0tqANFiFy0I&t=395s) Big Mountain 2000
+* [07:33](https://www.youtube.com/watch?v=0tqANFiFy0I&t=453s) Chameleon twist 
+* [08:27](https://www.youtube.com/watch?v=0tqANFiFy0I&t=507s) Diddy Kong Racing
+* [10:15](https://www.youtube.com/watch?v=0tqANFiFy0I&t=615s) Dual Heroes
+* [13:15](https://www.youtube.com/watch?v=0tqANFiFy0I&t=795s) F Zero X
+* [15:25](https://www.youtube.com/watch?v=0tqANFiFy0I&t=925s) Fighter Destiny 2
+* [18:55](https://www.youtube.com/watch?v=0tqANFiFy0I&t=1135s) WCW NWO Revenge
+* [21:24](https://www.youtube.com/watch?v=0tqANFiFy0I&t=1284s) War Gods
+* [23:55](https://www.youtube.com/watch?v=0tqANFiFy0I&t=1435s) Tarzan 
+* [25:22](https://www.youtube.com/watch?v=0tqANFiFy0I&t=1522s) Paper Mario 
+* [28:08](https://www.youtube.com/watch?v=0tqANFiFy0I&t=1688s) MRC
+* [30:32](https://www.youtube.com/watch?v=0tqANFiFy0I&t=1832s) Conclusion
+</details>
+
+### Amiga 500 (by Jacek Rusin) (04/2024)
+* https://www.youtube.com/watch?v=Wvqhh02VEd4
+<details>
+<summary>CLICK HERE for a game list</summary>
+
+* [00:00](https://www.youtube.com/watch?v=Wvqhh02VEd4&t=0s) let's go 
+* [00:57](https://www.youtube.com/watch?v=Wvqhh02VEd4&t=57s) Aladdin
+* [03:19](https://www.youtube.com/watch?v=Wvqhh02VEd4&t=199s) Alien Breed
+* [04:23](https://www.youtube.com/watch?v=Wvqhh02VEd4&t=263s) All Terrain Racing
+* [07:02](https://www.youtube.com/watch?v=Wvqhh02VEd4&t=422s) Brutal Football
+* [10:30](https://www.youtube.com/watch?v=Wvqhh02VEd4&t=630s) Cannon Fodder
+* [13:53](https://www.youtube.com/watch?v=Wvqhh02VEd4&t=833s) Chuck Rock 
+* [16:14](https://www.youtube.com/watch?v=Wvqhh02VEd4&t=974s) Fire Force
+* [17:30](https://www.youtube.com/watch?v=Wvqhh02VEd4&t=1050s) Golden Axe
+* [20:21](https://www.youtube.com/watch?v=Wvqhh02VEd4&t=1221s) IK+
+* [22:46](https://www.youtube.com/watch?v=Wvqhh02VEd4&t=1366s) Super Stardust 
+* [24:52](https://www.youtube.com/watch?v=Wvqhh02VEd4&t=1492s) conclusion
+</details>
+
+### Sega Saturn (by Jacek Rusin) (03/2024)
+* https://www.youtube.com/watch?v=l0GC2wjXZ-4
+<details>
+<summary>CLICK HERE for a game list</summary>
+
+* [00:00](https://www.youtube.com/watch?v=l0GC2wjXZ-4&t=0s) let's go 
+* [01:38](https://www.youtube.com/watch?v=l0GC2wjXZ-4&t=98s) Clockwork Knight 
+* [04:45](https://www.youtube.com/watch?v=l0GC2wjXZ-4&t=285s) Guardian Heroes
+* [06:59](https://www.youtube.com/watch?v=l0GC2wjXZ-4&t=419s) Rayman 
+* [08:55](https://www.youtube.com/watch?v=l0GC2wjXZ-4&t=535s) Mortal Kombat 
+* [10:31](https://www.youtube.com/watch?v=l0GC2wjXZ-4&t=631s) Outrun 
+* [11:53](https://www.youtube.com/watch?v=l0GC2wjXZ-4&t=713s) Bomberman 
+* [15:34](https://www.youtube.com/watch?v=l0GC2wjXZ-4&t=934s) Christmas Night
+* [18:05](https://www.youtube.com/watch?v=l0GC2wjXZ-4&t=1085s) Vampire Savior
+* [20:12](https://www.youtube.com/watch?v=l0GC2wjXZ-4&t=1212s) Virtua Fighter
+* [20:41](https://www.youtube.com/watch?v=l0GC2wjXZ-4&t=1241s) Conclusion
+</details>
+
+### PSP (by Jacek Rusin) (03/2024)
+* https://www.youtube.com/watch?v=yWwcg2cBunc
+<details>
+<summary>CLICK HERE for a game list</summary>
+
+* [00:00](https://www.youtube.com/watch?v=yWwcg2cBunc&t=0s) let's go 
+* [01:09](https://www.youtube.com/watch?v=yWwcg2cBunc&t=69s) Valkyria Chronicles
+* [04:25](https://www.youtube.com/watch?v=yWwcg2cBunc&t=265s) Dynasty Warriors
+* [09:17](https://www.youtube.com/watch?v=yWwcg2cBunc&t=557s) NFS Underground Rivals
+* [11:55](https://www.youtube.com/watch?v=yWwcg2cBunc&t=715s) PES2011 - how to set up ppsspp
+* [15:08](https://www.youtube.com/watch?v=yWwcg2cBunc&t=908s) Burnout legends
+* [18:35](https://www.youtube.com/watch?v=yWwcg2cBunc&t=1115s) Call Of Duty
+* [22:05](https://www.youtube.com/watch?v=yWwcg2cBunc&t=1325s) Outrun 2006
+* [24:27](https://www.youtube.com/watch?v=yWwcg2cBunc&t=1467s) conclusion
+</details>
+
+### Pico-8 (by Jacek Rusin) (03/2024)
+* https://www.youtube.com/watch?v=ld3sqjrZuGM
+<details>
+<summary>CLICK HERE for a game list</summary>
+
+* [00:00](https://www.youtube.com/watch?v=ld3sqjrZuGM&t=0s) let's go 
+* [02:14](https://www.youtube.com/watch?v=ld3sqjrZuGM&t=134s) Breakout Hero 
+* [03:06](https://www.youtube.com/watch?v=ld3sqjrZuGM&t=186s) Cave Runners
+* [04:19](https://www.youtube.com/watch?v=ld3sqjrZuGM&t=259s) Celeste
+* [05:07](https://www.youtube.com/watch?v=ld3sqjrZuGM&t=307s) Cherry Bomb
+* [06:31](https://www.youtube.com/watch?v=ld3sqjrZuGM&t=391s) X-Zero 
+* [07:43](https://www.youtube.com/watch?v=ld3sqjrZuGM&t=463s) Witch loves bullets
+* [09:25](https://www.youtube.com/watch?v=ld3sqjrZuGM&t=565s) Ufo Swamp
+* [10:50](https://www.youtube.com/watch?v=ld3sqjrZuGM&t=650s) Tomb of Gnir
+* [11:35](https://www.youtube.com/watch?v=ld3sqjrZuGM&t=695s) The Lair
+* [13:13](https://www.youtube.com/watch?v=ld3sqjrZuGM&t=793s) ?
+* [14:15](https://www.youtube.com/watch?v=ld3sqjrZuGM&t=855s) Conclusion
+</details>
+
+### PSP Homebrew Games (by Jacek Rusin) (02/2024)
+* https://www.youtube.com/watch?v=p8Yq-HuX6Uw
+<details>
+<summary>CLICK HERE for a game list</summary>
+
+* [00:00](https://www.youtube.com/watch?v=p8Yq-HuX6Uw&t=0s) let's go 
+* [00:42](https://www.youtube.com/watch?v=p8Yq-HuX6Uw&t=42s) The Binding of Isaac
+* [02:20](https://www.youtube.com/watch?v=p8Yq-HuX6Uw&t=140s) Minecraft by Notchi
+* [04:10](https://www.youtube.com/watch?v=p8Yq-HuX6Uw&t=250s) Friday night Funkin 
+* [05:35](https://www.youtube.com/watch?v=p8Yq-HuX6Uw&t=335s) Dungeons 3d v0.7
+* [07:52](https://www.youtube.com/watch?v=p8Yq-HuX6Uw&t=472s) Celeste
+* [08:31](https://www.youtube.com/watch?v=p8Yq-HuX6Uw&t=511s) Duke 3d
+* [10:38](https://www.youtube.com/watch?v=p8Yq-HuX6Uw&t=638s) Cuphead
+* [12:26](https://www.youtube.com/watch?v=p8Yq-HuX6Uw&t=746s) The Eye of Typhoon 
+* [14:04](https://www.youtube.com/watch?v=p8Yq-HuX6Uw&t=844s) Stickman
+* [14:51](https://www.youtube.com/watch?v=p8Yq-HuX6Uw&t=891s) Shadow of Warrior
+* [16:07](https://www.youtube.com/watch?v=p8Yq-HuX6Uw&t=967s) minecraft different version 
+* [17:05](https://www.youtube.com/watch?v=p8Yq-HuX6Uw&t=1025s) Conclusion
+</details>
