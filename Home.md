@@ -1,5 +1,7 @@
 <div align="center">🛠 Under Construction 🛠
 
+***
+
 
 # Welcome to the R36S Handheld Wiki!
 
@@ -32,7 +34,9 @@
 ### [Retro Handhelds Discord](https://discord.gg/retrohandhelds)
 
 ***
-If you have any suggestions or questions, please contact me [here](https://www.reddit.com/user/_manster_/). Thanks!
+If you have any suggestions or questions, please contact me [here](https://www.reddit.com/user/_manster_/) or leave a message in under [Discussions](https://github.com/manster-zz/R36S-LINKS/discussions). Thanks!
+
+***
 
 🛠 Under Construction 🛠
 </div>
