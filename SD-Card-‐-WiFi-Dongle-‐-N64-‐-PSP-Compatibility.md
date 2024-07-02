@@ -195,7 +195,7 @@ https://docs.google.com/spreadsheets/d/1gWxtr-GmwWop-_qGUq022RXxK2aTLpPg9Qra68TQ
 * [24:38](https://www.youtube.com/watch?v=7La_l-Gmz_g&t=1478s) the end
 </details>
 
-### PSP | Dreamcast(by Jacek Rusin) (02/2024)
+### PSP | Dreamcast | NeoGeo (by Jacek Rusin) (02/2024)
 * https://www.youtube.com/watch?v=PP16EeVhybI
 <details>
 <summary>CLICK HERE for a game list</summary>
@@ -212,4 +212,41 @@ https://docs.google.com/spreadsheets/d/1gWxtr-GmwWop-_qGUq022RXxK2aTLpPg9Qra68TQ
 * [22:30](https://www.youtube.com/watch?v=PP16EeVhybI&t=1350s) Dantes Inferno - PSP 
 * [23:06](https://www.youtube.com/watch?v=PP16EeVhybI&t=1386s) Gundam - Dreamcast 
 * [24:54](https://www.youtube.com/watch?v=PP16EeVhybI&t=1494s) Conclusion
+</details>
+
+### PSP (by Jacek Rusin) (01/2024)
+* https://www.youtube.com/watch?v=ZrpqXvDdtZ4
+<details>
+<summary>CLICK HERE for a game list</summary>
+
+* [00:00](https://www.youtube.com/watch?v=ZrpqXvDdtZ4&t=0s) let's go 
+* [01:36](https://www.youtube.com/watch?v=ZrpqXvDdtZ4&t=96s) NFS Shift 
+* [04:05](https://www.youtube.com/watch?v=ZrpqXvDdtZ4&t=245s) Little Big Planet 
+* [07:20](https://www.youtube.com/watch?v=ZrpqXvDdtZ4&t=440s) Prince of Persia
+* [10:11](https://www.youtube.com/watch?v=ZrpqXvDdtZ4&t=611s) Lords of The Rings
+* [13:32](https://www.youtube.com/watch?v=ZrpqXvDdtZ4&t=812s) Outrun 2006
+* [15:48](https://www.youtube.com/watch?v=ZrpqXvDdtZ4&t=948s) Toca Race Driver 2
+* [19:06](https://www.youtube.com/watch?v=ZrpqXvDdtZ4&t=1146s) SWOS 96/97 Amiga 500
+* [21:01](https://www.youtube.com/watch?v=ZrpqXvDdtZ4&t=1261s) Virtua tennis 3
+* [23:20](https://www.youtube.com/watch?v=ZrpqXvDdtZ4&t=1400s) Fifa Street 2
+* [26:18](https://www.youtube.com/watch?v=ZrpqXvDdtZ4&t=1578s) conclusion 
+* [26:30](https://www.youtube.com/watch?v=ZrpqXvDdtZ4&t=1590s) Info about BIOS
+</details>
+
+### PSP | Dreamcast | Sega | Amiga 500 (by Jacek Rusin) (01/2024)
+* https://www.youtube.com/watch?v=Lmgy4D274Xo
+<details>
+<summary>CLICK HERE for a game list</summary>
+
+* [00:00](https://www.youtube.com/watch?v=Lmgy4D274Xo&t=0s) Let's go 
+* [01:17](https://www.youtube.com/watch?v=Lmgy4D274Xo&t=77s) Ben 10 
+* [05:27](https://www.youtube.com/watch?v=Lmgy4D274Xo&t=327s) G.I. Joe
+* [08:44](https://www.youtube.com/watch?v=Lmgy4D274Xo&t=524s) Manhunt 2
+* [12:40](https://www.youtube.com/watch?v=Lmgy4D274Xo&t=760s) Undead Knights
+* [15:18](https://www.youtube.com/watch?v=Lmgy4D274Xo&t=918s) House Of Dead - Dreamcast 
+* [17:39](https://www.youtube.com/watch?v=Lmgy4D274Xo&t=1059s) Pitfall - Sega32
+* [19:39](https://www.youtube.com/watch?v=Lmgy4D274Xo&t=1179s) Earthworm Jim - Sega cd
+* [20:34](https://www.youtube.com/watch?v=Lmgy4D274Xo&t=1234s) Alien Syndrom 
+* [25:49](https://www.youtube.com/watch?v=Lmgy4D274Xo&t=1549s) Rick Dangerous - Amiga 500
+* [28:14](https://www.youtube.com/watch?v=Lmgy4D274Xo&t=1694s) final comment
 </details>
