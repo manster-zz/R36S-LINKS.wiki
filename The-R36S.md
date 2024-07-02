@@ -1,6 +1,11 @@
 Facts about the R36S Handheld Emulator Console.
 
 ***
+Brand: Game Console
+
+Release date: 10/2024
+
+Price (average) : $40
 
 
 # Specs
@@ -8,8 +13,14 @@ Facts about the R36S Handheld Emulator Console.
 
 | Specification      <br> | Detail                |
 | ----------------------- | --------------------- |
-| CPU<br>                 | Rockchip RK3326       |
-| GPU<br>                 | Mali-G31              |
+| SoC<br>                 | Rockchip RK3326       |
+| CPU<br>                 | Cortex-A35        |
+| CPU Cores                 | 4 Cores       |
+| CPU Threads                | 4 Threads       |
+| GPU Clock Speed                 | 1.3-1.5 GHz             |
+| Architecture                | ARM       |
+| GPU<br>                 | Mali-G31 MP2             |
+| GPU Clock Speed                 | 650 MHz             |
 | RAM<br>                 | 1GB DDR3L             |
 | Screen<br>              | 3.5"                  |
 | Aspect Ratio            | 4:3                   |
@@ -17,13 +28,46 @@ Facts about the R36S Handheld Emulator Console.
 | Speaker                 | Mono 8W speaker       |
 | OS                      | Linux                 |
 | Storage                 | 2x microSD card slots |
-| Battery                 | 3200mAh               |
-| Dimensions              | 17.4 × 8.4 × 2.1 cm   |
-| Weight                  | 200 g<br>             |
+| Battery                 | ? 3200mAh  ?             |
+| Dimensions              | ? 17.4 × 8.4 × 2.1 cm ?   |
+| Weight                  | 187 g<br>             |
 
 
 ***
 
+# Reviews
+
+<details>
+<summary>CLICK HERE TO EXPAND</summary>
+
+> ### I Can't Believe This is Only $40 -- R36S Review (by Retro Game Corps)
+> https://www.youtube.com/watch?v=1JazW_Rf0Ko
+
+> <a href="http://www.youtube.com/watch?feature=player_embedded&v=1JazW_Rf0Ko
+> " target="_blank"><img src="http://img.youtube.com/vi/1JazW_Rf0Ko/0.jpg" 
+> alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
+
+
+> ### The New R36S is a FUNTASTIC Value for $47 (Review) (by Retro Handhelds)
+> https://www.youtube.com/watch?v=w41YLvNqZE4
+
+> <a href="http://www.youtube.com/watch?feature=player_embedded&v=w41YLvNqZE4
+> " target="_blank"><img src="http://img.youtube.com/vi/w41YLvNqZE4/0.jpg" 
+> alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
+
+
+
+> ### The R36S 8 Months Later: Still The King of Ultra-Budget Retro Handhelds? (by GravelWare)
+> https://www.youtube.com/watch?v=l9a2mEFkB4s
+
+> <a href="http://www.youtube.com/watch?feature=player_embedded&v=l9a2mEFkB4s
+> " target="_blank"><img src="http://img.youtube.com/vi/l9a2mEFkB4s/0.jpg" 
+> alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
+
+
+</details>
+
+***
 
 # Colors
 
