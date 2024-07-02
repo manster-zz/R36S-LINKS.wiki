@@ -1,7 +1,7 @@
 <div align="center">🛠 Under Construction 🛠
 
 
-# Welcome to the R36S Handheld wiki!
+# Welcome to the R36S Handheld Wiki!
 
 
 
@@ -21,13 +21,13 @@
 ### [Misc Links and Other Handhelds](https://github.com/manster-zz/R36S-LINKS/wiki/Misc-Links-and-Other-Handhelds)
 
 ***
-![](https://i.imgur.com/pXxojUo.png)
+[![](https://i.imgur.com/pXxojUo.png)](https://www.reddit.com/r/R36S/)
 
 ### [r/R36S](https://www.reddit.com/r/R36S/)
 
 ***
 
-![](https://i.imgur.com/aYRrnMu.png)
+[![](https://i.imgur.com/aYRrnMu.png)](https://discord.gg/retrohandhelds)
 
 ### [Retro Handhelds Discord](https://discord.gg/retrohandhelds)
 
