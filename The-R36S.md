@@ -1,15 +1,26 @@
-Facts about the R36S Handheld Emulator Console.
+# Table of Contents
+
+- [Specs](#specs)
+- [Reviews](#reviews)
+- [Colors](#colors)
+- [Different Boxes and Labels](#different-boxes-and-labels)
+
+
+
+
+
 
 ***
+
+
+
+# Specs
+
 Brand: Game Console
 
 Release date: 10/2024
 
 Price (average) : $40
-
-
-# Specs
-
 
 | Specification      <br> | Detail                |
 | ----------------------- | --------------------- |
