@@ -1,11 +1,11 @@
 # Table of Contents
 - [General Guides](#general-guides)
+- [Transfering files via WiFi](#transfering-files-via-wifi)
 - [RetroArch Guides](#retroarch-guides)
 
 ***
 
 # General Guides
-
 
 #### R36S Recommendations Thread
 * https://www.reddit.com/r/R36S/comments/1bds569/recommendations_thread/
@@ -16,6 +16,16 @@
 
 #### Scraping Guide (Artbox, Screenshots, Preview Images,...)
 * https://www.youtube.com/watch?v=ZH1gSxvHmPU
+
+***
+
+# Transfering files via WiFi
+#### ArkOS
+* https://github.com/christianhaitian/arkos/wiki/Frequently-Asked-Questions---rg351mp#q-how-do-i-ssh-into-arkos
+
+#### AmberELEC
+* https://amberelec.org/guides/transferring-files#network-transfer-via-wifi-or-otg-network-adapters
+
 
 ***
 
