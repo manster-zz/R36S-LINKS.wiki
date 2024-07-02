@@ -7,6 +7,7 @@
 
 ***
 
+
 # SD Cards
 The R36S has 2 microSD card slots. Users can choose between a 1 card and a 2 card setup (explained in the [guides](https://github.com/manster-zz/R36S-LINKS/wiki/Guides-%E2%80%90-Tutorials-%E2%80%90-How%E2%80%90To's)).
 
@@ -46,7 +47,15 @@ https://docs.google.com/spreadsheets/d/1gWxtr-GmwWop-_qGUq022RXxK2aTLpPg9Qra68TQ
 
 # Game Compatability Videos
 
-### PSP | N64 (by Jacek Rusin) (05/2024)
+### Tests by Jacek Rusin for his YouTube community
+
+> [!NOTE]  
+> He has tested a lot of different PSP, N64, Dreamcast and other emulated system. I can also recommend his tutorials and emulation settings guides.
+
+<details>
+<summary>CLICK HERE TO EXPAND</summary>
+
+#### PSP | N64 (by Jacek Rusin) (05/2024)
 * https://www.youtube.com/watch?v=pt3M6P0zzcc
 <details>
 <summary>CLICK HERE for a game list</summary>
@@ -61,7 +70,7 @@ https://docs.google.com/spreadsheets/d/1gWxtr-GmwWop-_qGUq022RXxK2aTLpPg9Qra68TQ
 * [18:02](https://www.youtube.com/watch?v=pt3M6P0zzcc&t=1082s) Outrun - Saturn
 </details>
 
-### N64 (by Jacek Rusin) (04/2024)
+#### N64 (by Jacek Rusin) (04/2024)
 * https://www.youtube.com/watch?v=0tqANFiFy0I
 <details>
 <summary>CLICK HERE for a game list</summary>
@@ -84,7 +93,7 @@ https://docs.google.com/spreadsheets/d/1gWxtr-GmwWop-_qGUq022RXxK2aTLpPg9Qra68TQ
 * [30:32](https://www.youtube.com/watch?v=0tqANFiFy0I&t=1832s) Conclusion
 </details>
 
-### Amiga 500 (by Jacek Rusin) (04/2024)
+#### Amiga 500 (by Jacek Rusin) (04/2024)
 * https://www.youtube.com/watch?v=Wvqhh02VEd4
 <details>
 <summary>CLICK HERE for a game list</summary>
@@ -103,7 +112,7 @@ https://docs.google.com/spreadsheets/d/1gWxtr-GmwWop-_qGUq022RXxK2aTLpPg9Qra68TQ
 * [24:52](https://www.youtube.com/watch?v=Wvqhh02VEd4&t=1492s) conclusion
 </details>
 
-### Sega Saturn (by Jacek Rusin) (03/2024)
+#### Sega Saturn (by Jacek Rusin) (03/2024)
 * https://www.youtube.com/watch?v=l0GC2wjXZ-4
 <details>
 <summary>CLICK HERE for a game list</summary>
@@ -121,7 +130,7 @@ https://docs.google.com/spreadsheets/d/1gWxtr-GmwWop-_qGUq022RXxK2aTLpPg9Qra68TQ
 * [20:41](https://www.youtube.com/watch?v=l0GC2wjXZ-4&t=1241s) Conclusion
 </details>
 
-### PSP (by Jacek Rusin) (03/2024)
+#### PSP (by Jacek Rusin) (03/2024)
 * https://www.youtube.com/watch?v=yWwcg2cBunc
 <details>
 <summary>CLICK HERE for a game list</summary>
@@ -137,7 +146,8 @@ https://docs.google.com/spreadsheets/d/1gWxtr-GmwWop-_qGUq022RXxK2aTLpPg9Qra68TQ
 * [24:27](https://www.youtube.com/watch?v=yWwcg2cBunc&t=1467s) conclusion
 </details>
 
-### Pico-8 (by Jacek Rusin) (03/2024)
+
+#### Pico-8 (by Jacek Rusin) (03/2024)
 * https://www.youtube.com/watch?v=ld3sqjrZuGM
 <details>
 <summary>CLICK HERE for a game list</summary>
@@ -156,7 +166,7 @@ https://docs.google.com/spreadsheets/d/1gWxtr-GmwWop-_qGUq022RXxK2aTLpPg9Qra68TQ
 * [14:15](https://www.youtube.com/watch?v=ld3sqjrZuGM&t=855s) Conclusion
 </details>
 
-### PSP Homebrew Games (by Jacek Rusin) (02/2024)
+#### PSP Homebrew Games (by Jacek Rusin) (02/2024)
 * https://www.youtube.com/watch?v=p8Yq-HuX6Uw
 <details>
 <summary>CLICK HERE for a game list</summary>
@@ -177,7 +187,7 @@ https://docs.google.com/spreadsheets/d/1gWxtr-GmwWop-_qGUq022RXxK2aTLpPg9Qra68TQ
 </details>
 
 
-### PSP (by Jacek Rusin) (02/2024)
+#### PSP (by Jacek Rusin) (02/2024)
 * https://www.youtube.com/watch?v=7La_l-Gmz_g
 <details>
 <summary>CLICK HERE for a game list</summary>
@@ -195,7 +205,7 @@ https://docs.google.com/spreadsheets/d/1gWxtr-GmwWop-_qGUq022RXxK2aTLpPg9Qra68TQ
 * [24:38](https://www.youtube.com/watch?v=7La_l-Gmz_g&t=1478s) the end
 </details>
 
-### PSP | Dreamcast | NeoGeo (by Jacek Rusin) (02/2024)
+#### PSP | Dreamcast | NeoGeo (by Jacek Rusin) (02/2024)
 * https://www.youtube.com/watch?v=PP16EeVhybI
 <details>
 <summary>CLICK HERE for a game list</summary>
@@ -214,7 +224,7 @@ https://docs.google.com/spreadsheets/d/1gWxtr-GmwWop-_qGUq022RXxK2aTLpPg9Qra68TQ
 * [24:54](https://www.youtube.com/watch?v=PP16EeVhybI&t=1494s) Conclusion
 </details>
 
-### PSP (by Jacek Rusin) (01/2024)
+#### PSP (by Jacek Rusin) (01/2024)
 * https://www.youtube.com/watch?v=ZrpqXvDdtZ4
 <details>
 <summary>CLICK HERE for a game list</summary>
@@ -233,7 +243,7 @@ https://docs.google.com/spreadsheets/d/1gWxtr-GmwWop-_qGUq022RXxK2aTLpPg9Qra68TQ
 * [26:30](https://www.youtube.com/watch?v=ZrpqXvDdtZ4&t=1590s) Info about BIOS
 </details>
 
-### PSP | Dreamcast | Sega | Amiga 500 (by Jacek Rusin) (01/2024)
+#### PSP | Dreamcast | Sega | Amiga 500 (by Jacek Rusin) (01/2024)
 * https://www.youtube.com/watch?v=Lmgy4D274Xo
 <details>
 <summary>CLICK HERE for a game list</summary>
@@ -249,4 +259,52 @@ https://docs.google.com/spreadsheets/d/1gWxtr-GmwWop-_qGUq022RXxK2aTLpPg9Qra68TQ
 * [20:34](https://www.youtube.com/watch?v=Lmgy4D274Xo&t=1234s) Alien Syndrom 
 * [25:49](https://www.youtube.com/watch?v=Lmgy4D274Xo&t=1549s) Rick Dangerous - Amiga 500
 * [28:14](https://www.youtube.com/watch?v=Lmgy4D274Xo&t=1694s) final comment
+</details>
+</details>
+
+***
+
+### Even more tests by Jacek Rusin
+<details>
+<summary>CLICK HERE TO EXPAND</summary>
+
+* https://www.youtube.com/watch?v=R1FRKH8SVmI
+* https://www.youtube.com/watch?v=plYlna_6UZg
+* https://www.youtube.com/watch?v=Tw0tp9Jvie4
+* https://www.youtube.com/watch?v=BwGw4IewEHA
+* https://www.youtube.com/watch?v=vPCPPodXqEQ
+* https://www.youtube.com/watch?v=RZVWsWxBiU8
+* https://www.youtube.com/watch?v=7HA5KerJDk4
+* https://www.youtube.com/watch?v=iS0ng1H1XzU
+* https://www.youtube.com/watch?v=H22DoleBI9U
+* https://www.youtube.com/watch?v=YWOuGsZGeyg
+* https://www.youtube.com/watch?v=s_koqUilufU
+* https://www.youtube.com/watch?v=d28XLkW_YKI
+* https://www.youtube.com/watch?v=S6iLaklxnGs
+* https://www.youtube.com/watch?v=OLi3KG_-G7A
+* https://www.youtube.com/watch?v=3l4MSsg4U20
+</details>
+
+***
+
+### Game Compatibility Playlist - Mostly Ports (by kadeshar)
+
+* https://www.youtube.com/watch?v=r1m8LeHqp_Q&list=PLOjP9sYKFs7zMw8dKk6FRiyjKUsXsBYUr
+
+> [!NOTE]  
+>  Every game in this Playlist has installation instructions in the video description.
+
+<details>
+<summary>CLICK HERE TO EXPAND</summary>
+
+* Half-Life 2 [PC]
+* Star Wars Jedi Knight: Jedi Academy with mod [PC]
+* Star Wars Tie Fighter [DOS] 
+* Return to Castle Wolfenstein [PC]
+* Half-Life [PC]
+* Star Wars Racer [Dreamcast]
+* GTA Vice City [PC]
+* Diablo [PC]
+* The Elder Scrolls II: Daggerfall [DOS]
+* Portal [Port][Beta]
 </details>
