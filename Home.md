@@ -34,7 +34,7 @@
 ### [Retro Handhelds Discord](https://discord.gg/retrohandhelds)
 
 ***
-If you have any suggestions or questions, please contact me [here](https://www.reddit.com/user/_manster_/) or leave a message in under [Discussions](https://github.com/manster-zz/R36S-LINKS/discussions). Thanks!
+If you have any suggestions or questions, please contact me [here](https://www.reddit.com/user/_manster_/) or leave a message under [Discussions](https://github.com/manster-zz/R36S-LINKS/discussions). Thanks!
 
 ***
 
