@@ -5,14 +5,7 @@
 - [Colors](#colors)
 - [Different Boxes and Labels](#different-boxes-and-labels)
 
-
-
-
-
-
 ***
-
-
 
 # Specs
 
@@ -85,18 +78,33 @@ Price (average) : $40
 <details>
 <summary>CLICK HERE TO EXPAND</summary>
 
+***
+
+
+- [White](#white)
+- [Transparent Black](#transparent-black)
+- [Transparent purple](#transparent-purple)
+- [Red](#red)
+- [Transparent Orange](#transparent-orange)
+- [Transparent Blue](#transparent-blue)
+
 ### White
-![](https://i.imgur.com/Ys6cSrr.png)
+<img src="https://i.imgur.com/Ys6cSrr.png" width="300">
+
 ### Transparent Black
-![](https://i.imgur.com/keEK2d0.png)
+<img src="https://i.imgur.com/keEK2d0.png" width="300">
+
 ### Transparent purple
-![](https://i.imgur.com/aJabw1E.png)
+<img src="https://i.imgur.com/aJabw1E.png" width="300">
+
 ### Red
-![](https://i.imgur.com/SUPAZ2R.png)
+<img src="https://i.imgur.com/SUPAZ2R.png" width="300">
+
 ### Transparent Orange
-![](https://i.imgur.com/kINxaER.jpg)
+<img src="https://i.imgur.com/kINxaER.jpg" width="300">
+
 ### Transparent Blue
-![](https://i.imgur.com/njjeUX9.png)
+<img src="https://i.imgur.com/njjeUX9.png" width="300">
 </details>
 
 ***
@@ -111,72 +119,72 @@ Price (average) : $40
  
 Thanks to **u/norucus** for helping me in this section.
 
-## Typo on the back label
+### Typo on the back label
 ![](https://i.imgur.com/oL88LHt.png)
 
-## GAME MASTER
+##ä GAME MASTER
 ![](https://i.imgur.com/BK6wEf7.jpeg)
 ![](https://i.imgur.com/sZ4cluU.png)
 
 ***
 
-## GAME CONSOLE ("WOW") #1
+### GAME CONSOLE ("WOW") #1
 ![](https://i.imgur.com/Zi5oLPw.jpeg)
 ![](https://i.imgur.com/5SVUFRQ.png)
 
 ***
 
-## GAME CONSOLE ("WOW") #2
+### GAME CONSOLE ("WOW") #2
 ![](https://i.imgur.com/Mgx0ThP.jpeg)
 
 ***
 
-## GAME CONSOLE ("WOW") #3
+### GAME CONSOLE ("WOW") #3
 ![](https://i.imgur.com/vsV2s7n.jpeg)
 
 ***
 
-## GAME CONSOLE ("GO")
+### GAME CONSOLE ("GO")
 ![](https://i.imgur.com/YQQqPRY.jpeg)
 ![](https://i.imgur.com/RF4y2MA.png)
 
 ***
 
-## GAME CONSOLE #1
+### GAME CONSOLE #1
 ![](https://i.imgur.com/HzbYAbS.jpeg)
 
 ***
 
-## GAME CONSOLE #2
+### GAME CONSOLE #2
 ![](https://i.imgur.com/A5JPjkC.jpeg)
 
 ***
 
-## HANDHELD GAMECONSOLE
+### HANDHELD GAMECONSOLE
 ![](https://i.imgur.com/qt0JU89.jpeg)
 ![](https://i.imgur.com/FTgFz3J.png)
 
 
 ***
 
-## POCKET BOY 
+### POCKET BOY 
 ![](https://i.imgur.com/dIYiL8X.jpeg)
 ![](https://i.imgur.com/qIkqTUD.jpeg)
 
 
 ***
 
-## GAME CONSOLE #3
+### GAME CONSOLE #3
 ![](https://i.imgur.com/gZQnLw2.jpeg)
 
 ***
 
-## GAME CONSOLE #4
+### GAME CONSOLE #4
 ![](https://i.imgur.com/3Tus8DC.jpeg)
 
 ***
 
-## LTAB01 GAMING CONSOLE
+### LTAB01 GAMING CONSOLE
 ![](https://i.imgur.com/16Nqoas.jpeg)
 
 </details>
