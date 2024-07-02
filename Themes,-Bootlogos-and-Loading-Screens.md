@@ -36,7 +36,7 @@
 ***
 # Guides
 
-#### GIF Loading files (Guide included)
+#### ArkOS GIF Loading files (Guide included)
 * https://www.reddit.com/r/R36S/comments/1c3ncqe/gif_loading_files_update_ark_os_first_before_using/
 
 #### How to change theme on R36S console | CUSTOMIZE DESIGN THEME IN ARKOS
