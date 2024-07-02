@@ -3,7 +3,7 @@
 
 # Welcome to the R36S Handheld wiki!
 
-If you have any suggestions or questions, please contact me [here](https://www.reddit.com/user/_manster_/). Thanks!
+
 
 ***
 <img src="https://i.imgur.com/3Ps61HC.jpeg"  width="300" height="300" />
@@ -30,6 +30,9 @@ If you have any suggestions or questions, please contact me [here](https://www.r
 ![](https://i.imgur.com/aYRrnMu.png)
 
 ### [Retro Handhelds Discord](https://discord.gg/retrohandhelds)
+
+***
+If you have any suggestions or questions, please contact me [here](https://www.reddit.com/user/_manster_/). Thanks!
 
 🛠 Under Construction 🛠
 </div>
