@@ -79,7 +79,8 @@ Price (average) : $40
 
 # Different Display / Screen Versions
 
-There are at least 5 different screen versions for the R36S which can cause problems (black screen) for users that are not following tutorials thoroughly. Please refer to the [Guides Section](https://github.com/manster-zz/R36S-LINKS/wiki/Guides-%E2%80%90-Tutorials-%E2%80%90-How%E2%80%90To's) for more information, how to identify the version of your display and how to fix the black screen issue.
+> [!CAUTION]
+> There are at least 5 different screen versions for the R36S that often cause problems (black screen for example) for users that are not following tutorials thoroughly. Please read the [Guides](https://github.com/manster-zz/R36S-LINKS/wiki/Guides-%E2%80%90-Tutorials-%E2%80%90-How%E2%80%90To's) carefully for more information, how to identify the version of your display and how to fix the black screen issue.
 
 ***
 
