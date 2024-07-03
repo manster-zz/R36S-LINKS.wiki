@@ -11,7 +11,7 @@
 ***
 
 >[!TIP]
-> The most recommended Firmwares are Community Maintained ArkOS and AmberELEC.
+> The recommended Firmwares are Community Maintained ArkOS. AmberELEC and ROCKNIX.
 
 ***
 
