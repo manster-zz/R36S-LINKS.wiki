@@ -220,7 +220,7 @@ Thanks to **u/norucus** for helping me in this section.
 
 ### GAME CONSOLE ("GO")
 
-> [The R36S Clone](https://github.com/manster-zz/R36S-LINKS/wiki/The-R36S/_edit#r36s-clone) gets shipped in these according to reddit and aliexpress reviews. (07/2024)
+> [The R36S Clone](https://github.com/manster-zz/R36S-LINKS/wiki/The-R36S#r36s-clone--revision) gets shipped in these according to reddit and aliexpress reviews. (07/2024)
 
 <img src="https://i.imgur.com/YQQqPRY.jpeg" width="300">
 <img src="https://i.imgur.com/RF4y2MA.png" width="200">
