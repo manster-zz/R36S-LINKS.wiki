@@ -197,7 +197,7 @@ Thanks to **u/norucus** for helping me in this section.
 
 ### POCKET BOY 
 
-> Transparent Blue devices get shipped in these usually
+> Transparent Blue devices get shipped in these usually.
 
 <img src="https://i.imgur.com/dIYiL8X.jpeg" width="300">
 <img src="https://i.imgur.com/qIkqTUD.jpeg" width="200">
@@ -211,7 +211,7 @@ Thanks to **u/norucus** for helping me in this section.
 
 ### GAME CONSOLE ("GO")
 
-> This is a clone of the R36S according to reddit, with different button feel. (07/2024)
+> [The R36S Clone](https://github.com/manster-zz/R36S-LINKS/wiki/The-R36S/_edit#r36s-clone) gets shipped in these according to reddit and aliexpress reviews. (07/2024)
 
 <img src="https://i.imgur.com/YQQqPRY.jpeg" width="300">
 <img src="https://i.imgur.com/RF4y2MA.png" width="200">
@@ -224,28 +224,37 @@ Thanks to **u/norucus** for helping me in this section.
 
 The R36S is the successor of the R35S, which is a clone of the Powkiddy RGB20, which is basically a clone of the ANBERNIC RG351MP.
 
-[<img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/0fcb1523-d930-4dbe-b891-e4d581efe357"  width="500" />](https://github.com/manster-zz/R36S-LINKS/assets/876960/0fcb1523-d930-4dbe-b891-e4d581efe357)
+[<img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/0fcb1523-d930-4dbe-b891-e4d581efe357"  width="600" />](https://github.com/manster-zz/R36S-LINKS/assets/876960/0fcb1523-d930-4dbe-b891-e4d581efe357)
 
-In June of 2024, vendor(s) on aliexpress were sending out new "R36S+" models with a few differences to the original R36S. There are discussions on reddit [here](https://www.reddit.com/r/R36S/comments/1dpxh14/new_r36s_update_the_r36s_modelsare_a_major/) and [here](https://www.reddit.com/r/R36S/comments/1dex50s/new_frost_r36s/) about these newer devices.
+### R36S+ Clone
 
-[<img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/1661a96d-3235-4d27-8740-8073a3128bc4"  width="300" />](https://github.com/manster-zz/R36S-LINKS/assets/876960/1661a96d-3235-4d27-8740-8073a3128bc4)
+In June of 2024, vendor(s) on aliexpress were sending out new "R36S+" clones with a few differences to the original R36S. There are discussions on reddit [here](https://www.reddit.com/r/R36S/comments/1dpxh14/new_r36s_update_the_r36s_modelsare_a_major/) and [here](https://www.reddit.com/r/R36S/comments/1dex50s/new_frost_r36s/) about these newer devices.  Biggest changes are:
 
-[<img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/a732b961-78ea-4bfa-a526-423a53c38db5"  width="300" />](https://github.com/manster-zz/R36S-LINKS/assets/876960/a732b961-78ea-4bfa-a526-423a53c38db5)
+* The holes around the joysticks are smaller
+* The buttons feel different
+* Green LED light instead of blue
+
+[<img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/1661a96d-3235-4d27-8740-8073a3128bc4"  width="250" />](https://github.com/manster-zz/R36S-LINKS/assets/876960/1661a96d-3235-4d27-8740-8073a3128bc4)
+
+[<img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/a732b961-78ea-4bfa-a526-423a53c38db5"  width="250" />](https://github.com/manster-zz/R36S-LINKS/assets/876960/a732b961-78ea-4bfa-a526-423a53c38db5)
+
+[<img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/dbda7b49-90be-4b74-9c1c-3c113b3e8c9d"  width="90" />](https://github.com/manster-zz/R36S-LINKS/assets/876960/dbda7b49-90be-4b74-9c1c-3c113b3e8c9d)
+
 
 ***
 
 # Other "GAME CONSOLE" devices
 
-The R36S is a bit longer and has a different button layout than the [R35S](https://www.youtube.com/watch?v=sM7tBkRTWUY). 
+The [R35S](https://www.youtube.com/watch?v=sM7tBkRTWUY) is a bit shorter and has a different button layout than the R36S. 
 
 The [R33S](https://www.youtube.com/watch?v=ph71tLt_YUw) is a clone of the [Miyoo Mini+](https://www.youtube.com/watch?v=PfclsJzeyr0).
 
 ### R33S vs R35S vs R36S
 
-[<img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/7348e57e-83e6-413a-8499-c9fcfcce3a63"  width="500" />](https://github.com/manster-zz/R36S-LINKS/assets/876960/7348e57e-83e6-413a-8499-c9fcfcce3a63)
+[<img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/7348e57e-83e6-413a-8499-c9fcfcce3a63"  width="400" />](https://github.com/manster-zz/R36S-LINKS/assets/876960/7348e57e-83e6-413a-8499-c9fcfcce3a63)
 
 ### R33S vs Miyoo Mini+
 
-[<img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/cb621606-b7a1-45d5-a9fd-74a555525b45"  width="300" />](https://www.reddit.com/r/MiyooMini/comments/18re418/r33s_vs_miyoo_mini/)
+[<img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/cb621606-b7a1-45d5-a9fd-74a555525b45"  width="250" />](https://www.reddit.com/r/MiyooMini/comments/18re418/r33s_vs_miyoo_mini/)
 
 
