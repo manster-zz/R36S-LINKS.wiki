@@ -7,7 +7,7 @@
 ***
 
 >[!CAUTION]
-> The cheap chinese stock microSD cards causes a lot of problems and can get corrupted/defect any time. Please refer to the [SD Card](https://github.com/manster-zz/R36S-LINKS/wiki/SD-Card-%E2%80%90-WiFi-Dongle-%E2%80%90-N64-%E2%80%90-PSP-Compatibility#sd-cards) section and [Compatibility List](https://github.com/manster-zz/R36S-LINKS/wiki/SD-Card-%E2%80%90-WiFi-Dongle-%E2%80%90-N64-%E2%80%90-PSP-Compatibility#r3xs-tf2-microsd-card-and-wifi-dongle-compatibility-list).
+> The cheap chinese stock microSD cards cause a lot of problems and can get corrupted/defect any time. Please refer to the [SD Card](https://github.com/manster-zz/R36S-LINKS/wiki/SD-Card-%E2%80%90-WiFi-Dongle-%E2%80%90-N64-%E2%80%90-PSP-Compatibility#sd-cards) section and [Compatibility List](https://github.com/manster-zz/R36S-LINKS/wiki/SD-Card-%E2%80%90-WiFi-Dongle-%E2%80%90-N64-%E2%80%90-PSP-Compatibility#r3xs-tf2-microsd-card-and-wifi-dongle-compatibility-list).
 
 ***
 
