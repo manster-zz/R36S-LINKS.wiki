@@ -56,7 +56,8 @@
 [<img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/dae6759e-917e-4a89-95e0-432185435388"  width="300"  />](https://github.com/tech4bot)
 
 
-supports 3 different display panels, fork of AmberELEC
+Debug image, supports 3 different display panels, fork of AmberELEC.
+
 #### Download
 * https://github.com/tech4bot/r35s/releases
 #### Wiki / Documentation / FAQ / How-To
