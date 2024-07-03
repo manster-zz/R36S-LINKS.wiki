@@ -249,8 +249,11 @@ In June of 2024, vendor(s) on aliexpress were sending out new R36S clones (backl
 
 [<img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/a732b961-78ea-4bfa-a526-423a53c38db5"  width="250" />](https://github.com/manster-zz/R36S-LINKS/assets/876960/a732b961-78ea-4bfa-a526-423a53c38db5)
 
-[<img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/dbda7b49-90be-4b74-9c1c-3c113b3e8c9d"  width="90" />](https://github.com/manster-zz/R36S-LINKS/assets/876960/dbda7b49-90be-4b74-9c1c-3c113b3e8c9d)
+[<img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/34f326b0-62f7-4d41-979d-91fe77f07155"  width="250" />](https://github.com/manster-zz/R36S-LINKS/assets/876960/34f326b0-62f7-4d41-979d-91fe77f07155)
 
+[<img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/57b28838-6227-4182-a525-58ebc0c3e5af"  width="250" />](https://github.com/manster-zz/R36S-LINKS/assets/876960/57b28838-6227-4182-a525-58ebc0c3e5af)
+
+[<img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/dbda7b49-90be-4b74-9c1c-3c113b3e8c9d"  width="90" />](https://github.com/manster-zz/R36S-LINKS/assets/876960/dbda7b49-90be-4b74-9c1c-3c113b3e8c9d)
 
 ***
 
