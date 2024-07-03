@@ -9,6 +9,14 @@
 
 
 # SD Cards
+
+***
+
+>[!CAUTION]
+> ⚠️⚠️⚠️ The chinese stock microSD cards cause a lot of problems and can get corrupted/defect any time. Change them as soon as possible.⚠️⚠️⚠️
+
+***
+
 The R36S has 2 microSD card slots. Users can choose between a 1 card and a 2 card setup (explained in the [guides](https://github.com/manster-zz/R36S-LINKS/wiki/Guides-%E2%80%90-Tutorials-%E2%80%90-How%E2%80%90To's)).
 
 * TF1 = OS Card Slot (right)
@@ -18,8 +26,8 @@ The R36S has 2 microSD card slots. Users can choose between a 1 card and a 2 car
 > [!NOTE]  
 > Any SD card should work in TF1 slot. 
 
-> [!CAUTION]  
-> ⚠️ Not every card will work in the TF2 slot, please refer to the following spreadsheet.
+> [!WARNING]  
+> Not every card will work in the TF2 slot, please refer to the following spreadsheet.
 
 # R3XS TF2 microSD Card and WiFi Dongle Compatibility List
 
