@@ -4,6 +4,7 @@
 - [Reviews](#reviews)
 - [Colors](#colors)
 - [Different Boxes and Labels](#different-boxes-and-labels)
+- [Clones Everywhere](#clones-everywhere)
 
 ***
 
@@ -223,4 +224,8 @@ The R36S is the successor of the R35S, which is a clone of the Powkiddy RGB20, w
 [<img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/cdbbe016-d8b0-4ae2-a171-31b9811a7d4b"  width="600" />](https://github.com/manster-zz/R36S-LINKS/assets/876960/cdbbe016-d8b0-4ae2-a171-31b9811a7d4b)
 
 In June of 2024, vendor(s) on aliexpress were sending out new "R36+" models with a few differences to the original R36S. There's a [discussion on reddit](https://www.reddit.com/r/R36S/comments/1dpxh14/new_r36s_update_the_r36s_modelsare_a_major/) about these newer devices.
+
+[<img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/1661a96d-3235-4d27-8740-8073a3128bc4"  width="400" />](https://github.com/manster-zz/R36S-LINKS/assets/876960/1661a96d-3235-4d27-8740-8073a3128bc4)
+
+[<img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/a732b961-78ea-4bfa-a526-423a53c38db5"  width="400" />](https://github.com/manster-zz/R36S-LINKS/assets/876960/a732b961-78ea-4bfa-a526-423a53c38db5)
 
