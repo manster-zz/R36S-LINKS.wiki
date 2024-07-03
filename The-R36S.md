@@ -215,3 +215,12 @@ Thanks to **u/norucus** for helping me in this section.
 <img src="https://i.imgur.com/RF4y2MA.png" width="200">
 
 </details>
+
+# Clones Everywhere
+
+The R36S is the successor of the R35S, which is a clone of the Powkiddy RGB20, which is basically a clone of the ANBERNIC RG351MP.
+
+[<img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/cdbbe016-d8b0-4ae2-a171-31b9811a7d4b"  width="600" />](https://github.com/manster-zz/R36S-LINKS/assets/876960/cdbbe016-d8b0-4ae2-a171-31b9811a7d4b)
+
+In June of 2024, vendor(s) on aliexpress were sending out new "R36+" models with a few differences to the original R36S. There's a [discussion on reddit](https://www.reddit.com/r/R36S/comments/1dpxh14/new_r36s_update_the_r36s_modelsare_a_major/) about these newer devices.
+
