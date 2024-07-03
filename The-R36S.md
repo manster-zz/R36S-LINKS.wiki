@@ -1,14 +1,14 @@
 # Table of Contents
 
-- [Specs](#specs)
+- [Specification](#specification)
 - [Reviews](#reviews)
-- [Colors](#colors)
+- [Different Colors](#different-colors)
 - [Different Boxes and Labels](#different-boxes-and-labels)
-- [Clones Everywhere](#clones-everywhere)
+- [Clone of a Clone of a Clone?](#clone-of-a-clone-of-a-clone)
 
 ***
 
-# Specs
+# Specification
 
 Brand: Game Console
 
@@ -74,7 +74,7 @@ Price (average) : $40
 
 ***
 
-# Colors
+# Different Colors
 
 <details>
 <summary>CLICK HERE TO EXPAND</summary>
@@ -217,15 +217,18 @@ Thanks to **u/norucus** for helping me in this section.
 
 </details>
 
-# Clones Everywhere
+***
+
+# Clone of a Clone of a Clone?
 
 The R36S is the successor of the R35S, which is a clone of the Powkiddy RGB20, which is basically a clone of the ANBERNIC RG351MP.
 
-[<img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/cdbbe016-d8b0-4ae2-a171-31b9811a7d4b"  width="600" />](https://github.com/manster-zz/R36S-LINKS/assets/876960/cdbbe016-d8b0-4ae2-a171-31b9811a7d4b)
+[<img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/0fcb1523-d930-4dbe-b891-e4d581efe357"  width="600" />](https://github.com/manster-zz/R36S-LINKS/assets/876960/0fcb1523-d930-4dbe-b891-e4d581efe357)
 
-In June of 2024, vendor(s) on aliexpress were sending out new "R36+" models with a few differences to the original R36S. There's a [discussion on reddit](https://www.reddit.com/r/R36S/comments/1dpxh14/new_r36s_update_the_r36s_modelsare_a_major/) about these newer devices.
+In June of 2024, vendor(s) on aliexpress were sending out new "R36S+" models with a few differences to the original R36S. There are discussions on reddit [here](https://www.reddit.com/r/R36S/comments/1dpxh14/new_r36s_update_the_r36s_modelsare_a_major/) and [here](https://www.reddit.com/r/R36S/comments/1dex50s/new_frost_r36s/) about these newer devices.
 
 [<img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/1661a96d-3235-4d27-8740-8073a3128bc4"  width="350" />](https://github.com/manster-zz/R36S-LINKS/assets/876960/1661a96d-3235-4d27-8740-8073a3128bc4)
 
 [<img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/a732b961-78ea-4bfa-a526-423a53c38db5"  width="350" />](https://github.com/manster-zz/R36S-LINKS/assets/876960/a732b961-78ea-4bfa-a526-423a53c38db5)
 
+***
