@@ -1,21 +1,24 @@
 # Table of Contents
 
-- [Backup your microSD cards!](#backup-your-microsd-cards)
+- [Backup your stock microSD cards!](#backup-your-stock-microsd-cards)
+- [Change the stock SD card!](#change-the-stock-sd-card)
 - [Written Guides - Tutorials - How-To's](#-written-guides---tutorials---how-tos)
 - [Video Guides - Tutorials - How-To's](#-video-guides---tutorials---how-tos)
 
 ***
 
->[!CAUTION]
-> The cheap chinese stock microSD cards cause a lot of problems and can get corrupted/defect any time. Please refer to the [SD Card](https://github.com/manster-zz/R36S-LINKS/wiki/SD-Card-%E2%80%90-WiFi-Dongle-%E2%80%90-N64-%E2%80%90-PSP-Compatibility#sd-cards) section and [Compatibility List](https://github.com/manster-zz/R36S-LINKS/wiki/SD-Card-%E2%80%90-WiFi-Dongle-%E2%80%90-N64-%E2%80%90-PSP-Compatibility#r3xs-tf2-microsd-card-and-wifi-dongle-compatibility-list).
-
-***
-
-# Backup your microSD cards!
+# Backup your stock microSD cards!
 
 This is the first step you should take before doing anything with your console. Save the contents of the microSD to your computer.
 
 The **g351mp-kernel.dtb** and **rk3326-r35s-linux.dtb** are the most important files. You're probably going to need them in case you have a [Different Screen](https://github.com/manster-zz/R36S-LINKS/wiki/The-R36S#different-display--screen-versions).
+
+***
+
+# Change the stock SD card!
+
+>[!CAUTION]
+> ⚠️ The cheap chinese stock microSD cards cause a lot of problems and can get corrupted/defect any time. Change them as soon as possible. Please refer to the [SD Card](https://github.com/manster-zz/R36S-LINKS/wiki/SD-Card-%E2%80%90-WiFi-Dongle-%E2%80%90-N64-%E2%80%90-PSP-Compatibility#sd-cards) section and [Compatibility List](https://github.com/manster-zz/R36S-LINKS/wiki/SD-Card-%E2%80%90-WiFi-Dongle-%E2%80%90-N64-%E2%80%90-PSP-Compatibility#r3xs-tf2-microsd-card-and-wifi-dongle-compatibility-list).
 
 ***
 
