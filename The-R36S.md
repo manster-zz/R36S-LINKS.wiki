@@ -2,6 +2,7 @@
 - [Overview](#overview)
 - [Specification](#specification)
 - [Reviews](#reviews)
+- [Different Display / Screen Versions](#different-display--screen-versions)
 - [Different Colors](#different-colors)
 - [Different Boxes and Labels](#different-boxes-and-labels)
 - [Clone of a Clone of a Clone?](#clone-of-a-clone-of-a-clone)
@@ -44,7 +45,6 @@ Price (average) : $40
 | Dimensions              | ? 17.4 × 8.4 × 2.1 cm ?   |
 | Weight                  | 187 g<br>             |
 
-
 ***
 
 # Reviews
@@ -59,7 +59,6 @@ Price (average) : $40
 > " target="_blank"><img src="http://img.youtube.com/vi/1JazW_Rf0Ko/0.jpg" 
 > alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
 
-
 > ### The New R36S is a FUNTASTIC Value for $47 (Review) (by Retro Handhelds)
 > https://www.youtube.com/watch?v=w41YLvNqZE4
 
@@ -67,17 +66,20 @@ Price (average) : $40
 > " target="_blank"><img src="http://img.youtube.com/vi/w41YLvNqZE4/0.jpg" 
 > alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
 
-
-
 > ### The R36S 8 Months Later: Still The King of Ultra-Budget Retro Handhelds? (by GravelWare)
 > https://www.youtube.com/watch?v=l9a2mEFkB4s
 
 > <a href="http://www.youtube.com/watch?feature=player_embedded&v=l9a2mEFkB4s
 > " target="_blank"><img src="http://img.youtube.com/vi/l9a2mEFkB4s/0.jpg" 
 > alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
-
-
 </details>
+
+
+***
+
+# Different Display / Screen Versions
+
+There are at least 5 different screen versions for the R36S which can cause problems (black screen) for users that are not following tutorials thoroughly. Please refer to the [Guides Section](https://github.com/manster-zz/R36S-LINKS/wiki/Guides-%E2%80%90-Tutorials-%E2%80%90-How%E2%80%90To's) for more information, how to identify the version of your display and how to fix the black screen issue.
 
 ***
 
@@ -234,9 +236,11 @@ The R36S is the successor of the R35S, which is a clone of the Powkiddy RGB20, w
 
 ### R36S+ Clone
 
-In June of 2024, vendor(s) on aliexpress were sending out new "R36S+" clones with a few differences to the original R36S. There are discussions on reddit [here](https://www.reddit.com/r/R36S/comments/1dpxh14/new_r36s_update_the_r36s_modelsare_a_major/) and [here](https://www.reddit.com/r/R36S/comments/1dex50s/new_frost_r36s/) about these newer devices.  Biggest changes are:
+In June of 2024, vendor(s) on aliexpress were sending out new "R36S+" clones with a few differences to the original R36S. There are discussions on reddit [here](https://www.reddit.com/r/R36S/comments/1dpxh14/new_r36s_update_the_r36s_modelsare_a_major/), [here](https://www.reddit.com/r/R36S/comments/1dex50s/new_frost_r36s/) and [here](https://www.reddit.com/r/R36S/comments/1duca26/those_new_r36s_clones_have_a_green_led/) about these newer devices. Known changes are:
 
 * The holes around the joysticks are smaller
+* Different Joysticks
+* Original Screen
 * The buttons feel different
 * Green LED light instead of blue
 
