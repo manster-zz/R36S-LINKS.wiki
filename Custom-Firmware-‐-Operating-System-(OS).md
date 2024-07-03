@@ -15,6 +15,11 @@
 
 ***
 
+>[!CAUTION]
+> ⚠️ The cheap chinese stock microSD cards cause a lot of problems and can get corrupted/defect any time. Change them as soon as possible. Please refer to the [SD Card](https://github.com/manster-zz/R36S-LINKS/wiki/Compatibility-Lists#sd-cards) section and [Compatibility List](https://github.com/manster-zz/R36S-LINKS/wiki/Compatibility-Lists#r3xs-tf2-microsd-card-and-wifi-dongle-compatibility-list).
+
+***
+
 # ArkOS Community Maintained Image
 [<img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/c8548044-6ffb-42e7-805f-7aa35686895e"  width="200"  />](https://aeolusux.github.io/ArkOS-R3XS/)
 
