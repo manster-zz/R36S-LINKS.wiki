@@ -16,6 +16,8 @@
 ***
 
 # ArkOS Community Maintained Image
+[<img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/c8548044-6ffb-42e7-805f-7aa35686895e"  width="200"  />](https://aeolusux.github.io/ArkOS-R3XS/)
+
 #### Download
 * https://github.com/AeolusUX/ArkOS-R3XS?tab=readme-ov-file#download-links
 #### Wiki / Documentation / FAQ / How-To
@@ -24,13 +26,20 @@
 ***
 
 # AmberELEC
+
+[<img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/73debc7f-8123-445c-b50f-18a6abafce28"  width="300"  />](https://amberelec.org)
+
 #### Download
 * https://github.com/AmberELEC/AmberELEC-prerelease/releases/
 #### Wiki / Documentation / FAQ / How-To
 * https://amberelec.org/guides/getting-started
 
 *** 
+
 # ArkOS
+
+[<img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/1ba003f0-4926-4add-885b-67c41cc1c1f6"  width="300"  />](https://github.com/christianhaitian/arkos/wiki)
+
 #### Download
 * https://github.com/christianhaitian/arkos/releases
 #### Wiki / Documentation / FAQ / How-To
@@ -38,6 +47,10 @@
 
 ***
 # cHAos multi panel R3xS 
+
+[<img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/dae6759e-917e-4a89-95e0-432185435388"  width="300"  />](https://github.com/tech4bot)
+
+
 supports 3 different display panels, fork of AmberELEC
 #### Download
 * https://github.com/tech4bot/r35s/releases
@@ -47,14 +60,20 @@ supports 3 different display panels, fork of AmberELEC
 ***
 
 # ROCKNIX
+
+[<img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/486c32e2-ee2f-491f-9205-24d8bc6fc075"  width="300"  />](https://rocknix.org/)
+
 #### Download
 * https://github.com/ROCKNIX/distribution/releases
 #### Wiki / Documentation / FAQ / How-To
-* https://rocknix.org/
+* https://rocknix.org/devices/unbranded/game-console-r35s-r36s/
 
 ***
 
 # UnofficialOS 
+
+[<img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/c9272deb-5e12-499d-82ae-b19ed63de5fb"  width="300"  />](https://github.com/RetroGFX/UnofficialOS)
+
 Outdated / Last Update Apr 27, 2023
 #### Download
 * https://github.com/RetroGFX/UnofficialOS/releases
@@ -63,6 +82,9 @@ Outdated / Last Update Apr 27, 2023
 
 ***
 # Lakka 
+
+[<img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/76f01f24-fef7-409a-98c3-67099a5ef5e4"  width="300"  />](https://www.lakka.tv/)
+
 Outdated / Official RetroArch Linux distribution
 #### Download
 * https://www.lakka.tv/get/macos/rg351mp/
@@ -72,6 +94,9 @@ Outdated / Official RetroArch Linux distribution
 ***
 
 # Xorg 
+
+[<img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/e9d9a3ea-e807-4352-a5dc-c4788fc132b3"  width="300"  />](https://github.com/OkJacket2022/R36S-Xorg)
+
 XFCE, LXDE and LXQT Desktop Environment on the R36S
 #### Download
 * https://github.com/OkJacket2022/R36S-Xorg/releases
