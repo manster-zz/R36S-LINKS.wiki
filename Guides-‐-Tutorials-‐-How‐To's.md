@@ -1,13 +1,13 @@
 # Table of Contents
 
-- [Backup your stock microSD cards!](#backup-your-stock-microsd-cards)
+- [Backup your stock SD card!](#backup-your-stock-sd-card)
 - [Change the stock SD card!](#change-the-stock-sd-card)
 - [Written Guides - Tutorials - How-To's](#-written-guides---tutorials---how-tos)
 - [Video Guides - Tutorials - How-To's](#-video-guides---tutorials---how-tos)
 
 ***
 
-# Backup your stock microSD cards!
+# Backup your stock SD card!
 
 This is the first step you should take before doing anything with your console. Save the contents of the microSD to your computer.
 
