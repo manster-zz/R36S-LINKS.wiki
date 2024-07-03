@@ -236,7 +236,9 @@ In June of 2024, vendor(s) on aliexpress were sending out new "R36S+" models wit
 
 # Other "GAME CONSOLE" devices
 
-The R36S is a bit longer and has a different button layout than the [R35S](https://www.youtube.com/watch?v=sM7tBkRTWUY). The [R33S](https://www.youtube.com/watch?v=ph71tLt_YUw) is a clone of the [Miyoo Mini+](https://www.youtube.com/watch?v=PfclsJzeyr0).
+The R36S is a bit longer and has a different button layout than the [R35S](https://www.youtube.com/watch?v=sM7tBkRTWUY). 
+
+The [R33S](https://www.youtube.com/watch?v=ph71tLt_YUw) is a clone of the [Miyoo Mini+](https://www.youtube.com/watch?v=PfclsJzeyr0).
 
 ### R33S vs R35S vs R36S
 
