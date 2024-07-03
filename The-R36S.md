@@ -235,9 +235,9 @@ The R36S is the successor of the R35S, which is a clone of the Powkiddy RGB20, w
 
 [<img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/0fcb1523-d930-4dbe-b891-e4d581efe357"  width="600" />](https://github.com/manster-zz/R36S-LINKS/assets/876960/0fcb1523-d930-4dbe-b891-e4d581efe357)
 
-### R36S+ Clone
+### R36S Clone / Revision
 
-In June of 2024, vendor(s) on aliexpress were sending out new "R36S+" clones with a few differences to the original R36S. There are discussions on reddit [here](https://www.reddit.com/r/R36S/comments/1dpxh14/new_r36s_update_the_r36s_modelsare_a_major/), [here](https://www.reddit.com/r/R36S/comments/1dex50s/new_frost_r36s/) and [here](https://www.reddit.com/r/R36S/comments/1duca26/those_new_r36s_clones_have_a_green_led/) about these newer devices. Known changes are:
+In June of 2024, vendor(s) on aliexpress were sending out new R36S clones (backlabel is R35S+) with a few differences to the original R36S. There are discussions on reddit [here](https://www.reddit.com/r/R36S/comments/1dpxh14/new_r36s_update_the_r36s_modelsare_a_major/), [here](https://www.reddit.com/r/R36S/comments/1dex50s/new_frost_r36s/) and [here](https://www.reddit.com/r/R36S/comments/1duca26/those_new_r36s_clones_have_a_green_led/) about these newer devices. Known changes are:
 
 * The holes around the joysticks are smaller
 * Different Joysticks
