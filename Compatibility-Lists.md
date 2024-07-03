@@ -13,7 +13,7 @@
 ***
 
 >[!CAUTION]
-> ⚠️ The chinese stock microSD cards cause a lot of problems and can get corrupted/defect any time. Change them as soon as possible.
+> ⚠️ The stock microSD cards cause a lot of problems and can get corrupted/defect any time. Change them as soon as possible.
 
 ***
 
