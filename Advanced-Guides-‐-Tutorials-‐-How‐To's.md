@@ -1,7 +1,8 @@
 # Table of Contents
 - [General Guides](#general-guides)
-- [Transfering files via WiFi](#transfering-files-via-wifi)
 - [RetroArch Guides](#retroarch-guides)
+- [Transfering files via WiFi](#transfering-files-via-wifi)
+- [Cloud Saves- Syncthing and Backups](#cloud-saves--syncthing-and-backups)
 
 ***
 
@@ -20,16 +21,6 @@
 
 ***
 
-# Transfering files via WiFi
-#### ArkOS
-* https://github.com/christianhaitian/arkos/wiki/Frequently-Asked-Questions---rg351mp#q-how-do-i-ssh-into-arkos
-
-#### AmberELEC
-* https://amberelec.org/guides/transferring-files#network-transfer-via-wifi-or-otg-network-adapters
-
-
-***
-
 # RetroArch Guides
 
 #### RetroArch Starter Guide (Core options, RetroAchievements, Cheats,...)
@@ -43,3 +34,30 @@
 
 #### Official RetroArch / Libretro Documentation
 * https://docs.libretro.com/
+
+***
+
+# Transfering files via WiFi
+
+#### ArkOS
+* https://github.com/christianhaitian/arkos/wiki/Frequently-Asked-Questions---rg351mp#q-how-do-i-ssh-into-arkos
+
+#### AmberELEC
+* https://amberelec.org/guides/transferring-files#network-transfer-via-wifi-or-otg-network-adapters
+
+#### ROCKNIX
+* https://rocknix.org/play/add-games/#option-1-network-transfer
+
+***
+
+# Cloud Saves- Syncthing and Backups
+
+#### ArkOS
+* https://lenord.me/posts/syncthing_arkos/
+* https://github.com/ridgekuhn/arklone-arkos?tab=readme-ov-file#arklone
+
+#### AmberELEC
+* https://amberelec.org/guides/getting-to-know-amberelec#cloud-backup
+
+#### ROCKNIX
+* https://rocknix.org/configure/cloud-sync/
