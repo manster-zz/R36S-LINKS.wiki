@@ -12,9 +12,32 @@
 
 # Overview
 
-🛠 Under Construction 🛠 
+### The R36S
+
+[<img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/04ebf732-aed8-4ac2-ba6d-a6f75caa6da9"  width="250" />](https://github.com/manster-zz/R36S-LINKS/assets/876960/0e1100bb-20d5-46e8-bd7c-097443349531)
+
+<details>
+<summary>CLICK HERE TO EXPAND FOR MORE PICTURES</summary>
+
+[<img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/27c9afab-8776-4b3f-9267-f7bde7d47c47"  width="250" />](https://github.com/manster-zz/R36S-LINKS/assets/876960/27c9afab-8776-4b3f-9267-f7bde7d47c47)
+
+[<img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/1a436c45-357b-4dde-9907-a5b94093896f"  width="250" />](https://github.com/manster-zz/R36S-LINKS/assets/876960/1a436c45-357b-4dde-9907-a5b94093896f)
+
+[<img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/8c02646e-fbd3-4153-b14b-3bab8377aff8"  width="250" />](https://github.com/manster-zz/R36S-LINKS/assets/876960/8c02646e-fbd3-4153-b14b-3bab8377aff8)
+
+[<img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/1db28fcf-3034-450e-8d59-141aa6478355"  width="250" />](https://github.com/manster-zz/R36S-LINKS/assets/876960/1db28fcf-3034-450e-8d59-141aa6478355)
+
+[<img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/34a141e8-12bf-4e90-97e3-2549ccf361ef"  width="250" />](https://github.com/manster-zz/R36S-LINKS/assets/876960/34a141e8-12bf-4e90-97e3-2549ccf361ef)
+</details>
+
+### Buttons - Layout - Slots - Ports
+
+[<img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/d9799f90-f838-40ca-9b1f-9f75ad6d3d3f"  width="250" />](https://github.com/manster-zz/R36S-LINKS/assets/876960/d9799f90-f838-40ca-9b1f-9f75ad6d3d3f)
+
+See [HotKeys](https://github.com/manster-zz/R36S-LINKS/wiki/Hotkeys) for more information.
 
 ***
+
 
 # Specification
 
@@ -130,7 +153,7 @@ Price (average) : $40
 <summary>CLICK HERE TO EXPAND</summary>
 
 ***
-
+- [Contents In The Box](#contents-in-the-box)
 - [Typo on the back label](#typo-on-the-back-label)
 - [GAME MASTER](#game-master)
 - [GAME CONSOLE ("WOW") #1](#game-console-wow-1)
@@ -148,6 +171,13 @@ Price (average) : $40
 ***
 
 Thanks to **u/norucus** for helping me in this section.
+
+### Contents In The Box
+
+> This varies from manufacturer to manufacturer.
+
+[<img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/e81e2117-a713-4b7c-b9fe-1afc64d591d9"  width="600" />](https://github.com/manster-zz/R36S-LINKS/assets/876960/e81e2117-a713-4b7c-b9fe-1afc64d591d9)
+
 
 ### Typo on the back label
 
