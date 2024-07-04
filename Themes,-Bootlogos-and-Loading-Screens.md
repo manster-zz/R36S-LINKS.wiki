@@ -30,11 +30,12 @@
 #### Boot Logos - RG35XX
 * https://www.rg35xx.com/en/customization/boot-logos/
 
-#### Custom boot logos for purple devices
-* https://www.reddit.com/r/R36S/comments/1c014rr/custom_boot_logos_for_purple_devices/
-
 ***
+
 # Guides
+
+#### ArkOS Custom boot logos for purple devices (Guide included)
+* https://www.reddit.com/r/R36S/comments/1c014rr/custom_boot_logos_for_purple_devices/
 
 #### ArkOS GIF Loading files (Guide included)
 * https://www.reddit.com/r/R36S/comments/1c3ncqe/gif_loading_files_update_ark_os_first_before_using/
