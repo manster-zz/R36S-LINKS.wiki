@@ -53,7 +53,7 @@ https://docs.google.com/spreadsheets/d/1gWxtr-GmwWop-_qGUq022RXxK2aTLpPg9Qra68TQ
 
 ***
 
-# Game Compatability Videos
+# Game Compatability Videos ![](https://img.shields.io/badge/YouTube-FF0000?style=flat&logo=youtube&logoColor=white)
 
 ### Tests by Jacek Rusin for his YouTube community
 
