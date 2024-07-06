@@ -1,4 +1,5 @@
-[<img src="https://i.imgur.com/srKre8U.png" />](https://github.com/manster-zz/R36S-LINKS/wiki)
+[<img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/eece7f3c-8ec5-455b-90ad-809eea981365" />](https://github.com/manster-zz/R36S-LINKS/wiki)
+
 
 * [Home](https://github.com/manster-zz/R36S-LINKS/wiki)
 * [The R36S](https://github.com/manster-zz/R36S-LINKS/wiki/The-R36S)
