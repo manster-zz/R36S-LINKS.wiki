@@ -109,17 +109,19 @@ Price (average) : $40
 
 # Different Colors
 
-
 ***
 
-| Color     | Preview       |
-| ---------------|:-------------:|
-| White          |[<img src="https://i.imgur.com/Ys6cSrr.png" width="200">](https://i.imgur.com/Ys6cSrr.png)|
-| Transparent Black        |[<img src="https://i.imgur.com/keEK2d0.png" width="200">](https://i.imgur.com/keEK2d0.png)|
-| Transparent purple          |[<img src="https://i.imgur.com/aJabw1E.png" width="200">](https://i.imgur.com/aJabw1E.png)|
-| Red         |[<img src="https://i.imgur.com/SUPAZ2R.png" width="200">](https://i.imgur.com/SUPAZ2R.png)|
-| Transparent Orange         |[<img src="https://i.imgur.com/kINxaER.jpg" width="200">](https://i.imgur.com/kINxaER.jpg)|
-| Transparent Blue         |[<img src="https://i.imgur.com/njjeUX9.png" width="200">](https://i.imgur.com/njjeUX9.png)|
+| Color     | Preview       | Hands on     |
+| ---------------|:-------------:|:-------------:|
+| White          |[<img src="https://i.imgur.com/Ys6cSrr.png" width="200">](https://i.imgur.com/Ys6cSrr.png)| <a href='https://www.youtube.com/watch?v=luxsS46vFNo'><img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/4cdc2824-f279-4a07-9b1d-581d9c2bbc3a"  width="200"/></a>|
+| Transparent Black        |[<img src="https://i.imgur.com/keEK2d0.png" width="200">](https://i.imgur.com/keEK2d0.png)| <a href='https://www.youtube.com/watch?v=1JazW_Rf0Ko'><img src="https://img.youtube.com/vi/1JazW_Rf0Ko/0.jpg"  width="200"/></a>|
+| Transparent purple          |[<img src="https://i.imgur.com/aJabw1E.png" width="200">](https://i.imgur.com/aJabw1E.png)|<a href='https://www.youtube.com/watch?v=w41YLvNqZE4'><img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/8fdedb04-3a09-47eb-9a57-a9f0aa86434c"  width="200"/></a>|
+| Red         |[<img src="https://i.imgur.com/SUPAZ2R.png" width="200">](https://i.imgur.com/SUPAZ2R.png)| <a href='https://www.youtube.com/watch?v=FSGDuLth3zA'><img src="https://img.youtube.com/vi/FSGDuLth3zA/0.jpg"  width="200"/></a>|
+| Transparent Orange         |[<img src="https://i.imgur.com/kINxaER.jpg" width="200">](https://i.imgur.com/kINxaER.jpg)| <a href='https://www.youtube.com/watch?v=KeejLyGSDPA'><img src="https://img.youtube.com/vi/KeejLyGSDPA/0.jpg"  width="200"/></a>|
+| Transparent Blue         |[<img src="https://i.imgur.com/njjeUX9.png" width="200">](https://i.imgur.com/njjeUX9.png)| <a href='https://www.youtube.com/watch?v=cNYIv3X34_Q'><img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/34d2cff3-664b-4bb4-bae8-7bb54850daad"  width="200"/></a>|
+| Light Grey | <a href=''><img src=""  width="200"/></a> | <a href='https://www.youtube.com/watch?v=mtTWOCOkWW0'><img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/1bcd63f3-d1af-487e-a648-c281cb671b81"  width="200"/></a>|
+
+
 
 ***
 
