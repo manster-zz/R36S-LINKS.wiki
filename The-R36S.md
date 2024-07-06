@@ -12,19 +12,26 @@
 
 # Overview
 
-### The R36S
-
+### High Resolution 3D Render
 <table>
   <tr>
-    <td><a href='https://github.com/manster-zz/R36S-LINKS/assets/876960/0e1100bb-20d5-46e8-bd7c-097443349531'><img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/0e1100bb-20d5-46e8-bd7c-097443349531"  width="200" /></a></td>
-    <td><a href='https://github.com/manster-zz/R36S-LINKS/assets/876960/27c9afab-8776-4b3f-9267-f7bde7d47c47'><img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/27c9afab-8776-4b3f-9267-f7bde7d47c47"  width="200" /></a></td>
-    <td><a href='https://github.com/manster-zz/R36S-LINKS/assets/876960/1a436c45-357b-4dde-9907-a5b94093896f'><img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/1a436c45-357b-4dde-9907-a5b94093896f"  width="200" /></a></td>
-    <td><a href='https://github.com/manster-zz/R36S-LINKS/assets/876960/8c02646e-fbd3-4153-b14b-3bab8377aff8'><img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/8c02646e-fbd3-4153-b14b-3bab8377aff8"  width="200" /></a></td>
-    <td><a href='https://github.com/manster-zz/R36S-LINKS/assets/876960/1db28fcf-3034-450e-8d59-141aa6478355'><img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/1db28fcf-3034-450e-8d59-141aa6478355"  width="200" /></a></td>
-    <td><a href='https://github.com/manster-zz/R36S-LINKS/assets/876960/34a141e8-12bf-4e90-97e3-2549ccf361ef'><img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/34a141e8-12bf-4e90-97e3-2549ccf361ef"  width="200" /></a></td>
+    <td><a href='https://github.com/manster-zz/R36S-LINKS/assets/876960/16d575d5-04b0-4323-8040-e859ca3455ee'><img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/97be141f-64f4-4c6a-ae75-660071f131c4"  height="300" /></a></td>
+    <td><a href='https://github.com/manster-zz/R36S-LINKS/assets/876960/8e89e74b-0feb-4fa3-b044-39cc83b5eb37'><img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/4f03e5a5-b2a5-4742-9824-909981e3813f"  height="300" /></a></td>
+
   </tr>
 </table>
 
+### High Resolution Phone Camera Photos
+<table>
+  <tr>
+    <td><a href='https://github.com/manster-zz/R36S-LINKS/assets/876960/0e1100bb-20d5-46e8-bd7c-097443349531'><img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/3f2d09e4-cd85-411e-8168-46b44a9b2662"  width="200" /></a></td>
+    <td><a href='https://github.com/manster-zz/R36S-LINKS/assets/876960/cc99f4e9-4179-4d24-b86a-c596ec0ac233'><img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/0a262fcb-76ed-4e4a-b192-efa2e1ba381d"  width="200" /></a></td>
+    <td><a href='https://github.com/manster-zz/R36S-LINKS/assets/876960/38bf1380-dc0f-4f04-bb49-dace7dae3ed1'><img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/bb2491ad-de7e-479d-8cfb-db6b34a90d2e"  width="200" /></a></td>
+    <td><a href='https://github.com/manster-zz/R36S-LINKS/assets/876960/0cff1443-4917-451f-b6a9-be5782352e1f'><img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/8972c5d5-b14c-47e0-a05d-10dd841af676"  width="200" /></a></td>
+    <td><a href='https://github.com/manster-zz/R36S-LINKS/assets/876960/54617b48-a63d-407e-81d2-96882801bbe8'><img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/d1e65858-6b8a-464f-bc44-7227280de3bd"  width="200" /></a></td>
+    <td><a href='https://github.com/manster-zz/R36S-LINKS/assets/876960/3929f1ab-e7c0-4bc0-b5b6-73a4104d7309'><img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/7f05d26c-42b6-4792-ba5d-b99bab2b5968"  width="200" /></a></td>
+  </tr>
+</table>
 
 ### Buttons - Layout - Slots - Ports
 
@@ -105,9 +112,8 @@ Price (average) : $40
 
 # Different Colors
 
-***
 
-| Color     | Preview       | Hands on     |
+| Color     | Preview       | Hands-on     |
 | ---------------|:-------------:|:-------------:|
 | White          |[<img src="https://i.imgur.com/Ys6cSrr.png" width="200">](https://i.imgur.com/Ys6cSrr.png)| <a href='https://www.youtube.com/watch?v=luxsS46vFNo'><img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/4cdc2824-f279-4a07-9b1d-581d9c2bbc3a"  width="200"/></a>|
 | Transparent Black        |[<img src="https://i.imgur.com/keEK2d0.png" width="200">](https://i.imgur.com/keEK2d0.png)| <a href='https://www.youtube.com/watch?v=1JazW_Rf0Ko'><img src="https://img.youtube.com/vi/1JazW_Rf0Ko/0.jpg"  width="200"/></a>|
@@ -152,12 +158,12 @@ Thanks to [AeolusUX (u/norucus)](https://www.reddit.com/user/norucus/) for helpi
 | GAME CONSOLE ("WOW") #2          |[<img src="https://i.imgur.com/Mgx0ThP.jpeg](https://i.imgur.com/Mgx0ThP.jpeg)" height="150">](https://i.imgur.com/Mgx0ThP.jpeg)| | |
 | GAME CONSOLE ("WOW") #3          |[<img src="https://i.imgur.com/vsV2s7n.jpeg](https://i.imgur.com/vsV2s7n.jpeg)" height="150">](https://i.imgur.com/vsV2s7n.jpeg)| | |
 | GAME CONSOLE #1          |[<img src="https://i.imgur.com/HzbYAbS.jpeg" height="150">](https://i.imgur.com/HzbYAbS.jpeg)| | |
-| GAME CONSOLE #2          |[<img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/0d2bf9f4-b21e-417d-aa4c-4dc388c33d1c" height="150">](https://github.com/manster-zz/R36S-LINKS/assets/876960/0d2bf9f4-b21e-417d-aa4c-4dc388c33d1c) [<img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/7a00a9d2-ad2e-4116-919a-343c81ec5372" height="150">](https://github.com/manster-zz/R36S-LINKS/assets/876960/7a00a9d2-ad2e-4116-919a-343c81ec5372) | [<img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/cf1e5402-85c1-4364-9739-d463c1ab5435" width="200">](https://github.com/manster-zz/R36S-LINKS/assets/876960/cf1e5402-85c1-4364-9739-d463c1ab5435)|Ordered on June 21, 2024 from Global Factory Selection Store on Aliexpress - [Display Panel 4](https://github.com/manster-zz/R36S-LINKS/wiki/The-R36S#different-display--screen-versions) |
+| GAME CONSOLE #2          |[<img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/0d2bf9f4-b21e-417d-aa4c-4dc388c33d1c" height="150">](https://github.com/manster-zz/R36S-LINKS/assets/876960/0d2bf9f4-b21e-417d-aa4c-4dc388c33d1c) [<img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/7a00a9d2-ad2e-4116-919a-343c81ec5372" height="150">](https://github.com/manster-zz/R36S-LINKS/assets/876960/7a00a9d2-ad2e-4116-919a-343c81ec5372) | [<img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/cf1e5402-85c1-4364-9739-d463c1ab5435" width="200">](https://github.com/manster-zz/R36S-LINKS/assets/876960/cf1e5402-85c1-4364-9739-d463c1ab5435)|One of my devices. Ordered on June 21, 2024 from Global Factory Selection Store on Aliexpress - [Display Panel 4](https://github.com/manster-zz/R36S-LINKS/wiki/The-R36S#different-display--screen-versions) |
 | GAME CONSOLE #3          |[<img src="https://i.imgur.com/gZQnLw2.jpeg" height="150">](https://i.imgur.com/gZQnLw2.jpeg)| | |
 | GAME CONSOLE #4          |[<img src="https://i.imgur.com/3Tus8DC.jpeg" height="150">](https://i.imgur.com/3Tus8DC.jpeg)| | |
 | HANDHELD GAMECONSOLE          |[<img src="https://i.imgur.com/qt0JU89.jpeg" height="150">](https://i.imgur.com/qt0JU89.jpeg)|[<img src="https://i.imgur.com/FTgFz3J.png" width="200">](https://i.imgur.com/FTgFz3J.png)| |
 | POCKET BOY          |[<img src="https://i.imgur.com/dIYiL8X.jpeg" height="150">](https://i.imgur.com/dIYiL8X.jpeg)|[<img src="https://i.imgur.com/qIkqTUD.jpeg" width="200">](https://i.imgur.com/qIkqTUD.jpeg)|Transparent Blue devices get shipped in these usually|
-| LTAB01 GAMING CONSOLE          |[<img src="https://i.imgur.com/16Nqoas.jpeg" height="150">](https://i.imgur.com/16Nqoas.jpeg)| | |
+| LTAB / LTB01 GAMING CONSOLE          |[<img src="https://i.imgur.com/16Nqoas.jpeg" height="150">](https://i.imgur.com/16Nqoas.jpeg)| | |
 | GAME CONSOLE ("GO")         |[<img src="https://i.imgur.com/YQQqPRY.jpeg" height="150">](https://i.imgur.com/YQQqPRY.jpeg)|[<img src="https://i.imgur.com/RF4y2MA.png" width="200">](https://i.imgur.com/RF4y2MA.png) | [The R36S Clone](https://github.com/manster-zz/R36S-LINKS/wiki/The-R36S#r36s-clone--revision) gets shipped in these according to reddit and aliexpress reviews. (07/2024)|
 
 ***
