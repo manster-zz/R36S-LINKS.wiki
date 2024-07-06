@@ -27,6 +27,7 @@
 * https://github.com/AeolusUX/ArkOS-R3XS?tab=readme-ov-file#download-links
 #### Wiki / Documentation / FAQ / How-To
 * https://github.com/christianhaitian/arkos/wiki
+* https://github.com/christianhaitian/arkos/wiki/Frequently-Asked-Questions---RG351MP
 #### Changelogs (includes instructions for added features)
 * https://raw.githubusercontent.com/AeolusUX/ArkOS-R3XS-Updater/main/R3XS-Changelogs
 
@@ -40,6 +41,7 @@
 * https://github.com/AmberELEC/AmberELEC-prerelease/releases/
 #### Wiki / Documentation / FAQ / How-To
 * https://amberelec.org/guides/getting-started
+* https://amberelec.org/faq
 
 ***
 
