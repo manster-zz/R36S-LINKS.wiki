@@ -39,7 +39,7 @@ See [HotKeys](https://github.com/manster-zz/R36S-LINKS/wiki/Hotkeys) for more in
 
 Brand: GAME CONSOLE | GAME STATION | POCKET BOY
 
-Release date: 10/2023
+Release date: 10 / 2023
 
 Price (average) : $40
 
@@ -178,28 +178,63 @@ In June of 2024, vendor(s) on aliexpress were sending out new R36S clones (backl
 * The buttons feel different
 * Green LED light instead of blue
 
-[<img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/1661a96d-3235-4d27-8740-8073a3128bc4"  width="250" />](https://github.com/manster-zz/R36S-LINKS/assets/876960/1661a96d-3235-4d27-8740-8073a3128bc4)
-
-[<img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/a732b961-78ea-4bfa-a526-423a53c38db5"  width="250" />](https://github.com/manster-zz/R36S-LINKS/assets/876960/a732b961-78ea-4bfa-a526-423a53c38db5)
-
-[<img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/34f326b0-62f7-4d41-979d-91fe77f07155"  width="250" />](https://github.com/manster-zz/R36S-LINKS/assets/876960/34f326b0-62f7-4d41-979d-91fe77f07155)
-
-[<img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/57b28838-6227-4182-a525-58ebc0c3e5af"  width="250" />](https://github.com/manster-zz/R36S-LINKS/assets/876960/57b28838-6227-4182-a525-58ebc0c3e5af)
-
-[<img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/dbda7b49-90be-4b74-9c1c-3c113b3e8c9d"  width="90" />](https://github.com/manster-zz/R36S-LINKS/assets/876960/dbda7b49-90be-4b74-9c1c-3c113b3e8c9d)
+<table>
+  <tr>
+    <td><a href='https://github.com/manster-zz/R36S-LINKS/assets/876960/1661a96d-3235-4d27-8740-8073a3128bc4'><img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/1661a96d-3235-4d27-8740-8073a3128bc4"  width="200" /></a></td>
+    <td><a href='https://github.com/manster-zz/R36S-LINKS/assets/876960/a732b961-78ea-4bfa-a526-423a53c38db5'><img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/a732b961-78ea-4bfa-a526-423a53c38db5"  width="200" /></a></td>
+    <td><a href='https://github.com/manster-zz/R36S-LINKS/assets/876960/34f326b0-62f7-4d41-979d-91fe77f07155'><img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/34f326b0-62f7-4d41-979d-91fe77f07155"  width="200" /></a></td>
+    <td><a href='https://github.com/manster-zz/R36S-LINKS/assets/876960/57b28838-6227-4182-a525-58ebc0c3e5af'><img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/57b28838-6227-4182-a525-58ebc0c3e5af"  width="200" /></a></td>
+    <td><a href='https://github.com/manster-zz/R36S-LINKS/assets/876960/dbda7b49-90be-4b74-9c1c-3c113b3e8c9d'><img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/dbda7b49-90be-4b74-9c1c-3c113b3e8c9d"  width="100" /></a></td>
+  </tr>
+</table>
 
 ***
 
 # Other "GAME CONSOLE" devices
 
-The [R35S](https://www.youtube.com/watch?v=sM7tBkRTWUY) is a bit shorter and has a different button layout than the R36S. 
+### R33S
+
+Release date: 01 / 2024
 
 The [R33S](https://www.youtube.com/watch?v=ph71tLt_YUw) is a clone of the [Miyoo Mini+](https://www.youtube.com/watch?v=PfclsJzeyr0).
 
-### R33S vs R35S vs R36S
+[<img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/cb621606-b7a1-45d5-a9fd-74a555525b45"  width="250" />](https://www.reddit.com/r/MiyooMini/comments/18re418/r33s_vs_miyoo_mini/)
+
+### R35S
+
+Release date: 09 / 2023
+
+Predecessor of the R36S. The [R35S](https://www.youtube.com/watch?v=sM7tBkRTWUY) is a bit shorter and has a different button layout than the R36S. 
 
 [<img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/7348e57e-83e6-413a-8499-c9fcfcce3a63"  width="400" />](https://github.com/manster-zz/R36S-LINKS/assets/876960/7348e57e-83e6-413a-8499-c9fcfcce3a63)
 
-### R33S vs Miyoo Mini+
+### R40S
 
-[<img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/cb621606-b7a1-45d5-a9fd-74a555525b45"  width="250" />](https://www.reddit.com/r/MiyooMini/comments/18re418/r33s_vs_miyoo_mini/)
+Release date: 09 / 2023
+
+A bad [RGB30](https://www.youtube.com/watch?v=_x74m1lbaEU) clone.
+
+<a href='https://retrohandhelds.gg/r40s-first-impressions/'><img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/71d770be-6a13-4f48-80fa-cf6f0ef854f8"  width="300" /></a>
+
+### R40S Pro
+
+Release date: 07 / 2024
+
+Exactly the same as the R36S aside from the rounded bottom. Not to confuse with the [R40S](https://github.com/manster-zz/R36S-LINKS/wiki/The-R36S/_edit#r40s)
+
+<table>
+  <tr>
+    <td><a href='https://www.youtube.com/watch?v=EjEzKeIpPHk'><img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/24cb2351-7b46-4330-9521-4a7d74a76706"  width="300" /></a></td>
+    <td><a href='https://www.youtube.com/watch?v=a77HkmPCSpU'><img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/6c32e040-6d6a-4c74-96c0-2c0ab8a07d03"  width="300" /></a></td>
+    <td><a href='https://www.youtube.com/watch?v=a77HkmPCSpU'><img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/0fdeb2ed-6530-430c-9bb7-7a220867a7da"  width="300" /></a></td>
+    <td><a href='https://www.youtube.com/watch?v=a77HkmPCSpU'><img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/ef8d61db-334a-42dc-ae44-e26ed3e5768e"  width="300" /></a></td>
+  </tr>
+</table>
+
+### R50S
+
+Release date: ? 
+
+<a href='https://github.com/manster-zz/R36S-LINKS/assets/876960/7ad296b4-2008-40e4-8855-a89ff37d330f'><img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/7ad296b4-2008-40e4-8855-a89ff37d330f"  width="300" /></a>
+
+
