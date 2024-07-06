@@ -71,7 +71,7 @@ Price (average) : $40
 | Dimensions              | ?  × 8.4 × 2.1 cm   |
 | Weight                  | 187 g<br>             |
 
-> <sup>1</sup> This needs confirmation. Seen also 520MHz product details on some sellers.
+> <sup>1</sup> This needs confirmation because some sellers also state 520MHz in the product details.
 
 > <sup>2</sup> Removable 3.7 V 3200 mAh Li-ion battery (type 804066) with a standard 2-pin JST 1.25mm connector - [Battery Replacement Guide](https://techtactician.com/r36s-handheld-battery-replacement/)
 
