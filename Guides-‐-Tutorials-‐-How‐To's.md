@@ -11,7 +11,10 @@
 
 This is the first step you should take before doing anything with your console. Save the contents of the microSD to your computer.
 
-The **g351mp-kernel.dtb** and **rk3326-r35s-linux.dtb** are the most important files. You're probably going to need them in case you have a [Different Screen](https://github.com/manster-zz/R36S-LINKS/wiki/The-R36S#different-display--screen-versions).
+The **g351mp-kernel.dtb** and **rk3326-r35s-linux.dtb** are the most important files. You're probably going to need them in case you have a different screen.
+
+> [!IMPORTANT]
+> There are at least 5 different screen versions for the R36S that often cause problems (black screen for example) for users that are not following tutorials thoroughly. Tool to identify your screen version: [Which Screen Do I Have?](https://aeolusux.github.io/ArkOS-R3XS/tools/dtbIdentify.htm)
 
 ***
 
