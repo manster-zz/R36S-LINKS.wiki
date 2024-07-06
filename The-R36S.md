@@ -152,8 +152,8 @@ Thanks to [AeolusUX (u/norucus)](https://www.reddit.com/user/norucus/) for helpi
 ***
 
 | Box    | Preview       | Back Label     | Notes       |
-| ---------------|:-------------:| ---------------|:-------------:|
-| GAME MASTER          |[<img src="https://i.imgur.com/BK6wEf7.jpeg" height="150">](https://i.imgur.com/BK6wEf7.jpeg)|[<img src="https://i.imgur.com/sZ4cluU.png" width="200">](https://i.imgur.com/sZ4cluU.png)| These often get shipped without the stickers and screen protector.          |
+| ---------------|:-------------------:| ---------------|:-------------:|
+| GAME MASTER          |[<img src="https://i.imgur.com/BK6wEf7.jpeg" width="227" height="150">](https://i.imgur.com/BK6wEf7.jpeg)|[<img src="https://i.imgur.com/sZ4cluU.png" width="200">](https://i.imgur.com/sZ4cluU.png)| These often get shipped without the stickers and screen protector.          |
 | GAME CONSOLE ("WOW") #1          |[<img src="https://i.imgur.com/Zi5oLPw.jpeg](https://i.imgur.com/Zi5oLPw.jpeg)" height="150">](https://i.imgur.com/Zi5oLPw.jpeg)|[<img src="https://i.imgur.com/5SVUFRQ.png" width="200">](https://i.imgur.com/5SVUFRQ.png) | |
 | GAME CONSOLE ("WOW") #2          |[<img src="https://i.imgur.com/Mgx0ThP.jpeg](https://i.imgur.com/Mgx0ThP.jpeg)" height="150">](https://i.imgur.com/Mgx0ThP.jpeg)| | |
 | GAME CONSOLE ("WOW") #3          |[<img src="https://i.imgur.com/vsV2s7n.jpeg](https://i.imgur.com/vsV2s7n.jpeg)" height="150">](https://i.imgur.com/vsV2s7n.jpeg)| | |
@@ -164,7 +164,7 @@ Thanks to [AeolusUX (u/norucus)](https://www.reddit.com/user/norucus/) for helpi
 | HANDHELD GAMECONSOLE          |[<img src="https://i.imgur.com/qt0JU89.jpeg" height="150">](https://i.imgur.com/qt0JU89.jpeg)|[<img src="https://i.imgur.com/FTgFz3J.png" width="200">](https://i.imgur.com/FTgFz3J.png)| |
 | POCKET BOY          |[<img src="https://i.imgur.com/dIYiL8X.jpeg" height="150">](https://i.imgur.com/dIYiL8X.jpeg)|[<img src="https://i.imgur.com/qIkqTUD.jpeg" width="200">](https://i.imgur.com/qIkqTUD.jpeg)|Transparent Blue devices get shipped in these usually|
 | LTAB / LTB01 GAMING CONSOLE          |[<img src="https://i.imgur.com/16Nqoas.jpeg" height="150">](https://i.imgur.com/16Nqoas.jpeg)| | |
-| GAME CONSOLE ("GO")         |[<img src="https://i.imgur.com/YQQqPRY.jpeg" height="150">](https://i.imgur.com/YQQqPRY.jpeg)|[<img src="https://i.imgur.com/RF4y2MA.png" width="200">](https://i.imgur.com/RF4y2MA.png) | [The R36S Clone](https://github.com/manster-zz/R36S-LINKS/wiki/The-R36S#r36s-clone--revision) gets shipped in these according to reddit and aliexpress reviews. (07/2024)|
+| GAME CONSOLE ("GO")         |[<img src="https://i.imgur.com/YQQqPRY.jpeg" width="200" height="150">](https://i.imgur.com/YQQqPRY.jpeg)|[<img src="https://i.imgur.com/RF4y2MA.png" width="200">](https://i.imgur.com/RF4y2MA.png) | [The R36S Clone](https://github.com/manster-zz/R36S-LINKS/wiki/The-R36S#r36s-clone--revision) gets shipped in these according to reddit and aliexpress reviews. (07/2024)|
 
 ***
 
