@@ -59,7 +59,7 @@ Price (average) : $40
 | GPU Clock Speed                 | 1.3-1.5 GHz             |
 | Architecture                | ARM       |
 | GPU<br>                 | Mali-G31 MP2             |
-| GPU Clock Speed                 | 650 MHz             |
+| GPU Clock Speed                 | 650 MHz<sup>1</sup>             |
 | RAM<br>                 | 1GB DDR3L             |
 | Screen<br>              | 3.5"                  |
 | Aspect Ratio            | 4:3                   |
@@ -67,9 +67,13 @@ Price (average) : $40
 | Speaker                 | Mono 8W speaker       |
 | OS                      | Linux                 |
 | Storage                 | 2x microSD card slots |
-| Battery                 | ? 3200mAh  ?             |
-| Dimensions              | ? 17.4 × 8.4 × 2.1 cm ?   |
+| Battery                 | 3200mAh<sup>2</sup>             |
+| Dimensions              | ?  × 8.4 × 2.1 cm   |
 | Weight                  | 187 g<br>             |
+
+> <sup>1</sup> This needs confirmation. Seen also 520MHz product details on some sellers.
+
+> <sup>2</sup> Removable 3.7 V 3200 mAh Li-ion battery (type 804066) with a standard 2-pin JST 1.25mm connector - [Battery Replacement Guide](https://techtactician.com/r36s-handheld-battery-replacement/)
 
 ***
 
