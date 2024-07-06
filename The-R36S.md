@@ -210,9 +210,9 @@ Predecessor of the R36S. The [R35S](https://www.youtube.com/watch?v=sM7tBkRTWUY)
 
 ### R40S
 
-Release date: 09 / 2023
+Release date: 06 / 2024
 
-A bad [RGB30](https://www.youtube.com/watch?v=_x74m1lbaEU) clone.
+A bad [Powkiddy RGB30](https://www.youtube.com/watch?v=_x74m1lbaEU) clone.
 
 <a href='https://retrohandhelds.gg/r40s-first-impressions/'><img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/71d770be-6a13-4f48-80fa-cf6f0ef854f8"  width="300" /></a>
 
@@ -220,7 +220,7 @@ A bad [RGB30](https://www.youtube.com/watch?v=_x74m1lbaEU) clone.
 
 Release date: 07 / 2024
 
-Exactly the same as the R36S aside from the rounded bottom. Not to confuse with the [R40S](https://github.com/manster-zz/R36S-LINKS/wiki/The-R36S/_edit#r40s)
+Exactly the same as the R36S aside from the rounded bottom. Not to confuse with the [R40S](https://github.com/manster-zz/R36S-LINKS/wiki/The-R36S#r40s-pro)
 
 <table>
   <tr>
@@ -234,6 +234,8 @@ Exactly the same as the R36S aside from the rounded bottom. Not to confuse with 
 ### R50S
 
 Release date: ? 
+
+5-inch Horizontal device
 
 <a href='https://github.com/manster-zz/R36S-LINKS/assets/876960/7ad296b4-2008-40e4-8855-a89ff37d330f'><img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/7ad296b4-2008-40e4-8855-a89ff37d330f"  width="300" /></a>
 
