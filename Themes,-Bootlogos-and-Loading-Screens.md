@@ -18,7 +18,7 @@
 
 * [ArkOS-Loading-Screens](https://github.com/t0b10-t3nm4/ArkOS-Loading-Screens) (by t0b10-t3nm4)
 
-* [Animated Loading Screen Collection](https://new.reddit.com/r/R36S/comments/1drl88c/my_loading_screen_collection/) (by francisjavi)
+* [Animated Loading Screen Collection](https://reddit.com/r/R36S/comments/1drl88c/my_loading_screen_collection/) (by francisjavi)
 
 * [Mario Boot Logos and Loading Screens](https://github.com/PiqueLoco/Mario-35XX-BMP) (by PiqueLoco) - [preview](https://preview.redd.it/mario-wallpaper-bmp-v0-z3hq93e3gz8d1.png?width=1511&format=png&auto=webp&s=a542296533e84c5522954d6c1439d49bc5fcb14c) 
 
@@ -34,6 +34,6 @@
 
 * [ArkOS GIF Loading files](https://www.reddit.com/r/R36S/comments/1c3ncqe/gif_loading_files_update_ark_os_first_before_using/) (Guide included)
 
-* [How to change theme on R36S console | CUSTOMIZE DESIGN THEME IN ARKOS](https://www.youtube.com/watch?v=YadeY6Xh3sw)
+* [How to change theme on R36S console | CUSTOMIZE DESIGN THEME IN ARKOS](https://www.youtube.com/watch?v=YadeY6Xh3sw) ![](https://img.shields.io/badge/YouTube-FF0000?style=flat&logo=youtube&logoColor=white)
 
-* [How to replace loading image on the R36S | CHANGING ARKOS BOOT SCREEN](https://www.youtube.com/watch?v=si2GRM8AcnE)
+* [How to replace loading image on the R36S | CHANGING ARKOS BOOT SCREEN](https://www.youtube.com/watch?v=si2GRM8AcnE) ![](https://img.shields.io/badge/YouTube-FF0000?style=flat&logo=youtube&logoColor=white)
