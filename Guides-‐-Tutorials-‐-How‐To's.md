@@ -66,7 +66,7 @@ https://doc.ubuntu-fr.org/r36s
 
 ***
 
-### R35S/R36S Ultimate Setup Guide - ArkOS, Roms and BIOS (by Joey's Retro Handhelds)
+### R35S/R36S Ultimate Setup Guide - ArkOS, Roms and BIOS (by Joey's Retro Handhelds) ![](https://img.shields.io/badge/YouTube-FF0000?style=flat&logo=youtube&logoColor=white)
 https://www.youtube.com/watch?v=A1MQZVG8Dy8
 
 <a href="http://www.youtube.com/watch?feature=player_embedded&v=A1MQZVG8Dy8
@@ -75,7 +75,7 @@ alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
 
 ***
 
-### R36S MASTER Starter Guide (by Javi Play Retro)
+### R36S MASTER Starter Guide (by Javi Play Retro) ![](https://img.shields.io/badge/YouTube-FF0000?style=flat&logo=youtube&logoColor=white)
 https://www.youtube.com/watch?v=U_yJBN1Nqjo
 
 <a href="http://www.youtube.com/watch?feature=player_embedded&v=U_yJBN1Nqjo
@@ -84,7 +84,7 @@ alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
 
 ***
 
-### R36s guide for beginners in 2024 (by Jacek Rusin)
+### R36s guide for beginners in 2024 (by Jacek Rusin) ![](https://img.shields.io/badge/YouTube-FF0000?style=flat&logo=youtube&logoColor=white)
 https://www.youtube.com/watch?v=Pm6OWx2awyM
 
 <a href="http://www.youtube.com/watch?feature=player_embedded&v=Pm6OWx2awyM
