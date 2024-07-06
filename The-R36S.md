@@ -103,7 +103,7 @@ Price (average) : $40
 # Different Display / Screen Versions
 
 > [!CAUTION]
-> There are at least 5 different screen versions for the R36S that often cause problems (black screen for example) for users that are not following tutorials thoroughly. Please read the [Guides](https://github.com/manster-zz/R36S-LINKS/wiki/Guides-%E2%80%90-Tutorials-%E2%80%90-How%E2%80%90To's) carefully for more information, how to identify the version of your display and how to fix the black screen issue.
+> There are at least 5 different screen versions for the R36S that often cause problems (black screen for example) for users that are not following tutorials thoroughly. Please read the [Guides](https://github.com/manster-zz/R36S-LINKS/wiki/Guides-%E2%80%90-Tutorials-%E2%80%90-How%E2%80%90To's) carefully for more information and how to fix the black screen issue. Tool: [Which Screen Do I Have?](https://aeolusux.github.io/ArkOS-R3XS/tools/dtbIdentify.htm)
 
 ***
 
@@ -128,7 +128,7 @@ Price (average) : $40
 > [!NOTE]
 > The R36S has different manufacturers across china. Some devices get shipped without screen protector, quality control sticker and the back sticker. Earlier models even had a typo on the back label, Consoie instead of Console.
 
-Thanks to **u/norucus** for helping me in this section.
+Thanks to [AeolusUX (u/norucus)](https://www.reddit.com/user/norucus/) for helping me in this section.
 
 ***
 
@@ -149,18 +149,18 @@ Thanks to **u/norucus** for helping me in this section.
 
 | Box    | Preview       | Back Label     | Notes       |
 | ---------------|:-------------:| ---------------|:-------------:|
-| GAME MASTER          |[<img src="https://i.imgur.com/BK6wEf7.jpeg" height="150">](https://i.imgur.com/BK6wEf7.jpeg)|[<img src="https://i.imgur.com/sZ4cluU.png" height="150">](https://i.imgur.com/sZ4cluU.png)| These often get shipped without the stickers and screen protector.          |
-| GAME CONSOLE ("WOW") #1          |[<img src="https://i.imgur.com/Zi5oLPw.jpeg](https://i.imgur.com/Zi5oLPw.jpeg)" height="150">](https://i.imgur.com/Zi5oLPw.jpeg)|[<img src="https://i.imgur.com/5SVUFRQ.png" height="150">](https://i.imgur.com/5SVUFRQ.png) | |
+| GAME MASTER          |[<img src="https://i.imgur.com/BK6wEf7.jpeg" height="150">](https://i.imgur.com/BK6wEf7.jpeg)|[<img src="https://i.imgur.com/sZ4cluU.png" width="200">](https://i.imgur.com/sZ4cluU.png)| These often get shipped without the stickers and screen protector.          |
+| GAME CONSOLE ("WOW") #1          |[<img src="https://i.imgur.com/Zi5oLPw.jpeg](https://i.imgur.com/Zi5oLPw.jpeg)" height="150">](https://i.imgur.com/Zi5oLPw.jpeg)|[<img src="https://i.imgur.com/5SVUFRQ.png" width="200">](https://i.imgur.com/5SVUFRQ.png) | |
 | GAME CONSOLE ("WOW") #2          |[<img src="https://i.imgur.com/Mgx0ThP.jpeg](https://i.imgur.com/Mgx0ThP.jpeg)" height="150">](https://i.imgur.com/Mgx0ThP.jpeg)| | |
 | GAME CONSOLE ("WOW") #3          |[<img src="https://i.imgur.com/vsV2s7n.jpeg](https://i.imgur.com/vsV2s7n.jpeg)" height="150">](https://i.imgur.com/vsV2s7n.jpeg)| | |
 | GAME CONSOLE #1          |[<img src="https://i.imgur.com/HzbYAbS.jpeg" height="150">](https://i.imgur.com/HzbYAbS.jpeg)| | |
-| GAME CONSOLE #2          |[<img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/0d2bf9f4-b21e-417d-aa4c-4dc388c33d1c" height="150">](https://github.com/manster-zz/R36S-LINKS/assets/876960/0d2bf9f4-b21e-417d-aa4c-4dc388c33d1c) [<img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/7a00a9d2-ad2e-4116-919a-343c81ec5372" height="150">](https://github.com/manster-zz/R36S-LINKS/assets/876960/7a00a9d2-ad2e-4116-919a-343c81ec5372) | [<img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/cf1e5402-85c1-4364-9739-d463c1ab5435" height="150">](https://github.com/manster-zz/R36S-LINKS/assets/876960/cf1e5402-85c1-4364-9739-d463c1ab5435)|Ordered on June 21, 2024 from Global Factory Selection Store on Aliexpress - [Display Panel 4](https://github.com/manster-zz/R36S-LINKS/wiki/The-R36S#different-display--screen-versions) |
+| GAME CONSOLE #2          |[<img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/0d2bf9f4-b21e-417d-aa4c-4dc388c33d1c" height="150">](https://github.com/manster-zz/R36S-LINKS/assets/876960/0d2bf9f4-b21e-417d-aa4c-4dc388c33d1c) [<img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/7a00a9d2-ad2e-4116-919a-343c81ec5372" height="150">](https://github.com/manster-zz/R36S-LINKS/assets/876960/7a00a9d2-ad2e-4116-919a-343c81ec5372) | [<img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/cf1e5402-85c1-4364-9739-d463c1ab5435" width="200">](https://github.com/manster-zz/R36S-LINKS/assets/876960/cf1e5402-85c1-4364-9739-d463c1ab5435)|Ordered on June 21, 2024 from Global Factory Selection Store on Aliexpress - [Display Panel 4](https://github.com/manster-zz/R36S-LINKS/wiki/The-R36S#different-display--screen-versions) |
 | GAME CONSOLE #3          |[<img src="https://i.imgur.com/gZQnLw2.jpeg" height="150">](https://i.imgur.com/gZQnLw2.jpeg)| | |
 | GAME CONSOLE #4          |[<img src="https://i.imgur.com/3Tus8DC.jpeg" height="150">](https://i.imgur.com/3Tus8DC.jpeg)| | |
-| HANDHELD GAMECONSOLE          |[<img src="https://i.imgur.com/qt0JU89.jpeg" height="150">](https://i.imgur.com/qt0JU89.jpeg)|[<img src="https://i.imgur.com/FTgFz3J.png" height="150">](https://i.imgur.com/FTgFz3J.png)| |
-| POCKET BOY          |[<img src="https://i.imgur.com/dIYiL8X.jpeg" height="150">](https://i.imgur.com/dIYiL8X.jpeg)|[<img src="https://i.imgur.com/qIkqTUD.jpeg" height="150">](https://i.imgur.com/qIkqTUD.jpeg)|Transparent Blue devices get shipped in these usually|
+| HANDHELD GAMECONSOLE          |[<img src="https://i.imgur.com/qt0JU89.jpeg" height="150">](https://i.imgur.com/qt0JU89.jpeg)|[<img src="https://i.imgur.com/FTgFz3J.png" width="200">](https://i.imgur.com/FTgFz3J.png)| |
+| POCKET BOY          |[<img src="https://i.imgur.com/dIYiL8X.jpeg" height="150">](https://i.imgur.com/dIYiL8X.jpeg)|[<img src="https://i.imgur.com/qIkqTUD.jpeg" width="200">](https://i.imgur.com/qIkqTUD.jpeg)|Transparent Blue devices get shipped in these usually|
 | LTAB01 GAMING CONSOLE          |[<img src="https://i.imgur.com/16Nqoas.jpeg" height="150">](https://i.imgur.com/16Nqoas.jpeg)| | |
-| GAME CONSOLE ("GO")         |[<img src="https://i.imgur.com/YQQqPRY.jpeg" height="150">](https://i.imgur.com/YQQqPRY.jpeg)|[<img src="https://i.imgur.com/RF4y2MA.png" height="150">](https://i.imgur.com/RF4y2MA.png) | [The R36S Clone](https://github.com/manster-zz/R36S-LINKS/wiki/The-R36S#r36s-clone--revision) gets shipped in these according to reddit and aliexpress reviews. (07/2024)|
+| GAME CONSOLE ("GO")         |[<img src="https://i.imgur.com/YQQqPRY.jpeg" height="150">](https://i.imgur.com/YQQqPRY.jpeg)|[<img src="https://i.imgur.com/RF4y2MA.png" width="200">](https://i.imgur.com/RF4y2MA.png) | [The R36S Clone](https://github.com/manster-zz/R36S-LINKS/wiki/The-R36S#r36s-clone--revision) gets shipped in these according to reddit and aliexpress reviews. (07/2024)|
 
 ***
 
