@@ -21,9 +21,11 @@
 ***
 
 # ArkOS Community Maintained Image
-[<img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/c8548044-6ffb-42e7-805f-7aa35686895e"  width="200"  />](https://aeolusux.github.io/ArkOS-R3XS/)
 
 #### Download
+
+[![GitHub Release](https://img.shields.io/github/v/release/AeolusUX/ArkOS-R3XS)](https://github.com/AeolusUX/ArkOS-R3XS?tab=readme-ov-file#download-links)
+
 * https://github.com/AeolusUX/ArkOS-R3XS?tab=readme-ov-file#download-links
 #### Wiki / Documentation / FAQ / How-To
 * https://github.com/christianhaitian/arkos/wiki
@@ -35,9 +37,8 @@
 
 # AmberELEC
 
-[<img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/73debc7f-8123-445c-b50f-18a6abafce28"  width="300"  />](https://amberelec.org)
-
 #### Download
+[![GitHub Pre-Release](https://img.shields.io/github/release-pre/AmberELEC/AmberELEC-prerelease)](https://github.com/AmberELEC/AmberELEC-prerelease/releases/)
 * https://github.com/AmberELEC/AmberELEC-prerelease/releases/
 #### Wiki / Documentation / FAQ / How-To
 * https://amberelec.org/guides/getting-started
@@ -50,6 +51,7 @@
 [<img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/486c32e2-ee2f-491f-9205-24d8bc6fc075"  width="300"  />](https://rocknix.org/)
 
 #### Download
+[![GitHub Release](https://img.shields.io/github/v/release/ROCKNIX/distribution)](https://github.com/ROCKNIX/distribution/releases)
 * https://github.com/ROCKNIX/distribution/releases
 #### Wiki / Documentation / FAQ / How-To
 * https://rocknix.org/devices/unbranded/game-console-r35s-r36s/
@@ -61,6 +63,7 @@
 [<img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/1ba003f0-4926-4add-885b-67c41cc1c1f6"  width="300"  />](https://github.com/christianhaitian/arkos/wiki)
 
 #### Download
+[![GitHub Release](https://img.shields.io/github/v/release/christianhaitian/arkos)](https://github.com/AeolusUX/ArkOS-R3XS?tab=readme-ov-file#download-links)
 * https://github.com/christianhaitian/arkos/releases
 #### Wiki / Documentation / FAQ / How-To
 * https://github.com/christianhaitian/arkos/wiki
@@ -70,10 +73,10 @@
 
 [<img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/dae6759e-917e-4a89-95e0-432185435388"  width="300"  />](https://github.com/tech4bot)
 
-
 Debug image, supports 3 different display panels, fork of AmberELEC.
 
 #### Download
+[![GitHub Pre-Release](https://img.shields.io/github/release-pre/tech4bot/r35s)](https://github.com/tech4bot/r35s/releases)
 * https://github.com/tech4bot/r35s/releases
 #### Wiki / Documentation / FAQ / How-To
 * https://amberelec.org/guides/getting-started
@@ -86,6 +89,7 @@ Debug image, supports 3 different display panels, fork of AmberELEC.
 
 Outdated / Last Update Apr 27, 2023
 #### Download
+[![GitHub Release](https://img.shields.io/github/v/release/RetroGFX/UnofficialOS)](https://github.com/RetroGFX/UnofficialOS/releases)
 * https://github.com/RetroGFX/UnofficialOS/releases
 #### Wiki / Documentation / FAQ / How-To
 * https://github.com/RetroGFX/UnofficialOS/wiki
@@ -95,7 +99,7 @@ Outdated / Last Update Apr 27, 2023
 
 [<img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/76f01f24-fef7-409a-98c3-67099a5ef5e4"  width="300"  />](https://www.lakka.tv/)
 
-Outdated / Official RetroArch Linux distribution
+Outdated / lightweight Linux distribution with RetroArch interface
 #### Download
 * https://www.lakka.tv/get/macos/rg351mp/
 #### Wiki / Documentation / FAQ / How-To
@@ -109,6 +113,7 @@ Outdated / Official RetroArch Linux distribution
 
 XFCE, LXDE and LXQT Desktop Environment on the R36S
 #### Download
+[![GitHub Release](https://img.shields.io/github/v/release/OkJacket2022/R36S-Xorg)](https://github.com/OkJacket2022/R36S-Xorg/releases)
 * https://github.com/OkJacket2022/R36S-Xorg/releases
 #### Wiki / Documentation / FAQ / How-To
 * https://github.com/OkJacket2022/R36S-Xorg?tab=readme-ov-file#xorg-on-the-r36s
