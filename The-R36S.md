@@ -117,7 +117,7 @@ Price (average) : $40
 # Different Colors
 
 
-| Color     | Preview       | Hands-on     |
+| Color     | Preview       | Hands-on ![](https://img.shields.io/badge/YouTube-FF0000?style=flat&logo=youtube&logoColor=white)    |
 | ---------------|:-------------:|:-------------:|
 | White          |[<img src="https://i.imgur.com/Ys6cSrr.png" width="200">](https://i.imgur.com/Ys6cSrr.png)| <a href='https://www.youtube.com/watch?v=luxsS46vFNo'><img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/4cdc2824-f279-4a07-9b1d-581d9c2bbc3a"  width="200"/></a>|
 | Transparent Black        |[<img src="https://i.imgur.com/keEK2d0.png" width="200">](https://i.imgur.com/keEK2d0.png)| <a href='https://www.youtube.com/watch?v=1JazW_Rf0Ko'><img src="https://img.youtube.com/vi/1JazW_Rf0Ko/0.jpg"  width="200"/></a>|
