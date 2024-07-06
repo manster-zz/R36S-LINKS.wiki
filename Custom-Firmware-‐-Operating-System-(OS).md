@@ -1,9 +1,9 @@
 # Table of Contents
 - [ArkOS Community Maintained Image](#arkos-community-maintained-image)
 - [AmberELEC](#amberelec)
+- [ROCKNIX](#rocknix)
 - [ArkOS](#arkos)
 - [cHAos multi panel R3xS](#chaos-multi-panel-r3xs)
-- [ROCKNIX](#rocknix)
 - [UnofficialOS](#unofficialos)
 - [Lakka](#lakka)
 - [Xorg](#xorg)
@@ -41,6 +41,17 @@
 #### Wiki / Documentation / FAQ / How-To
 * https://amberelec.org/guides/getting-started
 
+***
+
+# ROCKNIX
+
+[<img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/486c32e2-ee2f-491f-9205-24d8bc6fc075"  width="300"  />](https://rocknix.org/)
+
+#### Download
+* https://github.com/ROCKNIX/distribution/releases
+#### Wiki / Documentation / FAQ / How-To
+* https://rocknix.org/devices/unbranded/game-console-r35s-r36s/
+
 *** 
 
 # ArkOS
@@ -64,17 +75,6 @@ Debug image, supports 3 different display panels, fork of AmberELEC.
 * https://github.com/tech4bot/r35s/releases
 #### Wiki / Documentation / FAQ / How-To
 * https://amberelec.org/guides/getting-started
-
-***
-
-# ROCKNIX
-
-[<img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/486c32e2-ee2f-491f-9205-24d8bc6fc075"  width="300"  />](https://rocknix.org/)
-
-#### Download
-* https://github.com/ROCKNIX/distribution/releases
-#### Wiki / Documentation / FAQ / How-To
-* https://rocknix.org/devices/unbranded/game-console-r35s-r36s/
 
 ***
 
