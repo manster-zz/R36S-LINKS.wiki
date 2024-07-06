@@ -263,7 +263,7 @@ Thanks to **u/norucus** for helping me in this section.
 
 The R36S is the successor of the R35S, which is a clone of the Powkiddy RGB20, which is basically a clone of the ANBERNIC RG351MP.
 
-[<img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/0fcb1523-d930-4dbe-b891-e4d581efe357"  width="600" />](https://github.com/manster-zz/R36S-LINKS/assets/876960/0fcb1523-d930-4dbe-b891-e4d581efe357)
+[<img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/8ef2e12a-1998-4d71-bb6c-9da656fe25b6"  width="600" />](https://github.com/manster-zz/R36S-LINKS/assets/876960/8ef2e12a-1998-4d71-bb6c-9da656fe25b6)
 
 ### R36S Clone / Revision
 
