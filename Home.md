@@ -23,11 +23,11 @@
 
 ## Latest Custom Firmware Updates
 
-ArkOS Community Image [![GitHub Release](https://img.shields.io/github/v/release/AeolusUX/ArkOS-R3XS)](https://github.com/AeolusUX/ArkOS-R3XS?tab=readme-ov-file#download-links)
+ArkOS Community Image [![GitHub Release](https://img.shields.io/github/v/release/AeolusUX/ArkOS-R3XS?style=flat)](https://github.com/AeolusUX/ArkOS-R3XS?tab=readme-ov-file#download-links)
 
-AmberELEC [![GitHub Pre-Release](https://img.shields.io/github/release-pre/AmberELEC/AmberELEC-prerelease)](https://github.com/AmberELEC/AmberELEC-prerelease/releases/)
+AmberELEC [![GitHub Pre-Release](https://img.shields.io/github/release-pre/AmberELEC/AmberELEC-prerelease?style=flat)](https://github.com/AmberELEC/AmberELEC-prerelease/releases/)
 
-ROCKNIX [![GitHub Release](https://img.shields.io/github/v/release/ROCKNIX/distribution)](https://github.com/ROCKNIX/distribution/releases)
+ROCKNIX [![GitHub Release](https://img.shields.io/github/v/release/ROCKNIX/distribution?style=flat)](https://github.com/ROCKNIX/distribution/releases)
 
 ***
 
