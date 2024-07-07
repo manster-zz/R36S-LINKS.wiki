@@ -315,3 +315,9 @@ The R36S has 2 microSD card slots. Users can choose between a 1 card and a 2 car
 * The Elder Scrolls II: Daggerfall [DOS]
 * Portal [Port][Beta]
 </details>
+
+***
+
+###  Minecraft PSP
+
+#### https://new.reddit.com/r/R36S/comments/1dx141n/my_r36s_is_showing_r36s_open_source_console_and/
