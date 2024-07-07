@@ -232,7 +232,7 @@ A bad [Powkiddy RGB30](https://www.youtube.com/watch?v=_x74m1lbaEU) clone.
 
 Release date: 07 / 2024
 
-Exactly the same as the R36S aside from the rounded bottom. Not to confuse with the [R40S](https://github.com/manster-zz/R36S-LINKS/wiki/The-R36S#r40s)
+Exactly the same as the R36S aside from the rounded bottom. Not to confuse with the [R40S](https://github.com/manster-zz/R36S-LINKS/wiki/The-R36S#r40s).
 
 <table>
   <tr>
