@@ -22,6 +22,8 @@
 
 # ArkOS Community Maintained Image
 
+[<img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/c8548044-6ffb-42e7-805f-7aa35686895e"  width="200"  />](https://aeolusux.github.io/ArkOS-R3XS/)
+
 #### Download
 
 [![GitHub Release](https://img.shields.io/github/v/release/AeolusUX/ArkOS-R3XS)](https://github.com/AeolusUX/ArkOS-R3XS?tab=readme-ov-file#download-links)
@@ -36,6 +38,8 @@
 ***
 
 # AmberELEC
+
+[<img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/73debc7f-8123-445c-b50f-18a6abafce28"  width="300"  />](https://amberelec.org)
 
 #### Download
 [![GitHub Pre-Release](https://img.shields.io/github/release-pre/AmberELEC/AmberELEC-prerelease)](https://github.com/AmberELEC/AmberELEC-prerelease/releases/)
