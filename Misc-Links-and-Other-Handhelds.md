@@ -1,4 +1,12 @@
-### [r/SBCGaming - SBC (Single Board Computers) Gaming & Retro Handhelds](https://www.reddit.com/r/SBCGaming/)
+### [r/R36S - Reddit R36S Handheld](https://www.reddit.com/r/R36S/)
+
+***
+
+### [r/SBCGaming - Reddit SBC (Single Board Computers) Gaming & Retro Handhelds](https://www.reddit.com/r/SBCGaming/)
+
+***
+
+### [Retro Handhelds Discord](https://discord.gg/retrohandhelds)
 
 ***
 
