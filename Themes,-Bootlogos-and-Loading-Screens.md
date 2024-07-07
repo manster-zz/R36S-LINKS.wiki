@@ -1,6 +1,7 @@
 # Table of Contents
 - [Themes](#themes)
 - [Bootlogos and Loading Screens](#bootlogos-and-loading-screens)
+- [Single Bootlogos](#single-bootlogos)
 - [Guides](#guides)
 
 ***
@@ -37,6 +38,21 @@
 
 ### [R36Si Boot screen](https://www.reddit.com/r/R36S/comments/1dm6s64/comment/l9vbiey/)
 <a href='https://www.reddit.com/r/R36S/comments/1dm6s64/comment/l9vbiey/'><img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/874b78e2-0ddb-4ff9-a56c-3f9ecc669c94"  width="300" /></a>
+
+### [Spiderman R36S](https://www.reddit.com/r/R36S/comments/1c0h8g9/spiderman_r36s_custom_boot_logo/)
+<a href='https://www.reddit.com/r/R36S/comments/1c0h8g9/spiderman_r36s_custom_boot_logo/'><img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/ebd4310c-4e55-4017-a3fc-3015ebcefcd8"  width="300" /></a>
+
+### [My R36s logo.bmp screen ](https://www.reddit.com/r/R36S/comments/1arb815/my_r36s_logobmp_screen/)
+<a href='https://www.reddit.com/r/R36S/comments/1arb815/my_r36s_logobmp_screen/'><img src="https://preview.redd.it/my-r36s-screen-v0-ob4qm5v9rpic1.png?width=640&crop=smart&auto=webp&s=3dce407537e29e90de820719b6ea2336fa1f5233"  width="300" /></a>
+
+### [Another Logo Post ](https://www.reddit.com/r/R36S/comments/1asi2ax/another_logo_post/)
+<a href='https://www.reddit.com/r/R36S/comments/1asi2ax/another_logo_post/'><img src="https://preview.redd.it/another-logo-post-v0-v07jl5i370jc1.png?width=640&crop=smart&auto=webp&s=03558a55ab3dfc52731d6cacbad447f30d53ad63"  width="300" /></a>
+
+### [For Anyone Interested](https://www.reddit.com/r/R36S/comments/19f19vo/for_anyone_interested/)
+<a href='https://www.reddit.com/r/R36S/comments/19f19vo/for_anyone_interested/'><img src="https://preview.redd.it/for-anyone-interested-v0-ea1hxhc1oiec1.png?width=640&crop=smart&auto=webp&s=5e9b4f6b6b422bbba49f3a5011a7783e72786810"  width="300" /></a>
+
+### [That's mine :)](https://www.reddit.com/r/R36S/comments/1apr1o2/comment/kq86jxg/)
+<a href='https://www.reddit.com/r/R36S/comments/1apr1o2/comment/kq86jxg/'><img src="https://preview.redd.it/some-free-alternative-logo-pics-v0-p1a4b5mkpcic1.png?width=640&format=png&auto=webp&s=db90f1e04f58a154402de8e87f7ac4e000ee29d3"  width="300" /></a>
 
 ***
 
