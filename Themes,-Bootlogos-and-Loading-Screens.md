@@ -24,7 +24,16 @@
 
 ### [Boot Logos - RG35XX](https://www.rg35xx.com/en/customization/boot-logos/) (compatible with R36S)
 
+***
+
+# Single Bootlogos
+
 ### [Retro PC startup logo](https://github.com/manster-zz/R36S-LINKS/tree/main/boot%20logos)
+<a href='https://github.com/manster-zz/R36S-LINKS/tree/main/boot%20logos'><img src="https://raw.githubusercontent.com/manster-zz/R36S-LINKS/main/boot%20logos/oldpostscreen.bmp"  width="300" /></a>
+
+### [R36Si Boot screen](https://www.reddit.com/r/R36S/comments/1dm6s64/comment/l9vbiey/)
+<a href='https://www.reddit.com/r/R36S/comments/1dm6s64/comment/l9vbiey/'><img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/874b78e2-0ddb-4ff9-a56c-3f9ecc669c94"  width="300" /></a>
+
 
 ***
 
