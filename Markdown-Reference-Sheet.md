@@ -191,10 +191,19 @@ Example text
 
 [![GitHub Followers](https://img.shields.io/github/followers/manster-zz)](https://github.com/manster-zz)
 ![GitHub Repo stars](https://img.shields.io/github/stars/manster-zz/R36S-LINKS)
-<a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ"><img src="https://img.shields.io/badge/Free-Bitcoins-green?style=plastic&logo=bitcoin" /></a>
+<a href='https://www.youtube.com/watch?v=dQw4w9WgXcQ'><img src="https://img.shields.io/badge/Free-Bitcoins-green?style=plastic&logo=bitcoin"  width="250" /></a>
 [![GitHub Release](https://img.shields.io/github/v/release/AeolusUX/ArkOS-R3XS?style=flat)](https://github.com/AeolusUX/ArkOS-R3XS?tab=readme-ov-file#download-links)
 [![GitHub Pre-Release](https://img.shields.io/github/release-pre/AmberELEC/AmberELEC-prerelease?style=flat)](https://github.com/AmberELEC/AmberELEC-prerelease/releases/)
 [![GitHub Release](https://img.shields.io/github/v/release/ROCKNIX/distribution?style=flat)](https://github.com/ROCKNIX/distribution/releases)
+
+```
+[![GitHub Followers](https://img.shields.io/github/followers/manster-zz)](https://github.com/manster-zz)
+[![GitHub Repo stars](https://img.shields.io/github/stars/manster-zz/R36S-LINKS)
+<a href='https://www.youtube.com/watch?v=dQw4w9WgXcQ'><img src="https://img.shields.io/badge/Free-Bitcoins-green?style=plastic&logo=bitcoin"  width="250" /></a>
+[![GitHub Release](https://img.shields.io/github/v/release/AeolusUX/ArkOS-R3XS?style=flat)](https://github.com/AeolusUX/ArkOS-R3XS?tab=readme-ov-file#download-links)
+[![GitHub Pre-Release](https://img.shields.io/github/release-pre/AmberELEC/AmberELEC-prerelease?style=flat)](https://github.com/AmberELEC/AmberELEC-prerelease/releases/)
+[![GitHub Release](https://img.shields.io/github/v/release/ROCKNIX/distribution?style=flat)](https://github.com/ROCKNIX/distribution/releases)
+```
 
 [Shields.io Badges](https://shields.io/badges)
 
