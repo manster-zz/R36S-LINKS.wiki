@@ -3,7 +3,7 @@
 - [R3XS TF2 microSD Card and WiFi Dongle Compatibility List](#r3xs-tf2-microsd-card-and-wifi-dongle-compatibility-list)
 - [N64 Compatability List](#n64-compatability-list)
 - [PSP Compatability List](#psp-compatability-list)
-- [Game Compatability Videos](#game-compatability-videos)
+- [Game Compatability Videos](#game-compatability-videos-)
 
 ***
 
