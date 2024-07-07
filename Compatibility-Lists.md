@@ -7,7 +7,6 @@
 
 ***
 
-
 # SD Cards
 
 ***
@@ -33,7 +32,7 @@ The R36S has 2 microSD card slots. Users can choose between a 1 card and a 2 car
 
 [<img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/8ddaa6fb-a532-4335-9946-c065c97bcc73"  width="250"  />](https://docs.google.com/spreadsheets/d/1gWxtr-GmwWop-_qGUq022RXxK2aTLpPg9Qra68TQLI8/edit?gid=0#gid=0)
 
-https://docs.google.com/spreadsheets/d/1gWxtr-GmwWop-_qGUq022RXxK2aTLpPg9Qra68TQLI8/edit?gid=0#gid=0
+#### https://docs.google.com/spreadsheets/d/1gWxtr-GmwWop-_qGUq022RXxK2aTLpPg9Qra68TQLI8/edit?gid=0#gid=0
 
 
 ***
@@ -42,14 +41,14 @@ https://docs.google.com/spreadsheets/d/1gWxtr-GmwWop-_qGUq022RXxK2aTLpPg9Qra68TQ
 
 > [!NOTE]  
 > Old list from a different handheld, but R36S has the same specs as the RG351. Firmware updates may have improved compatibility with different games.
-* https://docs.google.com/spreadsheets/d/e/2PACX-1vQrnqN-SW5xPtu9Apk9qw5jcROI4f0ibio_KxkwPKk4JK5O_I6qwBbmnxNz7FDNkZ32yplxzJjD8hu8/pubhtml#
+#### https://docs.google.com/spreadsheets/d/e/2PACX-1vQrnqN-SW5xPtu9Apk9qw5jcROI4f0ibio_KxkwPKk4JK5O_I6qwBbmnxNz7FDNkZ32yplxzJjD8hu8/pubhtml#
 
 ***
 
 # PSP Compatability List
 > [!NOTE]  
 > Old list from a different handheld, but R36S has the same specs as the RG351. Firmware updates may have improved compatibility with different games.
-* https://github.com/jserodio/rg351p-ppsspp-settings/wiki
+#### https://github.com/jserodio/rg351p-ppsspp-settings/wiki
 
 ***
 
@@ -64,7 +63,7 @@ https://docs.google.com/spreadsheets/d/1gWxtr-GmwWop-_qGUq022RXxK2aTLpPg9Qra68TQ
 <summary>CLICK HERE TO EXPAND</summary>
 
 #### PSP | N64 (by Jacek Rusin) (05/2024)
-* https://www.youtube.com/watch?v=pt3M6P0zzcc
+#### https://www.youtube.com/watch?v=pt3M6P0zzcc
 <details>
 <summary>CLICK HERE for a game list</summary>
 
@@ -79,7 +78,7 @@ https://docs.google.com/spreadsheets/d/1gWxtr-GmwWop-_qGUq022RXxK2aTLpPg9Qra68TQ
 </details>
 
 #### N64 (by Jacek Rusin) (04/2024)
-* https://www.youtube.com/watch?v=0tqANFiFy0I
+#### https://www.youtube.com/watch?v=0tqANFiFy0I
 <details>
 <summary>CLICK HERE for a game list</summary>
 
@@ -102,7 +101,7 @@ https://docs.google.com/spreadsheets/d/1gWxtr-GmwWop-_qGUq022RXxK2aTLpPg9Qra68TQ
 </details>
 
 #### Amiga 500 (by Jacek Rusin) (04/2024)
-* https://www.youtube.com/watch?v=Wvqhh02VEd4
+#### https://www.youtube.com/watch?v=Wvqhh02VEd4
 <details>
 <summary>CLICK HERE for a game list</summary>
 
@@ -121,7 +120,7 @@ https://docs.google.com/spreadsheets/d/1gWxtr-GmwWop-_qGUq022RXxK2aTLpPg9Qra68TQ
 </details>
 
 #### Sega Saturn (by Jacek Rusin) (03/2024)
-* https://www.youtube.com/watch?v=l0GC2wjXZ-4
+#### https://www.youtube.com/watch?v=l0GC2wjXZ-4
 <details>
 <summary>CLICK HERE for a game list</summary>
 
@@ -139,7 +138,7 @@ https://docs.google.com/spreadsheets/d/1gWxtr-GmwWop-_qGUq022RXxK2aTLpPg9Qra68TQ
 </details>
 
 #### PSP (by Jacek Rusin) (03/2024)
-* https://www.youtube.com/watch?v=yWwcg2cBunc
+#### https://www.youtube.com/watch?v=yWwcg2cBunc
 <details>
 <summary>CLICK HERE for a game list</summary>
 
@@ -156,7 +155,7 @@ https://docs.google.com/spreadsheets/d/1gWxtr-GmwWop-_qGUq022RXxK2aTLpPg9Qra68TQ
 
 
 #### Pico-8 (by Jacek Rusin) (03/2024)
-* https://www.youtube.com/watch?v=ld3sqjrZuGM
+#### https://www.youtube.com/watch?v=ld3sqjrZuGM
 <details>
 <summary>CLICK HERE for a game list</summary>
 
@@ -175,7 +174,7 @@ https://docs.google.com/spreadsheets/d/1gWxtr-GmwWop-_qGUq022RXxK2aTLpPg9Qra68TQ
 </details>
 
 #### PSP Homebrew Games (by Jacek Rusin) (02/2024)
-* https://www.youtube.com/watch?v=p8Yq-HuX6Uw
+#### https://www.youtube.com/watch?v=p8Yq-HuX6Uw
 <details>
 <summary>CLICK HERE for a game list</summary>
 
@@ -196,7 +195,7 @@ https://docs.google.com/spreadsheets/d/1gWxtr-GmwWop-_qGUq022RXxK2aTLpPg9Qra68TQ
 
 
 #### PSP (by Jacek Rusin) (02/2024)
-* https://www.youtube.com/watch?v=7La_l-Gmz_g
+#### https://www.youtube.com/watch?v=7La_l-Gmz_g
 <details>
 <summary>CLICK HERE for a game list</summary>
 
@@ -214,7 +213,7 @@ https://docs.google.com/spreadsheets/d/1gWxtr-GmwWop-_qGUq022RXxK2aTLpPg9Qra68TQ
 </details>
 
 #### PSP | Dreamcast | NeoGeo (by Jacek Rusin) (02/2024)
-* https://www.youtube.com/watch?v=PP16EeVhybI
+#### https://www.youtube.com/watch?v=PP16EeVhybI
 <details>
 <summary>CLICK HERE for a game list</summary>
 
@@ -233,7 +232,7 @@ https://docs.google.com/spreadsheets/d/1gWxtr-GmwWop-_qGUq022RXxK2aTLpPg9Qra68TQ
 </details>
 
 #### PSP (by Jacek Rusin) (01/2024)
-* https://www.youtube.com/watch?v=ZrpqXvDdtZ4
+#### https://www.youtube.com/watch?v=ZrpqXvDdtZ4
 <details>
 <summary>CLICK HERE for a game list</summary>
 
@@ -252,7 +251,7 @@ https://docs.google.com/spreadsheets/d/1gWxtr-GmwWop-_qGUq022RXxK2aTLpPg9Qra68TQ
 </details>
 
 #### PSP | Dreamcast | Sega | Amiga 500 (by Jacek Rusin) (01/2024)
-* https://www.youtube.com/watch?v=Lmgy4D274Xo
+#### https://www.youtube.com/watch?v=Lmgy4D274Xo
 <details>
 <summary>CLICK HERE for a game list</summary>
 
@@ -297,7 +296,7 @@ https://docs.google.com/spreadsheets/d/1gWxtr-GmwWop-_qGUq022RXxK2aTLpPg9Qra68TQ
 
 ### Game Compatibility Playlist - Mostly Ports (by kadeshar)
 
-* https://www.youtube.com/watch?v=r1m8LeHqp_Q&list=PLOjP9sYKFs7zMw8dKk6FRiyjKUsXsBYUr
+#### https://www.youtube.com/watch?v=r1m8LeHqp_Q&list=PLOjP9sYKFs7zMw8dKk6FRiyjKUsXsBYUr
 
 > [!NOTE]  
 >  Every game in this Playlist has installation instructions in the video description.
