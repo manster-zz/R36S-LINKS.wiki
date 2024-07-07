@@ -150,16 +150,20 @@ Example list
 
 <img src="https://lh3.googleusercontent.com/qnaJEbFIpvsWJm2KrRI_GIvz1yZdXntgEsCZxy-1pVZi244bCk1RFwdk0ZBRmmvdHiUl6sIa_tsmskL5WLKiigp2AMsIIxinOJNf39qCmacViRGXIOY"  width="100" height="150" />
 
-[<img src="https://lh3.googleusercontent.com/qnaJEbFIpvsWJm2KrRI_GIvz1yZdXntgEsCZxy-1pVZi244bCk1RFwdk0ZBRmmvdHiUl6sIa_tsmskL5WLKiigp2AMsIIxinOJNf39qCmacViRGXIOY"  width="150" height="150" />]()
+[<img src="https://lh3.googleusercontent.com/qnaJEbFIpvsWJm2KrRI_GIvz1yZdXntgEsCZxy-1pVZi244bCk1RFwdk0ZBRmmvdHiUl6sIa_tsmskL5WLKiigp2AMsIIxinOJNf39qCmacViRGXIOY"  width="100"  />](https://www.google.com/)
 
-[<img src="https://lh3.googleusercontent.com/qnaJEbFIpvsWJm2KrRI_GIvz1yZdXntgEsCZxy-1pVZi244bCk1RFwdk0ZBRmmvdHiUl6sIa_tsmskL5WLKiigp2AMsIIxinOJNf39qCmacViRGXIOY"  width="100"  />]()
+[<img src="https://lh3.googleusercontent.com/qnaJEbFIpvsWJm2KrRI_GIvz1yZdXntgEsCZxy-1pVZi244bCk1RFwdk0ZBRmmvdHiUl6sIa_tsmskL5WLKiigp2AMsIIxinOJNf39qCmacViRGXIOY"  width="150" height="150" />](https://www.google.com/)
+
+<a href='https://www.google.com/'><img src="https://lh3.googleusercontent.com/qnaJEbFIpvsWJm2KrRI_GIvz1yZdXntgEsCZxy-1pVZi244bCk1RFwdk0ZBRmmvdHiUl6sIa_tsmskL5WLKiigp2AMsIIxinOJNf39qCmacViRGXIOY"  width="150" height="150" /></a>
 
 ```
 <img src=""  width="100" height="150" />
 
+[<img src=""  width="100"  />]()
+
 [<img src=""  width="150" height="150" />]()
 
-[<img src=""  width="100"  />]()
+<a href=''><img src=""  width="150" height="150" /></a>
 ```
 
 ***
@@ -185,6 +189,24 @@ Example text
 
 ***
 
+[![GitHub Followers](https://img.shields.io/github/followers/manster-zz)](https://github.com/manster-zz)
+![GitHub Repo stars](https://img.shields.io/github/stars/manster-zz/R36S-LINKS)
+<a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ"><img src="https://img.shields.io/badge/Free-Bitcoins-green?style=plastic&logo=bitcoin" /></a>
+[![GitHub Release](https://img.shields.io/github/v/release/AeolusUX/ArkOS-R3XS?style=flat)](https://github.com/AeolusUX/ArkOS-R3XS?tab=readme-ov-file#download-links)
+[![GitHub Pre-Release](https://img.shields.io/github/release-pre/AmberELEC/AmberELEC-prerelease?style=flat)](https://github.com/AmberELEC/AmberELEC-prerelease/releases/)
+[![GitHub Release](https://img.shields.io/github/v/release/ROCKNIX/distribution?style=flat)](https://github.com/ROCKNIX/distribution/releases)
+
+[Shields.io Badges](https://shields.io/badges)
+
+[Badges Generator](https://badgesgenerator.com/)
+
+[Badges for your personal developer branding, profile, and projects](https://github.com/Ileriayo/markdown-badges)
+
+[Lots of dynamic GitHub badge examples](https://github.com/munabedan/BadgeBonanza)
+
+
+***
+
 [Basic writing and formatting syntax - GitHub Docs](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
 
 [Working with advanced formatting - GitHub Docs](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting)
@@ -193,6 +215,6 @@ Example text
 
 [Generate TOC Table of Contents from GitHub Markdown or Wiki Online](https://ecotrust-canada.github.io/markdown-toc/)
 
-[More useful links](https://github.com/MyHoneyBadger/awesome-github-wiki?tab=readme-ov-file#useful-links-with-tips--tricks)
+[A curated list of awesome GitHub Wikis](https://github.com/MyHoneyBadger/awesome-github-wiki?tab=readme-ov-file#awesome-github-wikis---)
 
-[Even more useful links](https://github.com/BubuAnabelas/awesome-markdown#readme)
+[A curated list of delightful Markdown stuff](https://github.com/BubuAnabelas/awesome-markdown#readme)
