@@ -21,7 +21,9 @@
   </tr>
 </table>
 
-### High Resolution Phone Camera Photos
+<details>
+<summary>High Resolution Phone Camera Photos</summary>
+
 <table>
   <tr>
     <td><a href='https://github.com/manster-zz/R36S-LINKS/assets/876960/0e1100bb-20d5-46e8-bd7c-097443349531'><img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/3f2d09e4-cd85-411e-8168-46b44a9b2662"  width="200" /></a></td>
@@ -32,15 +34,16 @@
     <td><a href='https://github.com/manster-zz/R36S-LINKS/assets/876960/3929f1ab-e7c0-4bc0-b5b6-73a4104d7309'><img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/7f05d26c-42b6-4792-ba5d-b99bab2b5968"  width="200" /></a></td>
   </tr>
 </table>
+</details>
 
-### Buttons - Layout - Slots - Ports
+### User Manual
 
-[<img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/d9799f90-f838-40ca-9b1f-9f75ad6d3d3f"  width="400" />](https://github.com/manster-zz/R36S-LINKS/assets/876960/d9799f90-f838-40ca-9b1f-9f75ad6d3d3f)
+> [!NOTE]
+> Key combinations here are outdated. Please refer to the official documentation and [HotKeys](https://github.com/manster-zz/R36S-LINKS/wiki/Hotkeys) list of the available [Custom Firmwares](https://github.com/manster-zz/R36S-LINKS/wiki/Custom-Firmware-%E2%80%90-Operating-System-(OS)).
 
-See [HotKeys](https://github.com/manster-zz/R36S-LINKS/wiki/Hotkeys) for more information.
+[<img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/26feb2a3-7598-4223-94b0-6aebcd0cce7b"  width="600" />](https://github.com/manster-zz/R36S-LINKS/assets/876960/26feb2a3-7598-4223-94b0-6aebcd0cce7b)
 
 ***
-
 
 # Specification
 
@@ -59,7 +62,7 @@ Price (average) : $40
 | GPU Clock Speed                 | 1.3-1.5 GHz             |
 | Architecture                | ARM       |
 | GPU<br>                 | Mali-G31 MP2             |
-| GPU Clock Speed                 | 650 MHz<sup>1</sup>             |
+| GPU Clock Speed                 | 520 MHz            |
 | RAM<br>                 | 1GB DDR3L             |
 | Screen<br>              | 3.5"                  |
 | Aspect Ratio            | 4:3                   |
@@ -67,13 +70,12 @@ Price (average) : $40
 | Speaker                 | Mono 8W speaker       |
 | OS                      | Linux                 |
 | Storage                 | 2x microSD card slots |
-| Battery                 | 3200mAh<sup>2</sup>             |
+| Battery                 | 3200mAh<sup>1</sup>             |
 | Dimensions              | ?  × 8.4 × 2.1 cm   |
 | Weight                  | 187 g<br>             |
 
-> <sup>1</sup> This needs confirmation because some sellers also state 520MHz in the product details.
 
-> <sup>2</sup> Removable 3.7 V 3200 mAh Li-ion battery (type 804066) with a standard 2-pin JST 1.25mm connector - [Battery Replacement Guide](https://techtactician.com/r36s-handheld-battery-replacement/)
+> <sup>1</sup> Removable 3.7 V 3200 mAh Li-ion battery (type 804066) with a standard 2-pin JST 1.25mm connector - [Battery Replacement Guide](https://techtactician.com/r36s-handheld-battery-replacement/)
 
 ***
 
@@ -125,9 +127,7 @@ Price (average) : $40
 | Red         |[<img src="https://i.imgur.com/SUPAZ2R.png" width="200">](https://i.imgur.com/SUPAZ2R.png)| <a href='https://www.youtube.com/watch?v=FSGDuLth3zA'><img src="https://img.youtube.com/vi/FSGDuLth3zA/0.jpg"  width="200"/></a>|
 | Transparent Orange         |[<img src="https://i.imgur.com/kINxaER.jpg" width="200">](https://i.imgur.com/kINxaER.jpg)| <a href='https://www.youtube.com/watch?v=KeejLyGSDPA'><img src="https://img.youtube.com/vi/KeejLyGSDPA/0.jpg"  width="200"/></a>|
 | Transparent Blue         |[<img src="https://i.imgur.com/njjeUX9.png" width="200">](https://i.imgur.com/njjeUX9.png)| <a href='https://www.youtube.com/watch?v=cNYIv3X34_Q'><img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/34d2cff3-664b-4bb4-bae8-7bb54850daad"  width="200"/></a>|
-| Light Grey | <a href=''><img src=""  width="200"/></a> | <a href='https://www.youtube.com/watch?v=mtTWOCOkWW0'><img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/1bcd63f3-d1af-487e-a648-c281cb671b81"  width="200"/></a>|
-
-
+| Light Grey | <a href='https://github.com/manster-zz/R36S-LINKS/assets/876960/c2391214-902b-41c6-a32e-cbfd3aa85808'><img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/c2391214-902b-41c6-a32e-cbfd3aa85808"  width="200"/></a> | <a href='https://www.youtube.com/watch?v=mtTWOCOkWW0'><img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/1bcd63f3-d1af-487e-a648-c281cb671b81"  width="200"/></a>|
 
 ***
 
@@ -176,7 +176,7 @@ If you have a new one, or one of the missing back labels, please [share them her
 
 # Clone of a Clone of a Clone?
 
-The R36S is the successor of the R35S, which is a clone of the Powkiddy RGB20, which is basically a clone of the ANBERNIC RG351MP.
+The R36S is the successor of the R35S, which is a clone of the Powkiddy RGB20S, which is basically a clone of the ANBERNIC RG351MP.
 
 [<img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/8ef2e12a-1998-4d71-bb6c-9da656fe25b6"  width="600" />](https://github.com/manster-zz/R36S-LINKS/assets/876960/8ef2e12a-1998-4d71-bb6c-9da656fe25b6)
 
