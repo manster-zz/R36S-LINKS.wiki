@@ -208,7 +208,7 @@ In June of 2024, vendor(s) on aliexpress were sending out new R36S clones (backl
 
 Release date: 01 / 2024
 
-The [R33S](https://www.youtube.com/watch?v=ph71tLt_YUw) is a clone of the [Miyoo Mini+](https://www.youtube.com/watch?v=PfclsJzeyr0).
+The [R33S](https://www.youtube.com/watch?v=ph71tLt_YUw) is basically a R36S in a [Miyoo Mini+](https://www.youtube.com/watch?v=PfclsJzeyr0) shell. This means that this clone is more powerful than the MM+.
 
 [<img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/cb621606-b7a1-45d5-a9fd-74a555525b45"  width="250" />](https://www.reddit.com/r/MiyooMini/comments/18re418/r33s_vs_miyoo_mini/)
 
@@ -232,7 +232,7 @@ A bad [Powkiddy RGB30](https://www.youtube.com/watch?v=_x74m1lbaEU) clone.
 
 Release date: 07 / 2024
 
-Exactly the same as the R36S aside from the rounded bottom. Not to confuse with the [R40S](https://github.com/manster-zz/R36S-LINKS/wiki/The-R36S#r40s-pro)
+Exactly the same as the R36S aside from the rounded bottom. Not to confuse with the [R40S](https://github.com/manster-zz/R36S-LINKS/wiki/The-R36S#r40s)
 
 <table>
   <tr>
