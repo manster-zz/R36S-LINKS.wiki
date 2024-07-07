@@ -24,6 +24,10 @@
 
 ### [Boot Logos - RG35XX](https://www.rg35xx.com/en/customization/boot-logos/) (compatible with R36S)
 
+### [ArkOS Custom boot logos for purple devices](https://www.reddit.com/r/R36S/comments/1c014rr/custom_boot_logos_for_purple_devices/) - Guide included (by Leo-An)
+
+### [ArkOS GIF Loading files](https://www.reddit.com/r/R36S/comments/1c3ncqe/gif_loading_files_update_ark_os_first_before_using/) Guide included (by ChaeDee )
+
 ***
 
 # Single Bootlogos
@@ -34,14 +38,9 @@
 ### [R36Si Boot screen](https://www.reddit.com/r/R36S/comments/1dm6s64/comment/l9vbiey/)
 <a href='https://www.reddit.com/r/R36S/comments/1dm6s64/comment/l9vbiey/'><img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/874b78e2-0ddb-4ff9-a56c-3f9ecc669c94"  width="300" /></a>
 
-
 ***
 
 # Guides
-
-### [ArkOS Custom boot logos for purple devices](https://www.reddit.com/r/R36S/comments/1c014rr/custom_boot_logos_for_purple_devices/) - Guide included (by Leo-An)
-
-### [ArkOS GIF Loading files](https://www.reddit.com/r/R36S/comments/1c3ncqe/gif_loading_files_update_ark_os_first_before_using/) Guide included (by ChaeDee )
 
 ### [How to change and customize the theme](https://www.youtube.com/watch?v=YadeY6Xh3sw) ![](https://img.shields.io/badge/YouTube-FF0000?style=flat&logo=youtube&logoColor=white)
 
