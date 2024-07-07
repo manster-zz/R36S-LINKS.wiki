@@ -8,44 +8,44 @@
 
 # General Guides
 
-#### [R36S Recommendations Thread](https://www.reddit.com/r/R36S/comments/1bds569/recommendations_thread/)
+### [R36S Recommendations Thread](https://www.reddit.com/r/R36S/comments/1bds569/recommendations_thread/)
 
-#### [R36S WiFi Setup Guide](https://www.youtube.com/watch?v=H4mU2PBknTk) ![](https://img.shields.io/badge/YouTube-FF0000?style=flat&logo=youtube&logoColor=white)
+### [R36S WiFi Setup Guide](https://www.youtube.com/watch?v=H4mU2PBknTk) ![](https://img.shields.io/badge/YouTube-FF0000?style=flat&logo=youtube&logoColor=white)
 
-#### [Update R36S ArkOS With No WiFI Adapter And No PC](https://www.youtube.com/watch?v=NfsYLrwOPwE) ![](https://img.shields.io/badge/YouTube-FF0000?style=flat&logo=youtube&logoColor=white)
+### [Update R36S ArkOS With No WiFI Adapter And No PC](https://www.youtube.com/watch?v=NfsYLrwOPwE) ![](https://img.shields.io/badge/YouTube-FF0000?style=flat&logo=youtube&logoColor=white)
 
-#### [Scraping Guide (Artbox, Screenshots, Preview Images,...)](https://www.youtube.com/watch?v=ZH1gSxvHmPU) ![](https://img.shields.io/badge/YouTube-FF0000?style=flat&logo=youtube&logoColor=white)
+### [Scraping Guide (Artbox, Screenshots, Preview Images,...)](https://www.youtube.com/watch?v=ZH1gSxvHmPU) ![](https://img.shields.io/badge/YouTube-FF0000?style=flat&logo=youtube&logoColor=white)
 
 ***
 
 # RetroArch Guides
 
-#### [RetroArch Starter Guide (Core options, RetroAchievements, Cheats,...)](https://retrogamecorps.com/2022/02/28/retroarch-starter-guide/)
+### [RetroArch Starter Guide (Core options, RetroAchievements, Cheats,...)](https://retrogamecorps.com/2022/02/28/retroarch-starter-guide/)
 
-#### [Handheld Screen Settings (Overlays, Shaders, Colorization,...)](https://retrogamecorps.com/2021/01/28/guide-handheld-screen-settings-for-rg351-devices/)
+### [Handheld Screen Settings (Overlays, Shaders, Colorization,...)](https://retrogamecorps.com/2021/01/28/guide-handheld-screen-settings-for-rg351-devices/)
 
-#### [RetroArch NetPlay on Handheld Devices](https://retrogamecorps.com/2021/01/12/guide-retroarch-netplay-on-handheld-devices/)
+### [RetroArch NetPlay on Handheld Devices](https://retrogamecorps.com/2021/01/12/guide-retroarch-netplay-on-handheld-devices/)
 
-#### [Official RetroArch / Libretro Documentation](https://docs.libretro.com/)
+### [Official RetroArch / Libretro Documentation](https://docs.libretro.com/)
 
 ***
 
 # Transfering files via WiFi
 
-#### [ArkOS](https://github.com/christianhaitian/arkos/wiki/Frequently-Asked-Questions---rg351mp#q-how-do-i-ssh-into-arkos)
+### [ArkOS](https://github.com/christianhaitian/arkos/wiki/Frequently-Asked-Questions---rg351mp#q-how-do-i-ssh-into-arkos)
 
-#### [AmberELEC](https://amberelec.org/guides/transferring-files#network-transfer-via-wifi-or-otg-network-adapters)
+### [AmberELEC](https://amberelec.org/guides/transferring-files#network-transfer-via-wifi-or-otg-network-adapters)
 
-#### [ROCKNIX](https://rocknix.org/play/add-games/#option-1-network-transfer)
+### [ROCKNIX](https://rocknix.org/play/add-games/#option-1-network-transfer)
 
 ***
 
 # Cloud Saves- Syncthing and Backups
 
-#### [ArkOS Syncthing](https://lenord.me/posts/syncthing_arkos/)
+### [ArkOS Syncthing](https://lenord.me/posts/syncthing_arkos/)
 
-#### [ArkOS Rclone Cloud Sync](https://github.com/ridgekuhn/arklone-arkos?tab=readme-ov-file#arklone)
+### [ArkOS Rclone Cloud Sync](https://github.com/ridgekuhn/arklone-arkos?tab=readme-ov-file#arklone)
 
-#### [AmberELEC Rclone Cloud Backup](https://amberelec.org/guides/getting-to-know-amberelec#cloud-backup)
+### [AmberELEC Rclone Cloud Backup](https://amberelec.org/guides/getting-to-know-amberelec#cloud-backup)
 
-#### [ROCKNIX Syncthing and Rclone](https://rocknix.org/configure/cloud-sync/)
+### [ROCKNIX Syncthing and Rclone](https://rocknix.org/configure/cloud-sync/)
