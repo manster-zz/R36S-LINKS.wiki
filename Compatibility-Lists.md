@@ -4,6 +4,7 @@
 - [N64 Compatability List](#n64-compatability-list)
 - [PSP Compatability List](#psp-compatability-list)
 - [Game Compatability Videos](#game-compatability-videos-)
+- [Portmaster Compatibility](#portmaster-compatibility)
 
 ***
 
@@ -32,7 +33,7 @@ The R36S has 2 microSD card slots. Users can choose between a 1 card and a 2 car
 
 [<img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/8ddaa6fb-a532-4335-9946-c065c97bcc73"  width="250"  />](https://docs.google.com/spreadsheets/d/1gWxtr-GmwWop-_qGUq022RXxK2aTLpPg9Qra68TQLI8/edit?gid=0#gid=0)
 
-#### https://docs.google.com/spreadsheets/d/1gWxtr-GmwWop-_qGUq022RXxK2aTLpPg9Qra68TQLI8/edit?gid=0#gid=0
+### https://docs.google.com/spreadsheets/d/1gWxtr-GmwWop-_qGUq022RXxK2aTLpPg9Qra68TQLI8/edit?gid=0#gid=0
 
 
 ***
@@ -41,14 +42,14 @@ The R36S has 2 microSD card slots. Users can choose between a 1 card and a 2 car
 
 > [!NOTE]  
 > Old list from a different handheld, but R36S has the same specs as the RG351. Firmware updates may have improved compatibility with different games.
-#### https://docs.google.com/spreadsheets/d/e/2PACX-1vQrnqN-SW5xPtu9Apk9qw5jcROI4f0ibio_KxkwPKk4JK5O_I6qwBbmnxNz7FDNkZ32yplxzJjD8hu8/pubhtml#
+### https://docs.google.com/spreadsheets/d/e/2PACX-1vQrnqN-SW5xPtu9Apk9qw5jcROI4f0ibio_KxkwPKk4JK5O_I6qwBbmnxNz7FDNkZ32yplxzJjD8hu8/pubhtml#
 
 ***
 
 # PSP Compatability List
 > [!NOTE]  
 > Old list from a different handheld, but R36S has the same specs as the RG351. Firmware updates may have improved compatibility with different games.
-#### https://github.com/jserodio/rg351p-ppsspp-settings/wiki
+### https://github.com/jserodio/rg351p-ppsspp-settings/wiki
 
 ***
 
@@ -57,7 +58,7 @@ The R36S has 2 microSD card slots. Users can choose between a 1 card and a 2 car
 ### Tests by Jacek Rusin for his YouTube community
 
 > [!NOTE]  
-> He has tested a lot of different PSP, N64, Dreamcast and other emulated system. I can also recommend his tutorials and emulation settings guides.
+> He has tested a lot of different PSP, N64, Dreamcast and other emulated system. I can also recommend his [tutorials and emulation settings guides](https://www.youtube.com/@jacu27/videos).
 
 <details>
 <summary>CLICK HERE TO EXPAND</summary>
@@ -267,7 +268,7 @@ The R36S has 2 microSD card slots. Users can choose between a 1 card and a 2 car
 * [25:49](https://www.youtube.com/watch?v=Lmgy4D274Xo&t=1549s) Rick Dangerous - Amiga 500
 * [28:14](https://www.youtube.com/watch?v=Lmgy4D274Xo&t=1694s) final comment
 </details>
-</details>
+
 
 ***
 
@@ -291,12 +292,13 @@ The R36S has 2 microSD card slots. Users can choose between a 1 card and a 2 car
 * https://www.youtube.com/watch?v=OLi3KG_-G7A
 * https://www.youtube.com/watch?v=3l4MSsg4U20
 </details>
+</details>
 
 ***
 
 ### Game Compatibility Playlist - Mostly Ports (by kadeshar)
 
-#### https://www.youtube.com/watch?v=r1m8LeHqp_Q&list=PLOjP9sYKFs7zMw8dKk6FRiyjKUsXsBYUr
+### https://www.youtube.com/watch?v=r1m8LeHqp_Q&list=PLOjP9sYKFs7zMw8dKk6FRiyjKUsXsBYUr
 
 > [!NOTE]  
 >  Every game in this Playlist has installation instructions in the video description.
@@ -320,4 +322,14 @@ The R36S has 2 microSD card slots. Users can choose between a 1 card and a 2 car
 
 ###  Minecraft PSP
 
-#### https://www.youtube.com/watch?v=fUYQRxpeUW0
+### [Minecraft psp on r36s @ r/R36S reddit](https://www.reddit.com/r/R36S/comments/1dr0lik/minecraft_psp_on_r36s/)
+
+### https://www.youtube.com/watch?v=fUYQRxpeUW0
+
+***
+
+# Portmaster Compatibility
+
+> A comprehensive list and reddit thread of confirmed working [PortMaster](https://portmaster.games/games.html) games.
+
+### [Portmaster Games Tested & Working on R36S ArkOS 2.0 (v07042024)](https://new.reddit.com/r/SBCGaming/comments/1dxql05/portmaster_games_tested_working_on_r36s_arkos_20/)
