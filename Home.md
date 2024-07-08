@@ -49,6 +49,8 @@ ROCKNIX [![GitHub Release](https://img.shields.io/github/v/release/ROCKNIX/distr
 
 [![](https://i.imgur.com/aYRrnMu.png)](https://discord.gg/retrohandhelds)
 
+[![Discord](https://img.shields.io/discord/741895796315914271.svg?label=&logo=discord&logoColor=ffffff&color=7389D8&labelColor=6A7EC2)](https://discord.gg/retrohandhelds)
+
 ### [Retro Handhelds Discord](https://discord.gg/retrohandhelds)
 
 ***
