@@ -24,6 +24,8 @@
 
 ### [Handheld Screen Settings (Overlays, Shaders, Colorization,...)](https://retrogamecorps.com/2021/01/28/guide-handheld-screen-settings-for-rg351-devices/)
 
+### [RetroArch Perfect Overlays for 640x480 Handhelds](https://github.com/ourigen/perfect_overlays)
+
 ### [RetroArch NetPlay on Handheld Devices](https://retrogamecorps.com/2021/01/12/guide-retroarch-netplay-on-handheld-devices/)
 
 ### [Official RetroArch / Libretro Documentation](https://docs.libretro.com/)
