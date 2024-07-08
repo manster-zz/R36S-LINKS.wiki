@@ -9,7 +9,7 @@
 - [R36S Clone / Revision](#r36s-clone--revision)
 - [R33S](#r33s)
 - [R35S](#r35s)
-- [More Clones or Similar Devices]()
+- [More Clones or Similar Devices](#more-clones-or-similar-devices)
 
 ***
 
