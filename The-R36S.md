@@ -206,8 +206,6 @@ In June of 2024, vendor(s) on aliexpress were sending out new R36S clones (backl
 
 # R33S
 
-### R33S
-
 Release date: 01 / 2024
 
 The [R33S](https://www.youtube.com/watch?v=ph71tLt_YUw) is basically a R36S in a [Miyoo Mini+](https://www.youtube.com/watch?v=PfclsJzeyr0) shell. This means that this clone is more powerful than the MM+.
