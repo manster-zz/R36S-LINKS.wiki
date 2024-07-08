@@ -42,7 +42,7 @@
 ### User Manual
 
 > [!NOTE]
-> Key combinations here are outdated. Please refer to the official documentation and [HotKeys](https://github.com/manster-zz/R36S-LINKS/wiki/Hotkeys) list of the available [Custom Firmwares](https://github.com/manster-zz/R36S-LINKS/wiki/Custom-Firmware-%E2%80%90-Operating-System-(OS)).
+> "Key Function/Combinations" list is outdated. Please refer to the official [HotKeys](https://github.com/manster-zz/R36S-LINKS/wiki/Hotkeys) list of the available [Custom Firmwares](https://github.com/manster-zz/R36S-LINKS/wiki/Custom-Firmware-%E2%80%90-Operating-System-(OS)).
 
 [<img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/26feb2a3-7598-4223-94b0-6aebcd0cce7b"  width="600" />](https://github.com/manster-zz/R36S-LINKS/assets/876960/26feb2a3-7598-4223-94b0-6aebcd0cce7b)
 
@@ -216,6 +216,8 @@ The [R33S](https://www.youtube.com/watch?v=ph71tLt_YUw) is basically a R36S in a
 
 [<img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/cb621606-b7a1-45d5-a9fd-74a555525b45"  width="250" />](https://www.reddit.com/r/MiyooMini/comments/18re418/r33s_vs_miyoo_mini/)
 
+***
+
 # R35S
 
 Release date: 09 / 2023
@@ -223,7 +225,6 @@ Release date: 09 / 2023
 Predecessor of the R36S. The [R35S](https://www.youtube.com/watch?v=sM7tBkRTWUY) is a bit shorter and has a different button layout than the R36S. 
 
 [<img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/7348e57e-83e6-413a-8499-c9fcfcce3a63"  width="400" />](https://github.com/manster-zz/R36S-LINKS/assets/876960/7348e57e-83e6-413a-8499-c9fcfcce3a63)
-
 
 ***
 
@@ -253,7 +254,7 @@ Release date: ?
 
 <a href='https://github.com/manster-zz/R36S-LINKS/assets/876960/7ad296b4-2008-40e4-8855-a89ff37d330f'><img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/7ad296b4-2008-40e4-8855-a89ff37d330f"  width="300" /></a>
 
-<a href="https://www.youtube.com/watch?v=3u4qIIVUEL8" target="_blank"><img src="http://img.youtube.com/vi/3u4qIIVUEL8/0.jpg" alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
+<a href="https://www.youtube.com/watch?v=3u4qIIVUEL8" target="_blank"><img src="http://img.youtube.com/vi/3u4qIIVUEL8/0.jpg" alt="IMAGE ALT TEXT HERE" width="300" /></a>
 
 ## 030S
 
@@ -263,4 +264,4 @@ Release date: 07 / 2024
 
 <a href='https://github.com/manster-zz/R36S-LINKS/assets/876960/826b8abc-fe7a-4eb6-8850-d0c33a21fc25'><img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/826b8abc-fe7a-4eb6-8850-d0c33a21fc25"  width="300" /></a>
 
-<a href="https://www.youtube.com/watch?v=T89W3hx8vJo" target="_blank"><img src="http://img.youtube.com/vi/T89W3hx8vJo/0.jpg" alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
+<a href="https://www.youtube.com/watch?v=T89W3hx8vJo" target="_blank"><img src="http://img.youtube.com/vi/T89W3hx8vJo/0.jpg" alt="IMAGE ALT TEXT HERE" width="300" /></a>
