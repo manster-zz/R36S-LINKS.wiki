@@ -6,6 +6,7 @@
 - [Different Colors](#different-colors)
 - [Different Boxes and Labels](#different-boxes-and-labels)
 - [Clone of a Clone of a Clone?](#clone-of-a-clone-of-a-clone)
+- [R36S Clone / Revision](#r36s-clone--revision)
 - [R33S](#r33s)
 - [R35S](#r35s)
 - [More Clones or Similar Devices]()
@@ -182,7 +183,9 @@ The R36S is the successor of the R35S, which is a clone of the Powkiddy RGB20S, 
 
 [<img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/8ef2e12a-1998-4d71-bb6c-9da656fe25b6"  width="600" />](https://github.com/manster-zz/R36S-LINKS/assets/876960/8ef2e12a-1998-4d71-bb6c-9da656fe25b6)
 
-### R36S Clone / Revision
+***
+
+# R36S Clone / Revision
 
 In June of 2024, vendor(s) on aliexpress were sending out new R36S clones (backlabel is R35S+ or R36S+) with a few differences to the original R36S. There are discussions on reddit [here](https://www.reddit.com/r/R36S/comments/1dpxh14/new_r36s_update_the_r36s_modelsare_a_major/), [here](https://www.reddit.com/r/R36S/comments/1dex50s/new_frost_r36s/) and [here](https://www.reddit.com/r/R36S/comments/1duca26/those_new_r36s_clones_have_a_green_led/) about these newer devices. Known changes are:
 
@@ -190,7 +193,7 @@ In June of 2024, vendor(s) on aliexpress were sending out new R36S clones (backl
 * Different Joysticks
 * Original Screen
 * The buttons feel different
-* Green LED light instead of blue
+* ?Green LED light instead of blue?
 
 <table>
   <tr>
