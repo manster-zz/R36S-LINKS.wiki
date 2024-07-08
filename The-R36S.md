@@ -6,7 +6,9 @@
 - [Different Colors](#different-colors)
 - [Different Boxes and Labels](#different-boxes-and-labels)
 - [Clone of a Clone of a Clone?](#clone-of-a-clone-of-a-clone)
-- [Other "GAME CONSOLE" devices](#other-game-console-devices)
+- [R33S](#r33s)
+- [R35S](#r35s)
+- [More Clones or Similar Devices]()
 
 ***
 
@@ -202,7 +204,7 @@ In June of 2024, vendor(s) on aliexpress were sending out new R36S clones (backl
 
 ***
 
-# Other "GAME CONSOLE" devices
+# R33S
 
 ### R33S
 
@@ -212,13 +214,18 @@ The [R33S](https://www.youtube.com/watch?v=ph71tLt_YUw) is basically a R36S in a
 
 [<img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/cb621606-b7a1-45d5-a9fd-74a555525b45"  width="250" />](https://www.reddit.com/r/MiyooMini/comments/18re418/r33s_vs_miyoo_mini/)
 
-### R35S
+# R35S
 
 Release date: 09 / 2023
 
 Predecessor of the R36S. The [R35S](https://www.youtube.com/watch?v=sM7tBkRTWUY) is a bit shorter and has a different button layout than the R36S. 
 
 [<img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/7348e57e-83e6-413a-8499-c9fcfcce3a63"  width="400" />](https://github.com/manster-zz/R36S-LINKS/assets/876960/7348e57e-83e6-413a-8499-c9fcfcce3a63)
+
+
+***
+
+# More Clones or Similar Devices
 
 ### R40S
 
@@ -234,15 +241,8 @@ Release date: 07 / 2024
 
 Exactly the same as the R36S aside from the rounded bottom. Not to confuse with the [R40S](https://github.com/manster-zz/R36S-LINKS/wiki/The-R36S#r40s).
 
-<table>
-  <tr>
-    <td><a href='https://www.youtube.com/watch?v=EjEzKeIpPHk'><img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/24cb2351-7b46-4330-9521-4a7d74a76706"  width="300" /></a></td>
-    <td><a href='https://www.youtube.com/watch?v=a77HkmPCSpU'><img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/6c32e040-6d6a-4c74-96c0-2c0ab8a07d03"  width="300" /></a></td>
-    <td><a href='https://www.youtube.com/watch?v=a77HkmPCSpU'><img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/0fdeb2ed-6530-430c-9bb7-7a220867a7da"  width="300" /></a></td>
-    <td><a href='https://www.youtube.com/watch?v=a77HkmPCSpU'><img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/ef8d61db-334a-42dc-ae44-e26ed3e5768e"  width="300" /></a></td>
-  </tr>
-</table>
-
+<a href='https://www.youtube.com/watch?v=EjEzKeIpPHk'><img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/24cb2351-7b46-4330-9521-4a7d74a76706"  width="300" /></a>
+<a href='https://www.youtube.com/watch?v=a77HkmPCSpU'><img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/6c32e040-6d6a-4c74-96c0-2c0ab8a07d03"  width="300" /></a>
 ### R50S
 
 Release date: ? 
@@ -252,3 +252,13 @@ Release date: ?
 <a href='https://github.com/manster-zz/R36S-LINKS/assets/876960/7ad296b4-2008-40e4-8855-a89ff37d330f'><img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/7ad296b4-2008-40e4-8855-a89ff37d330f"  width="300" /></a>
 
 <a href="https://www.youtube.com/watch?v=3u4qIIVUEL8" target="_blank"><img src="http://img.youtube.com/vi/3u4qIIVUEL8/0.jpg" alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
+
+## 030S
+
+Horizontal device, board says R30S twice.
+
+Release date: 07 / 2024
+
+<a href='https://github.com/manster-zz/R36S-LINKS/assets/876960/826b8abc-fe7a-4eb6-8850-d0c33a21fc25'><img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/826b8abc-fe7a-4eb6-8850-d0c33a21fc25"  width="300" /></a>
+
+<a href="https://www.youtube.com/watch?v=T89W3hx8vJo" target="_blank"><img src="http://img.youtube.com/vi/T89W3hx8vJo/0.jpg" alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
