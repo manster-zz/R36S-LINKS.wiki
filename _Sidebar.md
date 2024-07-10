@@ -15,7 +15,7 @@
    * [WiFi Dongles](https://github.com/manster-zz/R36S-LINKS/wiki/Compatibility-Lists#r3xs-tf2-microsd-card-and-wifi-dongle-compatibility-list)
    * [N64 Games](https://github.com/manster-zz/R36S-LINKS/wiki/Compatibility-Lists#n64-compatability-list)
    * [PSP Games](https://github.com/manster-zz/R36S-LINKS/wiki/Compatibility-Lists#psp-compatability-list)
-   * [Sega Saturn - Dreamcast - PSP](https://github.com/manster-zz/R36S-LINKS/wiki/Compatibility-Lists#game-compatability-videos)
+   * [Sega Saturn - Dreamcast - PSP](https://github.com/manster-zz/R36S-LINKS/wiki/Compatibility-Lists#game-compatability-videos-)
    * [PortMaster](https://github.com/manster-zz/R36S-LINKS/wiki/Compatibility-Lists#portmaster-compatibility)
 * [Themes, Bootlogos and Loading Screens](https://github.com/manster-zz/R36S-LINKS/wiki/Themes,-Bootlogos-and-Loading-Screens)
 * [Advanced Guides ‐ Tutorials ‐ How‐To's](https://github.com/manster-zz/R36S-LINKS/wiki/Advanced-Guides-%E2%80%90-Tutorials-%E2%80%90-How%E2%80%90To's)
