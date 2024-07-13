@@ -29,6 +29,15 @@ just a few links for now
   </tr>
 </table>
 
+### [R36S 3 in 1 Case Grip](https://www.reddit.com/r/R36S/comments/1b8dzwr/introducing_the_r36s_3_in_1_case_grip_fileslinks/)
+
+<table>
+  <tr>
+    <td><a href='https://www.reddit.com/r/R36S/comments/1b8dzwr/introducing_the_r36s_3_in_1_case_grip_fileslinks/'><img src="https://github.com/user-attachments/assets/8ff82fb9-8e90-4fa7-8893-968a2e1899ae"  width="300" /></a></td>
+    <td><a href='https://www.reddit.com/r/R36S/comments/1b8dzwr/introducing_the_r36s_3_in_1_case_grip_fileslinks/'><img src="https://github.com/user-attachments/assets/78eb38e7-8594-40fb-916b-90a333c43827"  width="300" /></a></td>
+    <td><a href='https://www.reddit.com/r/R36S/comments/1b8dzwr/introducing_the_r36s_3_in_1_case_grip_fileslinks/'><img src="https://github.com/user-attachments/assets/84e6ed2b-8b2d-4fca-b0d4-c26b0ad34485"  width="300" /></a></td>
+  </tr>
+</table>
 
 
 
