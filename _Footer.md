@@ -9,4 +9,5 @@
 <a href='https://github.com/manster-zz/R36S-LINKS/wiki/Compatibility-Lists'><img src="https://img.shields.io/badge/R36S-Compatibility-blue?style=plastic"  /></a>
 <a href='https://github.com/manster-zz/R36S-LINKS/wiki/Themes,-Bootlogos-and-Loading-Screens'><img src="https://img.shields.io/badge/R36S-Themes-blue?style=plastic"  /></a>
 <a href="https://github.com/manster-zz/R36S-LINKS/wiki/Advanced-Guides-%E2%80%90-Tutorials-%E2%80%90-How%E2%80%90To's"><img src="https://img.shields.io/badge/R36S-Advanced%20Guides-blue?style=plastic"  /></a>
+<a href="https://github.com/manster-zz/R36S-LINKS/wiki/Hardware-Modifications"><img src="https://img.shields.io/badge/R36S-Hardware%20Mods-blue?style=plastic" /></a>
 <a href="https://github.com/manster-zz/R36S-LINKS/wiki/Misc-Links-and-Other-Handhelds"><img src="https://img.shields.io/badge/R36S-Misc%20Links-blue?style=plastic" /></a>
