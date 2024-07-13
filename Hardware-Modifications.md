@@ -45,6 +45,9 @@ just a few links for now
 
 # Internal WiFi Mod
 
+### [Wi-fi Mod ](https://www.reddit.com/r/R36S/comments/1dl1tew/wifi_mod/)
+<a href='https://www.reddit.com/r/R36S/comments/1dl1tew/wifi_mod/'><img src="https://github.com/user-attachments/assets/6381d50d-2733-4940-a3c1-c04f46cb9aaf"  width="300"/></a>
+
 ### [R36s Internal WiFi Mod - Detailed Description and Device Teardown](https://www.youtube.com/watch?v=2WZhDmm7DKg)
 
 <a href="https://www.youtube.com/watch?v=2WZhDmm7DKg" target="_blank"><img src="http://img.youtube.com/vi/2WZhDmm7DKg/0.jpg" alt="IMAGE ALT TEXT HERE" width="300" /></a>
@@ -61,8 +64,13 @@ just a few links for now
 
 <a href='https://www.reddit.com/r/R36S/comments/1dtavbx/my_first_mods/'><img src="https://github.com/user-attachments/assets/106fe4a7-781d-4495-92a8-a52ad5d04962"  width="300"/></a>
 
+### [R35S / R36S Vibration Motor Mod](https://www.reddit.com/r/SBCGaming/comments/1929ypq/r35s_r36s_vibration_motor_mod/)
 
+<a href='https://www.reddit.com/r/SBCGaming/comments/1929ypq/r35s_r36s_vibration_motor_mod/'><img src="https://github.com/user-attachments/assets/4d68758e-817b-43f2-a7b5-db8f0f9bcdc8"  width="300"/></a>
 
+### [Enable RUMBLE / VIBRATION on R36S and R35S for $1!](https://www.youtube.com/watch?v=XKbJCWWsCHU)
+
+<a href="https://www.youtube.com/watch?v=XKbJCWWsCHU" target="_blank"><img src="http://img.youtube.com/vi/XKbJCWWsCHU/0.jpg" alt="IMAGE ALT TEXT HERE" width="300" /></a>
 
 ***
 
