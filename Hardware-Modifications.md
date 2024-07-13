@@ -7,6 +7,8 @@ just a few links for now
 
 # CAD models and 3D printing files
 
+### [Lots of different 3D models on Printables.com](https://www.printables.com/de/search/models?q=r36s)
+
 ### [R36S Reference CAD Model](https://www.printables.com/de/model/766529-r36s-reference-cad-model)
 
 <a href='https://www.printables.com/de/model/766529-r36s-reference-cad-model'><img src="https://github.com/user-attachments/assets/69362a26-1b24-439d-a5d8-edda06fbc0f2"  width="300"/></a>
@@ -38,6 +40,26 @@ just a few links for now
     <td><a href='https://www.reddit.com/r/R36S/comments/1b8dzwr/introducing_the_r36s_3_in_1_case_grip_fileslinks/'><img src="https://github.com/user-attachments/assets/84e6ed2b-8b2d-4fca-b0d4-c26b0ad34485"  width="300" /></a></td>
   </tr>
 </table>
+
+***
+
+# Internal WiFi Mod
+
+### [R36s Internal WiFi Mod - Detailed Description and Device Teardown](https://www.youtube.com/watch?v=2WZhDmm7DKg)
+
+<a href="https://www.youtube.com/watch?v=2WZhDmm7DKg" target="_blank"><img src="http://img.youtube.com/vi/2WZhDmm7DKg/0.jpg" alt="IMAGE ALT TEXT HERE" width="300" /></a>
+
+***
+
+# Rumble / Vibration Motor
+
+### [Rumble/vibration in r36s](https://new.reddit.com/r/R36S/comments/1dum19x/rumblevibration_in_r36s/)
+
+<a href='https://new.reddit.com/r/R36S/comments/1dum19x/rumblevibration_in_r36s/'><img src="https://github.com/user-attachments/assets/282535be-ed7d-4985-8c05-d662a9466e78"  width="300"/></a>
+
+### [Rumble motor, heatsink and wrist cord](https://www.reddit.com/r/R36S/comments/1dtavbx/my_first_mods/)
+
+<a href='https://www.reddit.com/r/R36S/comments/1dtavbx/my_first_mods/'><img src="https://github.com/user-attachments/assets/106fe4a7-781d-4495-92a8-a52ad5d04962"  width="300"/></a>
 
 
 
