@@ -45,6 +45,10 @@ just a few links for now
 
 <a href="https://www.youtube.com/watch?v=P1Tl63tKERI" target="_blank"><img src="http://img.youtube.com/vi/P1Tl63tKERI/0.jpg" alt="IMAGE ALT TEXT HERE" width="300" /></a>
 
+### [Faulty/unresponsive D-pad/button repair/Fix](https://new.reddit.com/r/R36S/comments/1dxk95r/faultyunresponsive_dpadbutton_repairfix/)
+
+<a href="https://new.reddit.com/r/R36S/comments/1dxk95r/faultyunresponsive_dpadbutton_repairfix/" target="_blank"><img src="https://github.com/user-attachments/assets/8c71a0db-03be-4625-bc31-f92e488b5b19" alt="IMAGE ALT TEXT HERE" width="300" /></a>
+
 ***
 
 # Shoulder Button Noise Reduction
@@ -57,11 +61,10 @@ just a few links for now
 
 <a href='https://www.reddit.com/r/R36S/comments/1bqvnf4/epic_foam_mod_for_r36s/'><img src="https://github.com/user-attachments/assets/bb1ebb64-d556-4376-9880-674f929c4c5e"  width="300"/></a>
 
+### [Trigger and Face Button Fix /Membranes](https://www.reddit.com/r/R36S/comments/1b9yll0/button_silencer_mod_progress_trigger_and_face/)
 
+<a href='https://www.reddit.com/r/R36S/comments/1b9yll0/button_silencer_mod_progress_trigger_and_face/'><img src="https://github.com/user-attachments/assets/ea44125b-acea-4540-98f0-1b853df375db"  width="300"/></a>
 
-### []()
-
-<a href=''><img src=""  width="300"/></a>
 
 
 
