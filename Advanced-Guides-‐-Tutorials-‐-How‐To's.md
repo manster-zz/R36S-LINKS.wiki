@@ -8,7 +8,7 @@
 
 # General Guides
 
-### [R36S Recommendations Thread](https://www.reddit.com/r/R36S/comments/1bds569/recommendations_thread/)
+### [R36S Recommendations Thread](https://www.reddit.com/r/R36S/comments/1bds569/recommendations_thread/) ![](https://img.shields.io/badge/Reddit-%23FF4500.svg?style=flat&logo=Reddit&logoColor=white)
 
 ### [R36S WiFi Setup Guide](https://www.youtube.com/watch?v=H4mU2PBknTk) ![](https://img.shields.io/badge/YouTube-FF0000?style=flat&logo=youtube&logoColor=white)
 
