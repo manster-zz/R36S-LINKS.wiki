@@ -1,7 +1,60 @@
+# Table of Contents
+- [Shoulder Button Noise Reduction](#shoulder-button-noise-reduction)
+- [D-pad and Buttons Fix / Improvement](#d-pad-and-buttons-fix--improvement)
+- [Joystick Mods](#joystick-mods)
+- [CAD models and 3D printing files](#cad-models-and-3d-printing-files)
+- [Internal WiFi Mods](#internal-wifi-mods)
+- [Rumble / Vibration Motor](#rumble--vibration-motor)
+- [Heatsink Mods](#heatsink-mods)
+- [Misc Mods](#misc-mods)
 
 ***
 
-just a few links for now
+# Shoulder Button Noise Reduction
+
+### [R36S shoulder button noise reduction (silent mod)](https://www.youtube.com/watch?v=yVW6Jb_CmSA) ![](https://img.shields.io/badge/YouTube-FF0000?style=flat&logo=youtube&logoColor=white)
+
+<a href='https://www.youtube.com/watch?v=yVW6Jb_CmSA'><img src="http://img.youtube.com/vi/yVW6Jb_CmSA/0.jpg"  width="300"/></a>
+
+### [Epic Foam Mod for R36S](https://www.reddit.com/r/R36S/comments/1bqvnf4/epic_foam_mod_for_r36s/) ![](https://img.shields.io/badge/Reddit-%23FF4500.svg?style=flat&logo=Reddit&logoColor=white)
+
+<a href='https://www.reddit.com/r/R36S/comments/1bqvnf4/epic_foam_mod_for_r36s/'><img src="https://github.com/user-attachments/assets/bb1ebb64-d556-4376-9880-674f929c4c5e"  width="300"/></a>
+
+### [Trigger and Face Button Fix /Membranes](https://www.reddit.com/r/R36S/comments/1b9yll0/button_silencer_mod_progress_trigger_and_face/) ![](https://img.shields.io/badge/Reddit-%23FF4500.svg?style=flat&logo=Reddit&logoColor=white)
+
+<a href='https://www.reddit.com/r/R36S/comments/1b9yll0/button_silencer_mod_progress_trigger_and_face/'><img src="https://github.com/user-attachments/assets/ea44125b-acea-4540-98f0-1b853df375db"  width="300"/></a>
+
+***
+
+# D-pad and Buttons Fix / Improvement
+
+### [R36S Teardown & DPAD/Button Fix](https://www.youtube.com/watch?v=DdEz1wPnyk0) ![](https://img.shields.io/badge/YouTube-FF0000?style=flat&logo=youtube&logoColor=white)
+
+<a href="https://www.youtube.com/watch?v=DdEz1wPnyk0" target="_blank"><img src="http://img.youtube.com/vi/DdEz1wPnyk0/0.jpg" alt="IMAGE ALT TEXT HERE" width="300" /></a>
+
+### [R36S D-pad: 3-minute fix challenge](https://www.youtube.com/watch?v=KNSs9Wn8bjw) ![](https://img.shields.io/badge/YouTube-FF0000?style=flat&logo=youtube&logoColor=white)
+
+<a href="https://www.youtube.com/watch?v=KNSs9Wn8bjw" target="_blank"><img src="http://img.youtube.com/vi/KNSs9Wn8bjw/0.jpg" alt="IMAGE ALT TEXT HERE" width="300" /></a>
+
+### [R36S Disassembly Tips - Improve Buttons](https://www.youtube.com/watch?v=P1Tl63tKERI) ![](https://img.shields.io/badge/YouTube-FF0000?style=flat&logo=youtube&logoColor=white)
+
+<a href="https://www.youtube.com/watch?v=P1Tl63tKERI" target="_blank"><img src="http://img.youtube.com/vi/P1Tl63tKERI/0.jpg" alt="IMAGE ALT TEXT HERE" width="300" /></a>
+
+### [Faulty/unresponsive D-pad/button repair/Fix](https://reddit.com/r/R36S/comments/1dxk95r/faultyunresponsive_dpadbutton_repairfix/) ![](https://img.shields.io/badge/Reddit-%23FF4500.svg?style=flat&logo=Reddit&logoColor=white)
+
+<a href="https://reddit.com/r/R36S/comments/1dxk95r/faultyunresponsive_dpadbutton_repairfix/" target="_blank"><img src="https://github.com/user-attachments/assets/8c71a0db-03be-4625-bc31-f92e488b5b19" alt="IMAGE ALT TEXT HERE" width="300" /></a>
+
+***
+
+# Joystick Mods 
+
+### [R36S | Hall Effect Joystick Upgrade | Tutorial](https://www.youtube.com/watch?v=EC_RtoU3jH8) ![](https://img.shields.io/badge/YouTube-FF0000?style=flat&logo=youtube&logoColor=white)
+
+<a href="https://www.youtube.com/watch?v=EC_RtoU3jH8" target="_blank"><img src="http://img.youtube.com/vi/EC_RtoU3jH8/0.jpg" alt="IMAGE ALT TEXT HERE" width="300" /></a>
+
+### [Change / Upgrade R36S CONTROLS: Hall Effect](https://www.youtube.com/watch?v=X00lNVtyY5I) ![](https://img.shields.io/badge/YouTube-FF0000?style=flat&logo=youtube&logoColor=white)
+
+<a href="https://www.youtube.com/watch?v=X00lNVtyY5I" target="_blank"><img src="http://img.youtube.com/vi/X00lNVtyY5I/0.jpg" alt="IMAGE ALT TEXT HERE" width="300" /></a>
 
 ***
 
@@ -13,16 +66,15 @@ just a few links for now
 
 <a href='https://www.printables.com/de/model/766529-r36s-reference-cad-model'><img src="https://github.com/user-attachments/assets/69362a26-1b24-439d-a5d8-edda06fbc0f2"  width="300"/></a>
 
-
 ### [R36S Shoulder Buttons](https://www.printables.com/de/model/794361-r36s-shoulder-buttons)
 
 <a href='https://www.printables.com/de/model/794361-r36s-shoulder-buttons'><img src="https://github.com/user-attachments/assets/ef7b138d-be1a-41c9-89af-3ddac1d2fea8"  width="300"/></a>
 
-### [Better Buttons for R36S](https://www.reddit.com/r/R36S/comments/1bfo1mp/better_buttons_for_r36s/)
+### [Better Buttons for R36S](https://www.reddit.com/r/R36S/comments/1bfo1mp/better_buttons_for_r36s/) ![](https://img.shields.io/badge/Reddit-%23FF4500.svg?style=flat&logo=Reddit&logoColor=white)
 
 <a href='https://www.reddit.com/r/R36S/comments/1bfo1mp/better_buttons_for_r36s/'><img src="https://github.com/user-attachments/assets/dc46927a-2b2b-44dd-8718-65317b6db7f2"  width="300"/></a>
 
-### [Case and Clip on Screen Cover](https://www.reddit.com/r/R36S/comments/1avsejt/i_designed_some_accessories_for_the_r36s_case_and/)
+### [Case and Clip on Screen Cover](https://www.reddit.com/r/R36S/comments/1avsejt/i_designed_some_accessories_for_the_r36s_case_and/) ![](https://img.shields.io/badge/Reddit-%23FF4500.svg?style=flat&logo=Reddit&logoColor=white)
 
 <table>
   <tr>
@@ -31,7 +83,7 @@ just a few links for now
   </tr>
 </table>
 
-### [R36S 3 in 1 Case Grip](https://www.reddit.com/r/R36S/comments/1b8dzwr/introducing_the_r36s_3_in_1_case_grip_fileslinks/)
+### [R36S 3 in 1 Case Grip](https://www.reddit.com/r/R36S/comments/1b8dzwr/introducing_the_r36s_3_in_1_case_grip_fileslinks/) ![](https://img.shields.io/badge/Reddit-%23FF4500.svg?style=flat&logo=Reddit&logoColor=white)
 
 <table>
   <tr>
@@ -43,12 +95,12 @@ just a few links for now
 
 ***
 
-# Internal WiFi Mod
+# Internal WiFi Mods
 
-### [Wi-fi Mod ](https://www.reddit.com/r/R36S/comments/1dl1tew/wifi_mod/)
+### [Wi-fi Mod ](https://www.reddit.com/r/R36S/comments/1dl1tew/wifi_mod/) ![](https://img.shields.io/badge/Reddit-%23FF4500.svg?style=flat&logo=Reddit&logoColor=white)
 <a href='https://www.reddit.com/r/R36S/comments/1dl1tew/wifi_mod/'><img src="https://github.com/user-attachments/assets/6381d50d-2733-4940-a3c1-c04f46cb9aaf"  width="300"/></a>
 
-### [R36s Internal WiFi Mod - Detailed Description and Device Teardown](https://www.youtube.com/watch?v=2WZhDmm7DKg)
+### [R36s Internal WiFi Mod - Detailed Description and Device Teardown](https://www.youtube.com/watch?v=2WZhDmm7DKg) ![](https://img.shields.io/badge/YouTube-FF0000?style=flat&logo=youtube&logoColor=white)
 
 <a href="https://www.youtube.com/watch?v=2WZhDmm7DKg" target="_blank"><img src="http://img.youtube.com/vi/2WZhDmm7DKg/0.jpg" alt="IMAGE ALT TEXT HERE" width="300" /></a>
 
@@ -56,114 +108,63 @@ just a few links for now
 
 # Rumble / Vibration Motor
 
-### [Rumble/vibration in r36s](https://new.reddit.com/r/R36S/comments/1dum19x/rumblevibration_in_r36s/)
+### [Rumble/vibration in r36s](https://reddit.com/r/R36S/comments/1dum19x/rumblevibration_in_r36s/) ![](https://img.shields.io/badge/Reddit-%23FF4500.svg?style=flat&logo=Reddit&logoColor=white)
 
-<a href='https://new.reddit.com/r/R36S/comments/1dum19x/rumblevibration_in_r36s/'><img src="https://github.com/user-attachments/assets/282535be-ed7d-4985-8c05-d662a9466e78"  width="300"/></a>
+<a href='https://reddit.com/r/R36S/comments/1dum19x/rumblevibration_in_r36s/'><img src="https://github.com/user-attachments/assets/282535be-ed7d-4985-8c05-d662a9466e78"  width="300"/></a>
 
-### [Rumble motor, heatsink and wrist cord](https://www.reddit.com/r/R36S/comments/1dtavbx/my_first_mods/)
+### [Rumble motor, heatsink and wrist cord](https://www.reddit.com/r/R36S/comments/1dtavbx/my_first_mods/) ![](https://img.shields.io/badge/Reddit-%23FF4500.svg?style=flat&logo=Reddit&logoColor=white)
 
 <a href='https://www.reddit.com/r/R36S/comments/1dtavbx/my_first_mods/'><img src="https://github.com/user-attachments/assets/106fe4a7-781d-4495-92a8-a52ad5d04962"  width="300"/></a>
 
-### [R35S / R36S Vibration Motor Mod](https://www.reddit.com/r/SBCGaming/comments/1929ypq/r35s_r36s_vibration_motor_mod/)
+### [R35S / R36S Vibration Motor Mod](https://www.reddit.com/r/SBCGaming/comments/1929ypq/r35s_r36s_vibration_motor_mod/) ![](https://img.shields.io/badge/Reddit-%23FF4500.svg?style=flat&logo=Reddit&logoColor=white)
 
 <a href='https://www.reddit.com/r/SBCGaming/comments/1929ypq/r35s_r36s_vibration_motor_mod/'><img src="https://github.com/user-attachments/assets/4d68758e-817b-43f2-a7b5-db8f0f9bcdc8"  width="300"/></a>
 
-### [Enable RUMBLE / VIBRATION on R36S and R35S for $1!](https://www.youtube.com/watch?v=XKbJCWWsCHU)
+### [Enable RUMBLE / VIBRATION on R36S and R35S for $1!](https://www.youtube.com/watch?v=XKbJCWWsCHU) ![](https://img.shields.io/badge/YouTube-FF0000?style=flat&logo=youtube&logoColor=white)
 
 <a href="https://www.youtube.com/watch?v=XKbJCWWsCHU" target="_blank"><img src="http://img.youtube.com/vi/XKbJCWWsCHU/0.jpg" alt="IMAGE ALT TEXT HERE" width="300" /></a>
 
 ***
 
-# Joystick Mods 
+# Heatsink Mods
 
-### [R36S | Hall Effect Joystick Upgrade | Tutorial](https://www.youtube.com/watch?v=EC_RtoU3jH8)
+### [One week with R36S. Upgrades/mods/plans](https://www.reddit.com/r/SBCGaming/comments/1997oif/one_week_with_r36s_upgradesmodsplans/) ![](https://img.shields.io/badge/Reddit-%23FF4500.svg?style=flat&logo=Reddit&logoColor=white)
 
-<a href="https://www.youtube.com/watch?v=EC_RtoU3jH8" target="_blank"><img src="http://img.youtube.com/vi/EC_RtoU3jH8/0.jpg" alt="IMAGE ALT TEXT HERE" width="300" /></a>
+<a href='https://www.reddit.com/r/SBCGaming/comments/1997oif/one_week_with_r36s_upgradesmodsplans/'><img src="https://github.com/user-attachments/assets/a0c1f789-3856-4c9d-923d-058710aecf12"  width="300"/></a>
 
-### [Change / Upgrade R36S CONTROLS: Hall Effect](https://www.youtube.com/watch?v=X00lNVtyY5I)
+### [Cheap and easy heatsink mod](https://www.reddit.com/r/R36S/comments/1bhutlz/cheap_and_easy_heatsink_mod_found_on_amazon_2_for/) ![](https://img.shields.io/badge/Reddit-%23FF4500.svg?style=flat&logo=Reddit&logoColor=white)
 
-<a href="https://www.youtube.com/watch?v=X00lNVtyY5I" target="_blank"><img src="http://img.youtube.com/vi/X00lNVtyY5I/0.jpg" alt="IMAGE ALT TEXT HERE" width="300" /></a>
+<a href='https://www.reddit.com/r/R36S/comments/1bhutlz/cheap_and_easy_heatsink_mod_found_on_amazon_2_for/'><img src="https://github.com/user-attachments/assets/b0e3dd64-2305-426b-956c-7192a254d99a"  width="300"/></a>
 
-***
+### [I installed a M2 heatsink on my R36S chipset. Fits perfect](https://reddit.com/r/R36S/comments/1dvi7qt/i_installed_a_m2_heatsink_on_my_r36s_chipset_fits/) ![](https://img.shields.io/badge/Reddit-%23FF4500.svg?style=flat&logo=Reddit&logoColor=white)
 
-# D-pad and Buttons Fix / Improvement
+<a href='https://reddit.com/r/R36S/comments/1dvi7qt/i_installed_a_m2_heatsink_on_my_r36s_chipset_fits/'><img src="https://github.com/user-attachments/assets/95a8b141-ce27-4b79-8186-bdc3054dd03e"  width="300"/></a>
 
-### [R36S Teardown & DPAD/Button Fix](https://www.youtube.com/watch?v=DdEz1wPnyk0)
+### [Heatsink mod shown by U/kingElec](https://www.reddit.com/r/R36S/comments/1bqz8q7/heatsink_mod_shown_by_ukingelec_i_drilled_some/) ![](https://img.shields.io/badge/Reddit-%23FF4500.svg?style=flat&logo=Reddit&logoColor=white)
 
-<a href="https://www.youtube.com/watch?v=DdEz1wPnyk0" target="_blank"><img src="http://img.youtube.com/vi/DdEz1wPnyk0/0.jpg" alt="IMAGE ALT TEXT HERE" width="300" /></a>
-
-### [R36S D-pad: 3-minute fix challenge](https://www.youtube.com/watch?v=KNSs9Wn8bjw)
-
-<a href="https://www.youtube.com/watch?v=KNSs9Wn8bjw" target="_blank"><img src="http://img.youtube.com/vi/KNSs9Wn8bjw/0.jpg" alt="IMAGE ALT TEXT HERE" width="300" /></a>
-
-### [R36S Disassembly Tips - Improve Buttons](https://www.youtube.com/watch?v=P1Tl63tKERI)
-
-<a href="https://www.youtube.com/watch?v=P1Tl63tKERI" target="_blank"><img src="http://img.youtube.com/vi/P1Tl63tKERI/0.jpg" alt="IMAGE ALT TEXT HERE" width="300" /></a>
-
-### [Faulty/unresponsive D-pad/button repair/Fix](https://new.reddit.com/r/R36S/comments/1dxk95r/faultyunresponsive_dpadbutton_repairfix/)
-
-<a href="https://new.reddit.com/r/R36S/comments/1dxk95r/faultyunresponsive_dpadbutton_repairfix/" target="_blank"><img src="https://github.com/user-attachments/assets/8c71a0db-03be-4625-bc31-f92e488b5b19" alt="IMAGE ALT TEXT HERE" width="300" /></a>
+<a href='https://www.reddit.com/r/R36S/comments/1bqz8q7/heatsink_mod_shown_by_ukingelec_i_drilled_some/'><img src="https://github.com/user-attachments/assets/08035dc6-b9a1-475c-bd75-34ae126ebd54"  width="300"/></a>
 
 ***
 
-# Shoulder Button Noise Reduction
+# Misc Mods
 
-### [R36S shoulder button noise reduction (silent mod)](https://www.youtube.com/watch?v=yVW6Jb_CmSA)
+### [All white mod is coming together nicely](https://www.reddit.com/r/R36S/comments/1cp9a3m/all_white_mod_is_coming_together_nicely/) ![](https://img.shields.io/badge/Reddit-%23FF4500.svg?style=flat&logo=Reddit&logoColor=white)
 
-<a href='https://www.youtube.com/watch?v=yVW6Jb_CmSA'><img src="http://img.youtube.com/vi/yVW6Jb_CmSA/0.jpg"  width="300"/></a>
+<table>
+  <tr>
+    <td><a href='https://www.reddit.com/r/R36S/comments/1cp9a3m/all_white_mod_is_coming_together_nicely/'><img src="https://github.com/user-attachments/assets/80d1cbdb-ff94-463f-810b-f58d574df522"  width="300" /></a></td>
+    <td><a href='https://www.reddit.com/r/R36S/comments/1cp9a3m/all_white_mod_is_coming_together_nicely/'><img src="https://github.com/user-attachments/assets/1fd74d0b-3740-4ffa-a128-f688866f5445"  width="300" /></a></td>
+  </tr>
+</table>
 
-### [Epic Foam Mod for R36S](https://www.reddit.com/r/R36S/comments/1bqvnf4/epic_foam_mod_for_r36s/)
+### [The best R36S mod is black tape over the blue light.](https://www.reddit.com/r/R36S/comments/1bzsvnd/the_best_r36s_mod_is_black_tape_over_the_blue/) ![](https://img.shields.io/badge/Reddit-%23FF4500.svg?style=flat&logo=Reddit&logoColor=white)
 
-<a href='https://www.reddit.com/r/R36S/comments/1bqvnf4/epic_foam_mod_for_r36s/'><img src="https://github.com/user-attachments/assets/bb1ebb64-d556-4376-9880-674f929c4c5e"  width="300"/></a>
+<a href='https://www.reddit.com/r/R36S/comments/1bzsvnd/the_best_r36s_mod_is_black_tape_over_the_blue/'><img src="https://github.com/user-attachments/assets/35bc6606-9ea6-4837-92ca-f979aa861084"  width="300"/></a>
 
-### [Trigger and Face Button Fix /Membranes](https://www.reddit.com/r/R36S/comments/1b9yll0/button_silencer_mod_progress_trigger_and_face/)
+### [Tried my hand at a battery wrap design](https://www.reddit.com/r/R36S/comments/1bzi5w4/tried_my_hand_at_a_battery_wrap_design/) ![](https://img.shields.io/badge/Reddit-%23FF4500.svg?style=flat&logo=Reddit&logoColor=white)
 
-<a href='https://www.reddit.com/r/R36S/comments/1b9yll0/button_silencer_mod_progress_trigger_and_face/'><img src="https://github.com/user-attachments/assets/ea44125b-acea-4540-98f0-1b853df375db"  width="300"/></a>
+<a href='https://www.reddit.com/r/R36S/comments/1bzi5w4/tried_my_hand_at_a_battery_wrap_design/'><img src="https://github.com/user-attachments/assets/b5b813e8-6a03-4ec5-ab1e-2f1ef42d0aa9"  width="300"/></a>
 
+### [Miniature arcade model stand](https://www.youtube.com/watch?v=iWHpPa3No8Q) ![](https://img.shields.io/badge/YouTube-FF0000?style=flat&logo=youtube&logoColor=white)
 
-
-
-### []()
-
-<a href=''><img src=""  width="300"/></a>
-
-
-### []()
-
-<a href=''><img src=""  width="300"/></a>
-
-
-### []()
-
-<a href=''><img src=""  width="300"/></a>
-
-
-https://www.youtube.com/watch?v=EC_RtoU3jH8
-
-https://www.youtube.com/watch?v=X00lNVtyY5I
-
-https://www.youtube.com/watch?v=DdEz1wPnyk0
-
-https://www.youtube.com/watch?v=KNSs9Wn8bjw
-
-https://www.youtube.com/watch?v=P1Tl63tKERI
-
-https://www.youtube.com/watch?v=yVW6Jb_CmSA
-
-https://www.youtube.com/watch?v=2WZhDmm7DKg
-
-https://www.reddit.com/r/SBCGaming/comments/1997oif/one_week_with_r36s_upgradesmodsplans/
-
-https://www.printables.com/de/model/794361-r36s-shoulder-buttons
-
-https://www.reddit.com/r/R36S/comments/1dtavbx/my_first_mods/
-
-https://www.reddit.com/r/R36S/comments/1dum19x/rumblevibration_in_r36s/
-
-https://www.reddit.com/r/R36S/comments/1dvi7qt/i_installed_a_m2_heatsink_on_my_r36s_chipset_fits/
-
-https://techtactician.com/r36s-handheld-battery-replacement/
-
-https://www.reddit.com/r/R36S/comments/1dxk95r/faultyunresponsive_dpadbutton_repairfix/
-
-https://www.youtube.com/watch?v=iWHpPa3No8Q
+<a href='https://www.youtube.com/watch?v=iWHpPa3No8Q'><img src="http://img.youtube.com/vi/iWHpPa3No8Q/0.jpg"  width="300"/></a>
