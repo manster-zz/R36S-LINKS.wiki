@@ -7,6 +7,7 @@
 - [UnofficialOS](#unofficialos)
 - [Lakka](#lakka)
 - [Xorg](#xorg)
+- [Gentoo](#gentoo)
 
 ***
 
@@ -121,3 +122,14 @@ XFCE, LXDE and LXQT Desktop Environment on the R36S
 #### https://github.com/OkJacket2022/R36S-Xorg/releases
 ### Wiki / Documentation / FAQ / How-To
 #### https://github.com/OkJacket2022/R36S-Xorg?tab=readme-ov-file#xorg-on-the-r36s
+
+***
+
+# Gentoo
+
+<a href='https://www.youtube.com/watch?v=1AAjIPa1W1g'><img src="http://img.youtube.com/vi/1AAjIPa1W1g/0.jpg"  width="300"/></a>
+
+
+### How-To
+#### https://www.reddit.com/r/R36S/comments/1cz27iq/gentoo_for_r36s_status_update/
+
