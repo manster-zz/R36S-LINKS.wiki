@@ -1,4 +1,3 @@
-# Hardware Modifications
 
 ***
 
@@ -16,6 +15,23 @@ just a few links for now
 ### [R36S Shoulder Buttons](https://www.printables.com/de/model/794361-r36s-shoulder-buttons)
 
 <a href='https://www.printables.com/de/model/794361-r36s-shoulder-buttons'><img src="https://github.com/user-attachments/assets/ef7b138d-be1a-41c9-89af-3ddac1d2fea8"  width="300"/></a>
+
+### [Better Buttons for R36S](https://www.reddit.com/r/R36S/comments/1bfo1mp/better_buttons_for_r36s/)
+
+<a href='https://www.reddit.com/r/R36S/comments/1bfo1mp/better_buttons_for_r36s/'><img src="https://github.com/user-attachments/assets/dc46927a-2b2b-44dd-8718-65317b6db7f2"  width="300"/></a>
+
+### [Case and Clip on Screen Cover](https://www.reddit.com/r/R36S/comments/1avsejt/i_designed_some_accessories_for_the_r36s_case_and/)
+
+<table>
+  <tr>
+    <td><a href='https://www.reddit.com/r/R36S/comments/1avsejt/i_designed_some_accessories_for_the_r36s_case_and/'><img src="https://github.com/user-attachments/assets/eab11dd1-d418-4a0e-99ce-8e29442ba655"  width="300" /></a></td>
+    <td><a href='https://www.reddit.com/r/R36S/comments/1avsejt/i_designed_some_accessories_for_the_r36s_case_and/'><img src="https://github.com/user-attachments/assets/f52168b9-d2c4-406b-a179-2aadd91daf44"  width="300" /></a></td>
+  </tr>
+</table>
+
+
+
+
 
 ***
 
