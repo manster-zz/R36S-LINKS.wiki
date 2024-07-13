@@ -27,7 +27,9 @@
 
 ### [ArkOS Custom boot logos for purple devices](https://www.reddit.com/r/R36S/comments/1c014rr/custom_boot_logos_for_purple_devices/) - Guide included (by Leo-An)
 
-### [ArkOS GIF Loading files](https://www.reddit.com/r/R36S/comments/1c3ncqe/gif_loading_files_update_ark_os_first_before_using/) Guide included (by ChaeDee )
+### [ArkOS GIF Loading files](https://www.reddit.com/r/R36S/comments/1c3ncqe/gif_loading_files_update_ark_os_first_before_using/) Guide included (by ChaeDee)
+
+### [Loading GIF ](https://www.reddit.com/r/R36S/comments/1dywozr/loading_gif/) (by S3iry)
 
 ***
 
