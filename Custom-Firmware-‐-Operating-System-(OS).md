@@ -84,7 +84,7 @@ Debug image, supports 3 different display panels, fork of AmberELEC.
 [![GitHub Pre-Release](https://img.shields.io/github/release-pre/tech4bot/r35s)](https://github.com/tech4bot/r35s/releases)
 #### https://github.com/tech4bot/r35s/releases
 ### Wiki / Documentation / FAQ / How-To
-*#### https://amberelec.org/guides/getting-started
+#### https://amberelec.org/guides/getting-started
 
 ***
 
