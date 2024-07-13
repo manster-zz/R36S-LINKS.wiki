@@ -6,6 +6,80 @@ just a few links for now
 
 ***
 
+# CAD models and 3D printing files
+
+### [R36S Reference CAD Model](https://www.printables.com/de/model/766529-r36s-reference-cad-model)
+
+<a href='https://www.printables.com/de/model/766529-r36s-reference-cad-model'><img src="https://github.com/user-attachments/assets/69362a26-1b24-439d-a5d8-edda06fbc0f2"  width="300"/></a>
+
+
+### [R36S Shoulder Buttons](https://www.printables.com/de/model/794361-r36s-shoulder-buttons)
+
+<a href='https://www.printables.com/de/model/794361-r36s-shoulder-buttons'><img src="https://github.com/user-attachments/assets/ef7b138d-be1a-41c9-89af-3ddac1d2fea8"  width="300"/></a>
+
+***
+
+# Joystick Mods 
+
+### [R36S | Hall Effect Joystick Upgrade | Tutorial](https://www.youtube.com/watch?v=EC_RtoU3jH8)
+
+<a href="https://www.youtube.com/watch?v=EC_RtoU3jH8" target="_blank"><img src="http://img.youtube.com/vi/EC_RtoU3jH8/0.jpg" alt="IMAGE ALT TEXT HERE" width="300" /></a>
+
+### [Change / Upgrade R36S CONTROLS: Hall Effect](https://www.youtube.com/watch?v=X00lNVtyY5I)
+
+<a href="https://www.youtube.com/watch?v=X00lNVtyY5I" target="_blank"><img src="http://img.youtube.com/vi/X00lNVtyY5I/0.jpg" alt="IMAGE ALT TEXT HERE" width="300" /></a>
+
+***
+
+# D-pad and Buttons Fix / Improvement
+
+### [R36S Teardown & DPAD/Button Fix](https://www.youtube.com/watch?v=DdEz1wPnyk0)
+
+<a href="https://www.youtube.com/watch?v=DdEz1wPnyk0" target="_blank"><img src="http://img.youtube.com/vi/DdEz1wPnyk0/0.jpg" alt="IMAGE ALT TEXT HERE" width="300" /></a>
+
+### [R36S D-pad: 3-minute fix challenge](https://www.youtube.com/watch?v=KNSs9Wn8bjw)
+
+<a href="https://www.youtube.com/watch?v=KNSs9Wn8bjw" target="_blank"><img src="http://img.youtube.com/vi/KNSs9Wn8bjw/0.jpg" alt="IMAGE ALT TEXT HERE" width="300" /></a>
+
+### [R36S Disassembly Tips - Improve Buttons](https://www.youtube.com/watch?v=P1Tl63tKERI)
+
+<a href="https://www.youtube.com/watch?v=P1Tl63tKERI" target="_blank"><img src="http://img.youtube.com/vi/P1Tl63tKERI/0.jpg" alt="IMAGE ALT TEXT HERE" width="300" /></a>
+
+***
+
+# Shoulder Button Noise Reduction
+
+### [R36S shoulder button noise reduction (silent mod)](https://www.youtube.com/watch?v=yVW6Jb_CmSA)
+
+<a href='https://www.youtube.com/watch?v=yVW6Jb_CmSA'><img src="http://img.youtube.com/vi/yVW6Jb_CmSA/0.jpg"  width="300"/></a>
+
+### [Epic Foam Mod for R36S](https://www.reddit.com/r/R36S/comments/1bqvnf4/epic_foam_mod_for_r36s/)
+
+<a href='https://www.reddit.com/r/R36S/comments/1bqvnf4/epic_foam_mod_for_r36s/'><img src="https://github.com/user-attachments/assets/bb1ebb64-d556-4376-9880-674f929c4c5e"  width="300"/></a>
+
+
+
+### []()
+
+<a href=''><img src=""  width="300"/></a>
+
+
+
+### []()
+
+<a href=''><img src=""  width="300"/></a>
+
+
+### []()
+
+<a href=''><img src=""  width="300"/></a>
+
+
+### []()
+
+<a href=''><img src=""  width="300"/></a>
+
+
 https://www.youtube.com/watch?v=EC_RtoU3jH8
 
 https://www.youtube.com/watch?v=X00lNVtyY5I
