@@ -16,6 +16,8 @@
 
 ### [Scraping Guide (Artbox, Screenshots, Preview Images,...)](https://www.youtube.com/watch?v=ZH1gSxvHmPU) ![](https://img.shields.io/badge/YouTube-FF0000?style=flat&logo=youtube&logoColor=white)
 
+### [R36S Handheld Battery Replacement & Common Issues](https://techtactician.com/r36s-handheld-battery-replacement/) 
+
 ***
 
 # RetroArch Guides
