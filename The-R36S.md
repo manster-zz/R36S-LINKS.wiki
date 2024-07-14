@@ -131,6 +131,8 @@ Price (average) : $40
 | Transparent Orange         |[<img src="https://i.imgur.com/kINxaER.jpg" width="200">](https://i.imgur.com/kINxaER.jpg)| <a href='https://www.youtube.com/watch?v=KeejLyGSDPA'><img src="https://img.youtube.com/vi/KeejLyGSDPA/0.jpg"  width="200"/></a>|
 | Transparent Blue         |[<img src="https://i.imgur.com/njjeUX9.png" width="200">](https://i.imgur.com/njjeUX9.png)| <a href='https://www.youtube.com/watch?v=cNYIv3X34_Q'><img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/34d2cff3-664b-4bb4-bae8-7bb54850daad"  width="200"/></a>|
 | Light Grey | <a href='https://github.com/manster-zz/R36S-LINKS/assets/876960/c2391214-902b-41c6-a32e-cbfd3aa85808'><img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/c2391214-902b-41c6-a32e-cbfd3aa85808"  width="200"/></a> | <a href='https://www.youtube.com/watch?v=mtTWOCOkWW0'><img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/1bcd63f3-d1af-487e-a648-c281cb671b81"  width="200"/></a>|
+| Transparent Blue | <a href='https://github.com/user-attachments/assets/9acc159f-f81b-425b-a146-56fe9371dbb8'><img src="https://github.com/user-attachments/assets/9acc159f-f81b-425b-a146-56fe9371dbb8"  width="200"/></a> | |
+| Transparent Green | <a href='https://github.com/user-attachments/assets/05384828-f048-49c9-8d4f-d969c28633e1'><img src="https://github.com/user-attachments/assets/05384828-f048-49c9-8d4f-d969c28633e1"  width="200"/></a> | |
 
 ***
 
