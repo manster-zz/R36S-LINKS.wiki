@@ -183,3 +183,7 @@
     <td><a href='https://www.youtube.com/watch?v=KGCvhF9-oCA'><img src="http://img.youtube.com/vi/KGCvhF9-oCA/0.jpg"  width="300"/></a></td>
   </tr>
 </table>
+
+### [Highlight Buttons and Slots with marker](https://doc.ubuntu-fr.org/r36s#modifications_hardware)
+
+<a href='https://i.imgur.com/2hxVCQP.jpeg'><img src="https://github.com/user-attachments/assets/18e27be9-1768-4c12-9912-f9e7e8734505"  width="300"/></a>
