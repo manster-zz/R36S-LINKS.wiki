@@ -1,3 +1,15 @@
+# Table of Contents
+- [Black Screen Without Backlight](#black-screen-without-backlight)
+- [Black Screen With Backlight](#black-screen-with-backlight)
+- [Stuck On Bootlogo](#stuck-on-bootlogo)
+- [Stuck During Loading Emulationstation](#stuck-during-loading-emulationstation)
+- [White Lines](#white-lines)
+- [Small Blinking Line](#small-blinking-line)
+- [Joystick Problems - Stick Drift](#joystick-problems---stick-drift)
+- [Games Not Saving](#games-not-saving)
+
+***
+
 >[!CAUTION]
 > ⚠️ The stock microSD cards cause a lot of problems and can get corrupted/defect any time. Change them as soon as possible. Please refer to the [SD Card](https://github.com/manster-zz/R36S-LINKS/wiki/Compatibility-Lists#sd-cards) section and [Compatibility List](https://github.com/manster-zz/R36S-LINKS/wiki/Compatibility-Lists#r3xs-tf2-microsd-card-and-wifi-dongle-compatibility-list).
 
@@ -5,13 +17,15 @@
 
 # Black Screen Without Backlight
 
-* No TF1 (OS) SD card detected, could be a defective card. Insert or change the SD card.
+* No TF1 (OS) SD card detected, could be a defective card. Insert or change the [SD card](https://github.com/manster-zz/R36S-LINKS/wiki/Compatibility-Lists#sd-cards).
 
 ***
 
 # Black Screen With Backlight
 
-* Using the wrong display driver files (.dtb).
+* Using the wrong display driver files (.dtb). A solution can be found here:
+
+### [R33S/R35S/R36S Update Warning: Firmware Frustration and New Screens ](https://ko-fi.com/post/R33SR35SR36S-Update-Warning-Firmware-Frustratio-G2G0WPCBL)
 
 ***
 
@@ -84,3 +98,8 @@
 
 * Bad rom dumps can cause this (stock sd cards) 
 * Can also be a user error like not shutting down the device correctly
+
+***
+
+>[!CAUTION]
+> ⚠️ The stock microSD cards cause a lot of problems and can get corrupted/defect any time. Change them as soon as possible. Please refer to the [SD Card](https://github.com/manster-zz/R36S-LINKS/wiki/Compatibility-Lists#sd-cards) section and [Compatibility List](https://github.com/manster-zz/R36S-LINKS/wiki/Compatibility-Lists#r3xs-tf2-microsd-card-and-wifi-dongle-compatibility-list).
