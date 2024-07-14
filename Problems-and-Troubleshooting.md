@@ -8,6 +8,7 @@
 - [Themes Keep Disappearing](#themes-keep-disappearing)
 - [Joystick Problems - Stick Drift](#joystick-problems---stick-drift)
 - [Games Not Saving](#games-not-saving)
+- [Emulator Settings Keep Resetting](#emulator-settings-keep-resetting)
 
 ***
 
@@ -108,13 +109,18 @@
 
 <a href='https://github.com/user-attachments/assets/8b9727dc-568b-4807-aaf7-ff2a8a7d986d'><img src="https://github.com/user-attachments/assets/8b9727dc-568b-4807-aaf7-ff2a8a7d986d"  width="300"/></a>
 
-
 ***
 
 # Games Not Saving
 
 * Bad rom dumps can cause this (stock sd cards) 
 * Can also be a user error like not shutting down the device correctly whick causes problems with the auto-save feature
+
+***
+
+# Emulator Settings Keep Resetting
+
+* Don't forget to [save the RetroArch configuration file](https://www.youtube.com/watch?v=NJRAL4DBs9U) after changing things or use [overrides](https://docs.libretro.com/guides/overrides/).
 
 ***
 
