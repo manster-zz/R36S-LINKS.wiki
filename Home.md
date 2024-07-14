@@ -38,6 +38,7 @@ ROCKNIX [![GitHub Release](https://img.shields.io/github/v/release/ROCKNIX/distr
 ### [SD Card ‐ WiFi Dongle ‐ N64 ‐ PSP Compatibility - Games Compatibility](https://github.com/manster-zz/R36S-LINKS/wiki/Compatibility-Lists)
 ### [Themes, Bootlogos and Loading Screens](https://github.com/manster-zz/R36S-LINKS/wiki/Themes,-Bootlogos-and-Loading-Screens)
 ### [Advanced Guides ‐ Tutorials ‐ How‐To's](https://github.com/manster-zz/R36S-LINKS/wiki/Advanced-Guides-%E2%80%90-Tutorials-%E2%80%90-How%E2%80%90To's)
+### [Problems and Troubleshooting](https://github.com/manster-zz/R36S-LINKS/wiki/Problems-and-Troubleshooting)
 ### [Hardware Modifications](https://github.com/manster-zz/R36S-LINKS/wiki/Hardware-Modifications)
 ### [Misc Links and Other Handhelds](https://github.com/manster-zz/R36S-LINKS/wiki/Misc-Links-and-Other-Handhelds)
 
