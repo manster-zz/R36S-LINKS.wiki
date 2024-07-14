@@ -4,6 +4,7 @@
 - [Change the stock SD card!](#change-the-stock-sd-card)
 - [Written Guides - Tutorials - How-To's](#-written-guides---tutorials---how-tos)
 - [Video Guides - Tutorials - How-To's](#-video-guides---tutorials---how-tos)
+- [Read the FAQ on the r/R36S subreddit!](#read-the-faq-on-the-rr36s-subreddit)
 
 ***
 
@@ -87,3 +88,14 @@ alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
 <a href="http://www.youtube.com/watch?feature=player_embedded&v=Pm6OWx2awyM
 " target="_blank"><img src="http://img.youtube.com/vi/Pm6OWx2awyM/0.jpg" 
 alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
+
+
+***
+
+# Read the FAQ on the r/R36S subreddit!
+
+[![](https://i.imgur.com/pXxojUo.png)](https://www.reddit.com/r/R36S/)
+
+### [r/R36S](https://www.reddit.com/r/R36S/)
+
+***
