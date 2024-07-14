@@ -26,6 +26,20 @@
   </tr>
 </table>
 
+***
+
+# Stuck During Loading Emulationstation
+
+* Another SD card problem. Click on the images for a solution.
+
+<table>
+  <tr>
+    <td><a href='https://www.reddit.com/r/R36S/comments/1d97yta/r36s_booting_problem/'><img src="https://github.com/user-attachments/assets/063e036d-f236-483e-9412-9c6aa6381ad1"  width="300" /></a></td>
+    <td><a href='https://www.reddit.com/r/R36S/comments/1d5xowq/stuck_on_boot_screen/'><img src="https://github.com/user-attachments/assets/0929c765-0873-4980-bf68-531b1c1b434e"  width="300" /></a></td>
+  </tr>
+</table>
+
+
 
 ***
 
@@ -46,13 +60,23 @@
 
 # Small Blinking Line
 
-* That's a problem with the TF2 (roms) SD card. Could be a defect or wrong card settings in the menu.
+* Blinking Cursor = Looking for TF2 (roms) SD card. Could be a defect or wrong card settings in the menu.
+
+<table>
+  <tr>
+    <td><a href='https://github.com/user-attachments/assets/b98f7bbc-af29-473b-8e4b-ba88327bfca1'><img src="https://github.com/user-attachments/assets/b98f7bbc-af29-473b-8e4b-ba88327bfca1"  width="300" /></a></td>
+    <td><a href='https://github.com/user-attachments/assets/836d7db1-b901-4e3c-b9e0-a588aa70f761'><img src="https://github.com/user-attachments/assets/836d7db1-b901-4e3c-b9e0-a588aa70f761"  width="300" /></a></td>
+  </tr>
+</table>
 
 ***
 
 # Joystick Problems - Stick Drift
 
-* Common problem in lots of different controllers
+* Common problem in lots of controllers. Can have different causes. Read [this thread](https://www.reddit.com/r/SBCGaming/comments/18dbyxe/r36s_left_analog_defect/) for possible solutions or look for threads with [similar problems](https://www.reddit.com/r/R36S/search/?q=stick+drift&type=link&cId=003fe4f6-ff33-425a-bff3-87c7bcbd1d17&iId=8bf76ce9-7ff7-47cb-ba07-5edf45884330).
+
+<a href='https://github.com/user-attachments/assets/8b9727dc-568b-4807-aaf7-ff2a8a7d986d'><img src="https://github.com/user-attachments/assets/8b9727dc-568b-4807-aaf7-ff2a8a7d986d"  width="300"/></a>
+
 
 ***
 
