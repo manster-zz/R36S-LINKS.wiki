@@ -167,4 +167,19 @@
 
 ### [Miniature arcade model stand](https://www.youtube.com/watch?v=iWHpPa3No8Q) ![](https://img.shields.io/badge/YouTube-FF0000?style=flat&logo=youtube&logoColor=white)
 
-<a href='https://www.youtube.com/watch?v=iWHpPa3No8Q'><img src="http://img.youtube.com/vi/iWHpPa3No8Q/0.jpg"  width="300"/></a>
+<table>
+  <tr>
+    <td><a href='https://www.youtube.com/watch?v=iWHpPa3No8Q'><img src="http://img.youtube.com/vi/iWHpPa3No8Q/0.jpg"  width="300"/></a></td>
+    <td><a href='https://www.youtube.com/watch?v=QXjlAtGM1m0'><img src="http://img.youtube.com/vi/QXjlAtGM1m0/0.jpg"  width="300"/></a></td>
+    <td><a href='https://www.youtube.com/watch?v=C8-NG4hlSRE'><img src="http://img.youtube.com/vi/C8-NG4hlSRE/0.jpg"  width="300" /></a></td>
+  </tr>
+</table>
+
+### [Cardboard box Grip](https://www.youtube.com/watch?v=lBemes-59K4) ![](https://img.shields.io/badge/YouTube-FF0000?style=flat&logo=youtube&logoColor=white)
+
+<table>
+  <tr>
+    <td><a href='https://www.youtube.com/watch?v=lBemes-59K4'><img src="http://img.youtube.com/vi/lBemes-59K4/0.jpg"  width="300"/></a></td>
+    <td><a href='https://www.youtube.com/watch?v=KGCvhF9-oCA'><img src="http://img.youtube.com/vi/KGCvhF9-oCA/0.jpg"  width="300"/></a></td>
+  </tr>
+</table>
