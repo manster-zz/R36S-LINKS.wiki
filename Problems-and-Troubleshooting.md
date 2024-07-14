@@ -5,6 +5,7 @@
 - [Stuck During Loading Emulationstation](#stuck-during-loading-emulationstation)
 - [White Lines](#white-lines)
 - [Small Blinking Line](#small-blinking-line)
+- [Themes Keep Disappearing](#themes-keep-disappearing)
 - [Joystick Problems - Stick Drift](#joystick-problems---stick-drift)
 - [Games Not Saving](#games-not-saving)
 
@@ -85,9 +86,25 @@
 
 ***
 
+# Themes Keep Disappearing
+
+* Another stock [SD card](https://github.com/manster-zz/R36S-LINKS/wiki/Compatibility-Lists#sd-cards) problem which can be solved by using a good card with a fresh OS install.
+
+<table>
+  <tr>
+    <td><a href='https://www.reddit.com/r/R36S/comments/1cpff43/theme_is_gone_from_r36s/'><img src="https://github.com/user-attachments/assets/4c819b8f-6636-47e9-890f-de92efcd0d15"  width="300" /></a></td>
+    <td><a href='https://www.reddit.com/r/R36S/comments/1atoy5g/cant_change_theme/'><img src="https://github.com/user-attachments/assets/60d5f304-864f-46bb-8d66-5b85059968df"  width="300" /></a></td>
+  </tr>
+</table>
+
+***
+
 # Joystick Problems - Stick Drift
 
 * Common problem in lots of controllers. Can have different causes. Read [this thread](https://www.reddit.com/r/SBCGaming/comments/18dbyxe/r36s_left_analog_defect/) for possible solutions or look for threads with [similar problems](https://www.reddit.com/r/R36S/search/?q=stick+drift&type=link&cId=003fe4f6-ff33-425a-bff3-87c7bcbd1d17&iId=8bf76ce9-7ff7-47cb-ba07-5edf45884330).
+* loose connector cable
+* defective joystick
+* SD card / software related problem
 
 <a href='https://github.com/user-attachments/assets/8b9727dc-568b-4807-aaf7-ff2a8a7d986d'><img src="https://github.com/user-attachments/assets/8b9727dc-568b-4807-aaf7-ff2a8a7d986d"  width="300"/></a>
 
@@ -97,7 +114,7 @@
 # Games Not Saving
 
 * Bad rom dumps can cause this (stock sd cards) 
-* Can also be a user error like not shutting down the device correctly
+* Can also be a user error like not shutting down the device correctly whick causes problems with the auto-save feature
 
 ***
 
