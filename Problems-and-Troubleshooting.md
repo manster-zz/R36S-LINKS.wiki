@@ -25,6 +25,15 @@
 
 * Voltage low. Charge the device.
 
+<table>
+  <tr>
+    <td><a href='https://www.reddit.com/r/R36S/comments/1bhf5wl/help_new_black_screen/'><img src="https://github.com/user-attachments/assets/1754e345-37c4-4972-ad1f-9bda506e8230"  width="300" /></a></td>
+    <td><a href='https://www.reddit.com/r/R36S/comments/1d8trxq/new_black_screen_of_death/'><img src="https://github.com/user-attachments/assets/4782f048-8c9a-445a-9254-f59aee3da8a0"  width="300" /></a></td>
+    <td><a href='https://www.reddit.com/r/R36S/comments/1aoi2ed/black_screen_with_white_bars_on_boot_device_dead/'><img src="https://github.com/user-attachments/assets/e24a3319-19bf-478e-8265-8c6485667888"  width="300" /></a></td>
+    <td><a href='https://github.com/user-attachments/assets/31779df9-00db-4892-a937-0a2f581056c6'><img src="https://github.com/user-attachments/assets/31779df9-00db-4892-a937-0a2f581056c6"  width="300" /></a></td>
+  </tr>
+</table>
+
 ***
 
 # Small Blinking Line
