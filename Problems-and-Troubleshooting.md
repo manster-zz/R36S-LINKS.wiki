@@ -15,9 +15,17 @@
 
 ***
 
-# Stuck On Bootscreen
+# Stuck On Bootlogo
 
-* Change the SD card.
+* If you're stuck during bootup and see the following boot screen it's your fault. You ignored every warning about the SD cards and you failed to follow basic instructions.
+
+<table>
+  <tr>
+    <td><a href='https://github.com/user-attachments/assets/3180a4d5-449a-4f72-8d3a-c1ff0f22b599'><img src="https://github.com/user-attachments/assets/3180a4d5-449a-4f72-8d3a-c1ff0f22b599"  width="300" /></a></td>
+    <td><a href='https://new.reddit.com/r/R36S/comments/1dx141n/my_r36s_is_showing_r36s_open_source_console_and/'><img src="https://github.com/user-attachments/assets/0e00b6a6-7127-44fe-a3e7-95c46aaf7008"  width="300" /></a></td>
+  </tr>
+</table>
+
 
 ***
 
