@@ -25,7 +25,7 @@
 
 # Black Screen With Backlight
 
-* Using the wrong display driver files (.dtb). There are at least 5 different display panels for the R36S and you need to use the correct files in the custom firmware. 
+* Wrong display driver files (.dtb) in the BOOT partition. There are at least 5 different display panels for the R36S and you need to use the correct files.
 * Tool to identify your screen version: [Which Screen Do I Have?](https://aeolusux.github.io/ArkOS-R3XS/tools/dtbIdentify.htm)
 
 In case you didn't backup you original .dtb files, here's a link:
