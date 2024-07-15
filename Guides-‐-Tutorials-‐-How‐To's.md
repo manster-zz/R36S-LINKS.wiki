@@ -35,11 +35,11 @@ The **rg351mp-kernel.dtb** and **rk3326-r35s-linux.dtb** are the most important 
 
 ***
 
-### [R3XS Beginners Comprehensive Guide](https://ko-fi.com/Post/R3XS-Comprehensive-Guide-X8X6UJY00) (by AeolusUX)
+### [R36S BASIC CONFIGURATION](https://docs.google.com/document/d/1TXIiTF2NsHRsSbUkRIKl5hbDRXB5qOFdIuEhmOaG_jE/edit#heading=h.ldazq3k939ff) (by KuvZz)
 
 ***
 
-### [R36S new users guide](https://docs.google.com/document/d/1TXIiTF2NsHRsSbUkRIKl5hbDRXB5qOFdIuEhmOaG_jE/edit#heading=h.ldazq3k939ff) (by KuvZz)
+### [R3XS Beginners Comprehensive Guide](https://ko-fi.com/Post/R3XS-Comprehensive-Guide-X8X6UJY00) (by AeolusUX)
 
 ***
 
