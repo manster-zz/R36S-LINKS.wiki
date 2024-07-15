@@ -1,14 +1,14 @@
 # Table of Contents
 
-- [Backup your stock SD card!](#backup-your-stock-sd-card)
-- [Change the stock SD card!](#change-the-stock-sd-card)
+- [Backup your stock SD card](#backup-your-stock-sd-card)
+- [Change the stock SD card](#change-the-stock-sd-card)
+- [Read the FAQ on the r/R36S subreddit](#read-the-faq-on-the-rr36s-subreddit)
 - [Written Guides - Tutorials - How-To's](#-written-guides---tutorials---how-tos)
 - [Video Guides - Tutorials - How-To's](#-video-guides---tutorials---how-tos)
-- [Read the FAQ on the r/R36S subreddit!](#read-the-faq-on-the-rr36s-subreddit)
 
 ***
 
-# Backup your stock SD card!
+# Backup your stock SD card
 
 This is the first step you should take before doing anything with your console. Save the contents of the microSD to your computer.
 
@@ -19,14 +19,22 @@ The **rg351mp-kernel.dtb** and **rk3326-r35s-linux.dtb** are the most important 
 
 ***
 
-# Change the stock SD card!
+# Change the stock SD card
 
 >[!CAUTION]
 > ⚠️ The stock microSD cards cause a lot of problems and can get corrupted/defect any time. Change them as soon as possible. Please refer to the [SD Card](https://github.com/manster-zz/R36S-LINKS/wiki/Compatibility-Lists#sd-cards) section and [Compatibility List](https://github.com/manster-zz/R36S-LINKS/wiki/Compatibility-Lists#r3xs-tf2-microsd-card-and-wifi-dongle-compatibility-list).
 
 ***
 
-# **📖 Written Guides - Tutorials - How-To's**
+# Read the FAQ on the r/R36S subreddit
+
+[![](https://i.imgur.com/pXxojUo.png)](https://www.reddit.com/r/R36S/)
+
+### [r/R36S](https://www.reddit.com/r/R36S/)
+
+***
+
+# 📖 Written Guides - Tutorials - How-To's
 
 ***
 
@@ -55,7 +63,7 @@ The **rg351mp-kernel.dtb** and **rk3326-r35s-linux.dtb** are the most important 
 
 ***
 
-# **🎦 Video Guides - Tutorials - How-To's**
+# 🎦 Video Guides - Tutorials - How-To's
 
 ***
 
@@ -89,13 +97,3 @@ alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
 " target="_blank"><img src="http://img.youtube.com/vi/Pm6OWx2awyM/0.jpg" 
 alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
 
-
-***
-
-# Read the FAQ on the r/R36S subreddit!
-
-[![](https://i.imgur.com/pXxojUo.png)](https://www.reddit.com/r/R36S/)
-
-### [r/R36S](https://www.reddit.com/r/R36S/)
-
-***
