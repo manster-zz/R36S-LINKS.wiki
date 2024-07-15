@@ -1,7 +1,7 @@
 # Table of Contents
 - [Black Screen Without Backlight](#black-screen-without-backlight)
 - [Black Screen With Backlight](#black-screen-with-backlight)
-- [Stuck On Bootlogo](#stuck-on-bootlogo)
+- [Stuck On This Bootlogo](#stuck-on-this-bootlogo)
 - [Stuck During Loading Emulationstation](#stuck-during-loading-emulationstation)
 - [White Lines](#white-lines)
 - [Small Blinking Line](#small-blinking-line)
@@ -25,15 +25,23 @@
 
 # Black Screen With Backlight
 
-* Using the wrong display driver files (.dtb). A solution can be found here:
+* Using the wrong display driver files (.dtb). There are at least 5 different display panels for the R36S and you need to use the correct files in the custom firmware. 
+* Tool to identify your screen version: [Which Screen Do I Have?](https://aeolusux.github.io/ArkOS-R3XS/tools/dtbIdentify.htm)
 
-### [R33S/R35S/R36S Update Warning: Firmware Frustration and New Screens ](https://ko-fi.com/post/R33SR35SR36S-Update-Warning-Firmware-Frustratio-G2G0WPCBL)
+In case you didn't backup you original .dtb files, here's a link:
+
+### [R36S-Device Tree Blob](https://github.com/AeolusUX/R36S-DTB)
 
 ***
 
-# Stuck On Bootlogo
+# Stuck On This Bootlogo
 
-* If you're stuck during bootup and see the following boot screen it's your fault. You ignored every warning about the SD cards and you failed to follow basic instructions.
+* That's the bootlogo from the stock SD cards with an outdated firmware. Read the [Guides ‐ Tutorials ‐ How‐To's](https://github.com/manster-zz/R36S-LINKS/wiki/Guides-%E2%80%90-Tutorials-%E2%80%90-How%E2%80%90To's) section carefully.
+
+<details>
+<summary>Spoiler</summary>
+You ignored every warning about the stock SD cards and you failed to follow basic instructions. 
+</details>
 
 <table>
   <tr>
@@ -46,7 +54,7 @@
 
 # Stuck During Loading Emulationstation
 
-* Another SD card problem. Click on the images for a solution.
+* Another SD card problem (corrupted roms/bios or other files). Change the stock card or re-flash your good card.
 
 <table>
   <tr>
@@ -55,13 +63,11 @@
   </tr>
 </table>
 
-
-
 ***
 
 # White Lines
 
-* Voltage low. Charge the device.
+* Charge the device. It literally says something like "voltage low".
 
 <table>
   <tr>
@@ -76,7 +82,7 @@
 
 # Small Blinking Line
 
-* Blinking Cursor = Looking for TF2 (roms) SD card. Could be a defect or wrong card settings in the menu.
+* Blinking Cursor = Looking for TF2 (roms) SD card. Could be a defect card or wrong card settings in the menu.
 
 <table>
   <tr>
