@@ -6,6 +6,7 @@
 - [White Lines](#white-lines)
 - [Small Blinking Line](#small-blinking-line)
 - [Themes Keep Disappearing](#themes-keep-disappearing)
+- [Stuck in RetroArch](#stuck-in-retroarch)
 - [Joystick Problems - Stick Drift](#joystick-problems---stick-drift)
 - [Games Not Saving](#games-not-saving)
 - [Emulator Settings Keep Resetting](#emulator-settings-keep-resetting)
@@ -103,6 +104,23 @@ You ignored every warning about the stock SD cards and you failed to follow basi
     <td><a href='https://www.reddit.com/r/R36S/comments/1atoy5g/cant_change_theme/'><img src="https://github.com/user-attachments/assets/60d5f304-864f-46bb-8d66-5b85059968df"  width="300" /></a></td>
   </tr>
 </table>
+
+***
+
+# Stuck in RetroArch
+
+* Reboot the device and hold B to enter "Boot and Recovery Tools" (BaRT) and choose "Emulationstation"
+
+<table>
+  <tr>
+    <td><a href=''><img src="https://github.com/user-attachments/assets/d0f8227e-3240-4478-be89-0fff76a9e239"  width="300" /></a></td>
+    <td><a href=''><img src="https://github.com/user-attachments/assets/2d75c721-4769-4501-bf2d-8bcef52d59f1"  width="300" /></a></td>
+    <td><a href=''><img src="https://github.com/user-attachments/assets/c1dfe30d-a72d-4434-bf0c-4e6f4dd8b02f"  width="300" /></a></td>
+    <td><a href=''><img src="https://github.com/user-attachments/assets/1cf2861a-fbd4-4a35-9b73-bfdceed9f576"  width="300" /></a></td>
+  </tr>
+</table>
+
+<a href='https://github.com/user-attachments/assets/d528274f-7df7-4269-afe2-cb7f9f004c74'><img src="https://github.com/user-attachments/assets/d528274f-7df7-4269-afe2-cb7f9f004c74"  width="300" /></a>
 
 ***
 
