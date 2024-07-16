@@ -1,5 +1,5 @@
 # Table of Contents
-- [Shoulder Button Noise Reduction](#shoulder-button-noise-reduction)
+- [Shoulder Buttons / Noise Reduction](#shoulder-buttons--noise-reduction)
 - [D-pad and Buttons Fix / Improvement](#d-pad-and-buttons-fix--improvement)
 - [Joystick Mods](#joystick-mods)
 - [CAD models and 3D printing files](#cad-models-and-3d-printing-files)
@@ -10,7 +10,7 @@
 
 ***
 
-# Shoulder Button Noise Reduction
+# Shoulder Buttons / Noise Reduction
 
 ### [R36S shoulder button noise reduction (silent mod)](https://www.youtube.com/watch?v=yVW6Jb_CmSA) ![](https://img.shields.io/badge/YouTube-FF0000?style=flat&logo=youtube&logoColor=white)
 
