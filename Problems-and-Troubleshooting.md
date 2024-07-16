@@ -39,11 +39,6 @@ In case you didn't backup you original .dtb files, here's a link:
 
 * That's the bootlogo from the stock SD cards with an outdated firmware. Read the [Guides ‐ Tutorials ‐ How‐To's](https://github.com/manster-zz/R36S-LINKS/wiki/Guides-%E2%80%90-Tutorials-%E2%80%90-How%E2%80%90To's) section carefully.
 
-<details>
-<summary>Spoiler</summary>
-You ignored every warning about the stock SD cards and you failed to follow basic instructions. 
-</details>
-
 <table>
   <tr>
     <td><a href='https://github.com/user-attachments/assets/3180a4d5-449a-4f72-8d3a-c1ff0f22b599'><img src="https://github.com/user-attachments/assets/3180a4d5-449a-4f72-8d3a-c1ff0f22b599"  width="300" /></a></td>
