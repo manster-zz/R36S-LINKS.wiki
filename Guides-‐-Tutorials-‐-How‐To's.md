@@ -55,7 +55,7 @@ The **rg351mp-kernel.dtb** and **rk3326-r35s-linux.dtb** are the most important 
 
 ***
 
-### [[SPANISH] Guia Definitiva De La Consola R36S](https://docs.google.com/spreadsheets/d/1mtbLHeXZSgZ106EWqmR8cDZwB91QlSoBOc-2PkMOqPQ/edit?gid=1327482650#gid=1327482650)
+### [[SPANISH] Guia Definitiva De La Consola R36S](https://docs.google.com/spreadsheets/d/1mtbLHeXZSgZ106EWqmR8cDZwB91QlSoBOc-2PkMOqPQ/edit?gid=1327482650#gid=1327482650) (by ElVickz)
 
 ***
 
