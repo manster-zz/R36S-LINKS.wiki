@@ -34,14 +34,20 @@ The **rg351mp-kernel.dtb** and **rk3326-r35s-linux.dtb** are the most important 
 
 ***
 
-# 📖 Written Guides - Tutorials - How-To's
+# Written Guides - Tutorials - How-To's
 
 ***
 
->[!WARNING]
+>[!CAUTION]
+> ⚠️ Most of these guides are not up to date and do not include the steps to avoid/fix the [Black Screen](https://github.com/manster-zz/R36S-LINKS/wiki/Problems-and-Troubleshooting#black-screen-with-backlight) issue with the [different Display Panels](https://github.com/manster-zz/R36S-LINKS/wiki/The-R36S#different-display-panels--screen-versions).
+
+>[!IMPORTANT]
 > Only follow these guides after backing up your files and changing the [SD Card](https://github.com/manster-zz/R36S-LINKS/wiki/Compatibility-Lists#sd-cards).
 
 ***
+
+<details>
+<summary>➡️ CLICK HERE TO SHOW THE GUIDES ⬅️</summary>
 
 ### [R36S BASIC CONFIGURATION](https://docs.google.com/document/d/1TXIiTF2NsHRsSbUkRIKl5hbDRXB5qOFdIuEhmOaG_jE/edit#heading=h.ldazq3k939ff) (by KuvZz)
 
@@ -60,17 +66,23 @@ The **rg351mp-kernel.dtb** and **rk3326-r35s-linux.dtb** are the most important 
 ***
 
 ### [[FRENCH] R36S guide/wiki](https://doc.ubuntu-fr.org/r36s) (by Daebis/)
+</details>
 
 ***
 
-# 🎦 Video Guides - Tutorials - How-To's
+# Video Guides - Tutorials - How-To's
 
 ***
+>[!CAUTION]
+> ⚠️ Most of these guides are not up to date and do not include the steps to avoid/fix the [Black Screen](https://github.com/manster-zz/R36S-LINKS/wiki/Problems-and-Troubleshooting#black-screen-with-backlight) issue with the [different Display Panels](https://github.com/manster-zz/R36S-LINKS/wiki/The-R36S#different-display-panels--screen-versions).
 
->[!WARNING]
+>[!IMPORTANT]
 > Only follow these guides after backing up your files and changing the [SD Card](https://github.com/manster-zz/R36S-LINKS/wiki/Compatibility-Lists#sd-cards).
 
 ***
+
+<details>
+<summary>➡️ CLICK HERE TO SHOW THE GUIDES ⬅️</summary>
 
 ### R35S/R36S Ultimate Setup Guide - ArkOS, Roms and BIOS (by Joey's Retro Handhelds) ![](https://img.shields.io/badge/YouTube-FF0000?style=flat&logo=youtube&logoColor=white)
 ### https://www.youtube.com/watch?v=A1MQZVG8Dy8
@@ -96,4 +108,4 @@ alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
 <a href="http://www.youtube.com/watch?feature=player_embedded&v=Pm6OWx2awyM
 " target="_blank"><img src="http://img.youtube.com/vi/Pm6OWx2awyM/0.jpg" 
 alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
-
+</details>
