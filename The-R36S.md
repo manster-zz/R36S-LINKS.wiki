@@ -142,6 +142,8 @@ R36S .dtb files: [R36S-Device Tree Blob](https://github.com/AeolusUX/R36S-DTB)
 
 > <sup>2</sup> sold by 3C MOKER STORE on aliexoress - first seen in middle of July 2024
 
+There's also at least one [unreleased color](https://github.com/manster-zz/R36S-LINKS/wiki/Unreleased-color).
+
 ***
 
 # Different Boxes and Labels
