@@ -115,7 +115,11 @@ Price (average) : $40
 # Different Display Panels / Screen Versions
 
 > [!CAUTION]
-> There are at least 5 different screen versions for the R36S that often cause problems (black screen for example) for users that are not following tutorials thoroughly. Please read the [Guides](https://github.com/manster-zz/R36S-LINKS/wiki/Guides-%E2%80%90-Tutorials-%E2%80%90-How%E2%80%90To's) carefully for more information and how to fix the black screen issue. Helpful Tool: [Which Screen Do I Have?](https://aeolusux.github.io/ArkOS-R3XS/tools/dtbIdentify.htm)
+> There are at least 5 different screen versions for the R36S that often cause problems while setting up the SD card with the Custom Firmware (black screen).
+
+Helpful Tool: [Which Screen Do I Have?](https://aeolusux.github.io/ArkOS-R3XS/tools/dtbIdentify.htm)
+
+R36S .dtb files: [R36S-Device Tree Blob](https://github.com/AeolusUX/R36S-DTB)
 
 ***
 
