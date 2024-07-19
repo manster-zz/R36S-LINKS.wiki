@@ -18,20 +18,28 @@
 
 ***
 
-# Black Screen Without Backlight
+# Black Screen With Backlight
+> [!CAUTION]
+> There are at least 5 different screen versions for the R36S that often cause problems while setting up the SD card with the Custom Firmware (black screen).
 
-* No TF1 (OS) SD card detected, could be a defective card. Insert or change the [SD card](https://github.com/manster-zz/R36S-LINKS/wiki/Compatibility-Lists#sd-cards).
+## Cause
+Wrong display driver files (.dtb) in the BOOT partition. 
+
+## Solution
+You need to use the correct .dtb files. After flashing your desired Custom Firmware to the SD card and **BEFORE** booting up your device, replace the the .dtb files in the BOOT partition with those from your original/stock SD card (see [Backup](https://github.com/manster-zz/R36S-LINKS/wiki/Guides-%E2%80%90-Tutorials-%E2%80%90-How%E2%80%90To's#backup-your-stock-sd-card)).
+
+Tool to identify your screen version: [Which Screen Do I Have?](https://aeolusux.github.io/ArkOS-R3XS/tools/dtbIdentify.htm)
+
+In case you didn't backup you original .dtb files, here's a link (you need to re-flash every time you try a different panel): [R36S-Device Tree Blob](https://github.com/AeolusUX/R36S-DTB)
 
 ***
+# Black Screen Without Backlight
+## Cause
 
-# Black Screen With Backlight
+No TF1 (OS) SD card detected (could be a defective card)
 
-* Wrong display driver files (.dtb) in the BOOT partition. There are at least 5 different display panels for the R36S and you need to use the correct files.
-* Tool to identify your screen version: [Which Screen Do I Have?](https://aeolusux.github.io/ArkOS-R3XS/tools/dtbIdentify.htm)
-
-In case you didn't backup you original .dtb files, here's a link:
-
-### [R36S-Device Tree Blob](https://github.com/AeolusUX/R36S-DTB)
+## Solution
+Insert or change the [SD card](https://github.com/manster-zz/R36S-LINKS/wiki/Compatibility-Lists#sd-cards).
 
 ***
 
