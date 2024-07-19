@@ -4,7 +4,7 @@
 - [Stuck On This Bootlogo](#stuck-on-this-bootlogo)
 - [Stuck During Loading Emulationstation](#stuck-during-loading-emulationstation)
 - [White Lines](#white-lines)
-- [Small Blinking Line](#small-blinking-line)
+- [Small Blinking Line](#small-blinking-line--blinking-cursor)
 - [Themes Keep Disappearing](#themes-keep-disappearing)
 - [Stuck in RetroArch](#stuck-in-retroarch)
 - [Joystick Problems - Stick Drift](#joystick-problems---stick-drift)
@@ -19,20 +19,18 @@
 ***
 
 # Black Screen With Backlight
-> [!CAUTION]
-> There are at least 5 different screen versions for the R36S that often cause problems while setting up the SD card with the Custom Firmware (black screen).
-
 ## Cause
-Wrong display driver files (.dtb) in the BOOT partition. 
+Wrong display driver files (.dtb) in the BOOT partition. There are at least 5 different screen versions for the R36S.
 
 ## Solution
-You need to use the correct .dtb files. After flashing your desired Custom Firmware to the SD card and **BEFORE** booting up your device, replace the the .dtb files in the BOOT partition with those from your original/stock SD card (see [Backup](https://github.com/manster-zz/R36S-LINKS/wiki/Guides-%E2%80%90-Tutorials-%E2%80%90-How%E2%80%90To's#backup-your-stock-sd-card)).
+You need to use the correct .dtb files. After flashing your desired Custom Firmware to the SD card and **BEFORE** booting up your device, delete the .dtb files in the BOOT partition and replace them with those from your original/stock SD card (see [Backup](https://github.com/manster-zz/R36S-LINKS/wiki/Guides-%E2%80%90-Tutorials-%E2%80%90-How%E2%80%90To's#backup-your-stock-sd-card)).
 
-Tool to identify your screen version: [Which Screen Do I Have?](https://aeolusux.github.io/ArkOS-R3XS/tools/dtbIdentify.htm)
+Tool to identify your screen version (backed up files needed): [Which Screen Do I Have?](https://aeolusux.github.io/ArkOS-R3XS/tools/dtbIdentify.htm)
 
 In case you didn't backup you original .dtb files, here's a link (you need to re-flash every time you try a different panel): [R36S-Device Tree Blob](https://github.com/AeolusUX/R36S-DTB)
 
 ***
+
 # Black Screen Without Backlight
 ## Cause
 
@@ -44,9 +42,6 @@ Insert or change the [SD card](https://github.com/manster-zz/R36S-LINKS/wiki/Com
 ***
 
 # Stuck On This Bootlogo
-
-* That's the bootlogo from the stock SD cards with an outdated firmware. Read the [Guides ‐ Tutorials ‐ How‐To's](https://github.com/manster-zz/R36S-LINKS/wiki/Guides-%E2%80%90-Tutorials-%E2%80%90-How%E2%80%90To's) section carefully.
-
 <table>
   <tr>
     <td><a href='https://github.com/user-attachments/assets/3180a4d5-449a-4f72-8d3a-c1ff0f22b599'><img src="https://github.com/user-attachments/assets/3180a4d5-449a-4f72-8d3a-c1ff0f22b599"  width="300" /></a></td>
@@ -54,12 +49,15 @@ Insert or change the [SD card](https://github.com/manster-zz/R36S-LINKS/wiki/Com
   </tr>
 </table>
 
+## Cause
+SD card problem. That's the bootlogo from the stock SD cards with an outdated firmware.
+
+## Solution
+Change the [SD Card](https://github.com/manster-zz/R36S-LINKS/wiki/Compatibility-Lists#sd-cards).
+
 ***
 
 # Stuck During Loading Emulationstation
-
-* Another SD card problem (corrupted roms/bios or other files). Change the stock card or re-flash your good card.
-
 <table>
   <tr>
     <td><a href='https://www.reddit.com/r/R36S/comments/1d97yta/r36s_booting_problem/'><img src="https://github.com/user-attachments/assets/063e036d-f236-483e-9412-9c6aa6381ad1"  width="300" /></a></td>
@@ -67,12 +65,15 @@ Insert or change the [SD card](https://github.com/manster-zz/R36S-LINKS/wiki/Com
   </tr>
 </table>
 
+## Cause
+SD card problem (corrupted roms/bios or other files)
+
+## Solution
+Change the [SD Card](https://github.com/manster-zz/R36S-LINKS/wiki/Compatibility-Lists#sd-cards) or re-flash your good card.
+
 ***
 
 # White Lines
-
-* Charge the device. It literally says something like "voltage low".
-
 <table>
   <tr>
     <td><a href='https://www.reddit.com/r/R36S/comments/1bhf5wl/help_new_black_screen/'><img src="https://github.com/user-attachments/assets/1754e345-37c4-4972-ad1f-9bda506e8230"  width="300" /></a></td>
@@ -82,12 +83,15 @@ Insert or change the [SD card](https://github.com/manster-zz/R36S-LINKS/wiki/Com
   </tr>
 </table>
 
+## Cause
+Battery is empty. It says something like "Low voltage" if you look closely.
+
+## Solution
+Charge the device with a 5V 1.5A-2A adapter and a USB-A to USB-C cable. Charging via Computer/Laptop USB ports also works fine.
+
 ***
 
-# Small Blinking Line
-
-* Blinking Cursor = Looking for TF2 (roms) SD card. Could be a defect card or wrong card settings in the menu.
-
+# Small Blinking Line / Blinking Cursor
 <table>
   <tr>
     <td><a href='https://github.com/user-attachments/assets/b98f7bbc-af29-473b-8e4b-ba88327bfca1'><img src="https://github.com/user-attachments/assets/b98f7bbc-af29-473b-8e4b-ba88327bfca1"  width="300" /></a></td>
@@ -95,11 +99,19 @@ Insert or change the [SD card](https://github.com/manster-zz/R36S-LINKS/wiki/Com
   </tr>
 </table>
 
+## Cause
+Blinking Cursor = Looking for TF2 (roms) SD card
+
+Can happen after upgrading
+
+Wrong card setting in the menu
+
+## Solution
+Re-flash the [SD Card](https://github.com/manster-zz/R36S-LINKS/wiki/Compatibility-Lists#sd-cards), or change the rom card slot via a script. Read the comments in [this thread](https://www.reddit.com/r/R36S/comments/1bz2l05/blinking_cursor_top_left_after_flashing_new_sd/) for a possible solution.
+
 ***
 
 # Themes Keep Disappearing
-
-* Another stock [SD card](https://github.com/manster-zz/R36S-LINKS/wiki/Compatibility-Lists#sd-cards) problem which can be solved by using a good card with a fresh OS install.
 
 <table>
   <tr>
@@ -108,12 +120,16 @@ Insert or change the [SD card](https://github.com/manster-zz/R36S-LINKS/wiki/Com
   </tr>
 </table>
 
+## Cause
+SD card problem - SD card is slowly corrupting/dying
+
+## Solution
+Change the [SD Card](https://github.com/manster-zz/R36S-LINKS/wiki/Compatibility-Lists#sd-cards)
+
+
 ***
 
 # Stuck in RetroArch
-
-* Reboot the device and hold B to enter "Boot and Recovery Tools" (BaRT) and choose "Emulationstation"
-
 <table>
   <tr>
     <td><a href='https://github.com/user-attachments/assets/d0f8227e-3240-4478-be89-0fff76a9e239'><img src="https://github.com/user-attachments/assets/d0f8227e-3240-4478-be89-0fff76a9e239"  width="300" /></a></td>
@@ -128,6 +144,12 @@ Insert or change the [SD card](https://github.com/manster-zz/R36S-LINKS/wiki/Com
   </tr>
 </table>
 
+## Cause
+Accidentally enabled the option to use RetroArch as the main frontend.
+
+## Solution
+Reboot the device and hold B to enter "Boot and Recovery Tools" (BaRT) and choose "Emulationstation".
+
 <table>
   <tr>
     <td><a href='https://github.com/user-attachments/assets/d528274f-7df7-4269-afe2-cb7f9f004c74'><img src="https://github.com/user-attachments/assets/d528274f-7df7-4269-afe2-cb7f9f004c74"  width="300" /></a></td>
@@ -139,25 +161,32 @@ Insert or change the [SD card](https://github.com/manster-zz/R36S-LINKS/wiki/Com
 
 # Joystick Problems - Stick Drift
 
-* Common problem in lots of controllers. Can have different causes. Read [this thread](https://www.reddit.com/r/SBCGaming/comments/18dbyxe/r36s_left_analog_defect/) for possible solutions or look for threads with [similar problems](https://www.reddit.com/r/R36S/search/?q=stick+drift&type=link&cId=003fe4f6-ff33-425a-bff3-87c7bcbd1d17&iId=8bf76ce9-7ff7-47cb-ba07-5edf45884330).
-* loose connector cable
-* defective joystick
-* SD card / software related problem
+## Cause
+Common problem in lots of controllers. Can have different causes. 
+
+loose connector cable
+
+defective joystick
+
+SD card / software related problem
+
+## Solution
+Read [this thread](https://www.reddit.com/r/SBCGaming/comments/18dbyxe/r36s_left_analog_defect/) for possible solutions or look for threads with [similar problems](https://www.reddit.com/r/R36S/search/?q=stick+drift&type=link&cId=003fe4f6-ff33-425a-bff3-87c7bcbd1d17&iId=8bf76ce9-7ff7-47cb-ba07-5edf45884330).
 
 <a href='https://github.com/user-attachments/assets/8b9727dc-568b-4807-aaf7-ff2a8a7d986d'><img src="https://github.com/user-attachments/assets/8b9727dc-568b-4807-aaf7-ff2a8a7d986d"  width="300"/></a>
 
 ***
 
 # Games Not Saving
+Bad rom dumps can cause this (stock sd cards).
 
-* Bad rom dumps can cause this (stock sd cards) 
-* Can also be a user error like not shutting down the device correctly whick causes problems with the auto-save feature
+Can also be a user error like not shutting down the device correctly whick causes problems with the auto-save feature.
 
 ***
 
 # Emulator Settings Keep Resetting
 
-* Don't forget to [save the RetroArch configuration file](https://www.youtube.com/watch?v=NJRAL4DBs9U) after changing things or use [overrides](https://docs.libretro.com/guides/overrides/).
+Don't forget to [save the RetroArch configuration file](https://www.youtube.com/watch?v=NJRAL4DBs9U) after changing things or use [overrides](https://docs.libretro.com/guides/overrides/).
 
 ***
 
