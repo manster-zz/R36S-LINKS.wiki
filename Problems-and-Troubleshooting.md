@@ -1,6 +1,6 @@
 # Table of Contents
-- [Black Screen Without Backlight](#black-screen-without-backlight)
 - [Black Screen With Backlight](#black-screen-with-backlight)
+- [Black Screen Without Backlight](#black-screen-without-backlight)
 - [Stuck On This Bootlogo](#stuck-on-this-bootlogo)
 - [Stuck During Loading Emulationstation](#stuck-during-loading-emulationstation)
 - [White Lines](#white-lines)
