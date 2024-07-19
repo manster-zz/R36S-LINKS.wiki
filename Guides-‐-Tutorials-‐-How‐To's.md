@@ -15,7 +15,7 @@ This is the first step you should take before doing anything with your console. 
 The **rg351mp-kernel.dtb** and **rk3326-r35s-linux.dtb** are the most important files. You're probably going to need them in case you have a different screen.
 
 > [!IMPORTANT]
-> There are at least 5 different screen versions for the R36S that often cause problems (black screen for example) for users that are not following tutorials thoroughly. Tool to identify your screen version: [Which Screen Do I Have?](https://aeolusux.github.io/ArkOS-R3XS/tools/dtbIdentify.htm)
+> There are at least 5 different screen versions for the R36S that often cause problems (black screen for example). Tool to identify your screen version: [Which Screen Do I Have?](https://aeolusux.github.io/ArkOS-R3XS/tools/dtbIdentify.htm)
 
 ***
 
