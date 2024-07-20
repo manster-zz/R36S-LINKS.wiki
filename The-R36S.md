@@ -128,23 +128,20 @@ R36S .dtb files: [R36S-Device Tree Blob](https://github.com/AeolusUX/R36S-DTB)
 # Different Colors
 
 
-| Color     | Preview       | Hands-on ![](https://img.shields.io/badge/YouTube-FF0000?style=flat&logo=youtube&logoColor=white)    |
-| ---------------|:-------------:|:-------------:|
-| White          |[<img src="https://i.imgur.com/Ys6cSrr.png" width="200">](https://i.imgur.com/Ys6cSrr.png)| <a href='https://www.youtube.com/watch?v=luxsS46vFNo'><img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/4cdc2824-f279-4a07-9b1d-581d9c2bbc3a"  width="200"/></a>|
-| Transparent Black        |[<img src="https://i.imgur.com/keEK2d0.png" width="200">](https://i.imgur.com/keEK2d0.png)| <a href='https://www.youtube.com/watch?v=1JazW_Rf0Ko'><img src="https://img.youtube.com/vi/1JazW_Rf0Ko/0.jpg"  width="200"/></a>|
-| Transparent purple          |[<img src="https://i.imgur.com/aJabw1E.png" width="200">](https://i.imgur.com/aJabw1E.png)|<a href='https://www.youtube.com/watch?v=w41YLvNqZE4'><img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/8fdedb04-3a09-47eb-9a57-a9f0aa86434c"  width="200"/></a>|
-| Red         |[<img src="https://i.imgur.com/SUPAZ2R.png" width="200">](https://i.imgur.com/SUPAZ2R.png)| <a href='https://www.youtube.com/watch?v=FSGDuLth3zA'><img src="https://img.youtube.com/vi/FSGDuLth3zA/0.jpg"  width="200"/></a>|
-| Transparent Orange         |[<img src="https://i.imgur.com/kINxaER.jpg" width="200">](https://i.imgur.com/kINxaER.jpg)| <a href='https://www.youtube.com/watch?v=KeejLyGSDPA'><img src="https://img.youtube.com/vi/KeejLyGSDPA/0.jpg"  width="200"/></a>|
-| Transparent Blue #1 <sup>1</sup>|[<img src="https://i.imgur.com/njjeUX9.png" width="200">](https://i.imgur.com/njjeUX9.png)| <a href='https://www.youtube.com/watch?v=cNYIv3X34_Q'><img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/34d2cff3-664b-4bb4-bae8-7bb54850daad"  width="200"/></a>|
-| Light Grey | <a href='https://github.com/manster-zz/R36S-LINKS/assets/876960/c2391214-902b-41c6-a32e-cbfd3aa85808'><img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/c2391214-902b-41c6-a32e-cbfd3aa85808"  width="200"/></a> | <a href='https://www.youtube.com/watch?v=mtTWOCOkWW0'><img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/1bcd63f3-d1af-487e-a648-c281cb671b81"  width="200"/></a>|
-| Transparent Blue #2 <sup>2</sup>| <a href='https://github.com/user-attachments/assets/9acc159f-f81b-425b-a146-56fe9371dbb8'><img src="https://github.com/user-attachments/assets/9acc159f-f81b-425b-a146-56fe9371dbb8"  width="200"/></a> | |
-| Transparent Green <sup>2</sup>| <a href='https://github.com/user-attachments/assets/05384828-f048-49c9-8d4f-d969c28633e1'><img src="https://github.com/user-attachments/assets/05384828-f048-49c9-8d4f-d969c28633e1"  width="200"/></a> | |
+| Color     | Preview       | Hands-on ![](https://img.shields.io/badge/YouTube-FF0000?style=flat&logo=youtube&logoColor=white)    |Notes|
+| ---------------|:-------------:|:-------------:|:-------------:|
+| White          |[<img src="https://i.imgur.com/Ys6cSrr.png" width="200">](https://i.imgur.com/Ys6cSrr.png)| <a href='https://www.youtube.com/watch?v=luxsS46vFNo'><img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/4cdc2824-f279-4a07-9b1d-581d9c2bbc3a"  width="200"/></a>||
+| Transparent Black        |[<img src="https://i.imgur.com/keEK2d0.png" width="200">](https://i.imgur.com/keEK2d0.png)| <a href='https://www.youtube.com/watch?v=1JazW_Rf0Ko'><img src="https://img.youtube.com/vi/1JazW_Rf0Ko/0.jpg"  width="200"/></a>||
+| Transparent purple          |[<img src="https://i.imgur.com/aJabw1E.png" width="200">](https://i.imgur.com/aJabw1E.png)|<a href='https://www.youtube.com/watch?v=w41YLvNqZE4'><img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/8fdedb04-3a09-47eb-9a57-a9f0aa86434c"  width="200"/></a>||
+| Red         |[<img src="https://i.imgur.com/SUPAZ2R.png" width="200">](https://i.imgur.com/SUPAZ2R.png)| <a href='https://www.youtube.com/watch?v=FSGDuLth3zA'><img src="https://img.youtube.com/vi/FSGDuLth3zA/0.jpg"  width="200"/></a>||
+| Transparent Orange         |[<img src="https://i.imgur.com/kINxaER.jpg" width="200">](https://i.imgur.com/kINxaER.jpg)| <a href='https://www.youtube.com/watch?v=KeejLyGSDPA'><img src="https://img.youtube.com/vi/KeejLyGSDPA/0.jpg"  width="200"/></a>||
+| Transparent Blue #1|[<img src="https://i.imgur.com/njjeUX9.png" width="200">](https://i.imgur.com/njjeUX9.png)| <a href='https://www.youtube.com/watch?v=cNYIv3X34_Q'><img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/34d2cff3-664b-4bb4-bae8-7bb54850daad"  width="200"/></a>| only sold at GameCove and LTAB Gaming Hub|
+| Light Grey | <a href='https://github.com/manster-zz/R36S-LINKS/assets/876960/c2391214-902b-41c6-a32e-cbfd3aa85808'><img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/c2391214-902b-41c6-a32e-cbfd3aa85808"  width="200"/></a> | <a href='https://www.youtube.com/watch?v=mtTWOCOkWW0'><img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/1bcd63f3-d1af-487e-a648-c281cb671b81"  width="200"/></a>|discontinued|
+| Transparent Blue #2| <a href='https://github.com/user-attachments/assets/9acc159f-f81b-425b-a146-56fe9371dbb8'><img src="https://github.com/user-attachments/assets/9acc159f-f81b-425b-a146-56fe9371dbb8"  width="200"/></a> | |sold by 3C MOKER STORE on aliexoress - first seen in middle of July 2024|
+| Transparent Green| <a href='https://github.com/user-attachments/assets/05384828-f048-49c9-8d4f-d969c28633e1'><img src="https://github.com/user-attachments/assets/05384828-f048-49c9-8d4f-d969c28633e1"  width="200"/></a> | |sold by 3C MOKER STORE on aliexoress - first seen in July 2024|
+| ? | <a href='https://github.com/manster-zz/R36S-LINKS/wiki/Unreleased-color'><img src="https://private-user-images.githubusercontent.com/876960/350439323-4c1de294-da8b-4e80-af23-ec1ddadec357.jpg?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjE0OTQxMTIsIm5iZiI6MTcyMTQ5MzgxMiwicGF0aCI6Ii84NzY5NjAvMzUwNDM5MzIzLTRjMWRlMjk0LWRhOGItNGU4MC1hZjIzLWVjMWRkYWRlYzM1Ny5qcGc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQwNzIwJTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MDcyMFQxNjQzMzJaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT0yNTVhMjExYjUxZTM1ZDUyNTJjODUwNWIwYTY3ZmMyNjVmYjc3YjFlOTc1YzM0ZmZjMDQzZjhhODk2NTNkMjk2JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCZhY3Rvcl9pZD0wJmtleV9pZD0wJnJlcG9faWQ9MCJ9._mPYdyGtAtpSZxe6IiyLi-i1BGvNcYTcUcjuJg-2vgo"  width="200"/></a> | |[unreleased color](https://github.com/manster-zz/R36S-LINKS/wiki/Unreleased-color)|
 
-> <sup>1</sup> sold by GameCove and LTAB Gaming Hub
-
-> <sup>2</sup> sold by 3C MOKER STORE on aliexoress - first seen in middle of July 2024
-
-There's also at least one [unreleased color](https://github.com/manster-zz/R36S-LINKS/wiki/Unreleased-color).
+There's also at least one .
 
 ***
 
@@ -184,11 +181,15 @@ Thanks to [AeolusUX (u/norucus)](https://www.reddit.com/user/norucus/) for helpi
 | GAME CONSOLE #3          |[<img src="https://i.imgur.com/gZQnLw2.jpeg" height="150">](https://i.imgur.com/gZQnLw2.jpeg)| | |
 | GAME CONSOLE #4          |[<img src="https://i.imgur.com/3Tus8DC.jpeg" height="150">](https://i.imgur.com/3Tus8DC.jpeg)| | |
 | HANDHELD GAMECONSOLE          |[<img src="https://i.imgur.com/qt0JU89.jpeg" height="150">](https://i.imgur.com/qt0JU89.jpeg)|[<img src="https://i.imgur.com/FTgFz3J.png" width="200">](https://i.imgur.com/FTgFz3J.png)| |
-| POCKET BOY          |[<img src="https://i.imgur.com/dIYiL8X.jpeg" height="150">](https://i.imgur.com/dIYiL8X.jpeg)|[<img src="https://i.imgur.com/qIkqTUD.jpeg" width="200">](https://i.imgur.com/qIkqTUD.jpeg)|Transparent Blue devices get shipped in these usually|
-| LTAB / LTB01 GAMING CONSOLE          |[<img src="https://i.imgur.com/16Nqoas.jpeg" height="150">](https://i.imgur.com/16Nqoas.jpeg)| | |
+| POCKET BOY          |[<img src="https://i.imgur.com/dIYiL8X.jpeg" height="150">](https://i.imgur.com/dIYiL8X.jpeg)|[<img src="https://i.imgur.com/qIkqTUD.jpeg" width="200">](https://i.imgur.com/qIkqTUD.jpeg)| Packaging from GameCove |
+| LTAB / LTB01 GAMING CONSOLE          |[<img src="https://i.imgur.com/16Nqoas.jpeg" height="150">](https://i.imgur.com/16Nqoas.jpeg) [<img src="https://github.com/user-attachments/assets/b82f1567-6a96-4335-b3fa-7245f9095785" height="150">](https://github.com/user-attachments/assets/b82f1567-6a96-4335-b3fa-7245f9095785)| |Packaging from LTAB Gaming Hub|
 | GAME CONSOLE ("GO")         |[<img src="https://i.imgur.com/YQQqPRY.jpeg" width="150" >](https://i.imgur.com/YQQqPRY.jpeg)|[<img src="https://i.imgur.com/RF4y2MA.png" width="200">](https://i.imgur.com/RF4y2MA.png) | [The R36S Clone](https://github.com/manster-zz/R36S-LINKS/wiki/The-R36S#r36s-clone--revision) gets shipped in these according to reddit and aliexpress reviews. (07/2024)|
 
 If you have a new one, or one of the missing back labels, please [share them here](https://www.reddit.com/r/R36S/comments/1dssln7/every_different_r36s_box_and_label_i_could_find/).
+
+
+
+
 
 ***
 
