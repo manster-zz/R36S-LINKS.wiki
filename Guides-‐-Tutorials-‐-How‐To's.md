@@ -12,10 +12,10 @@
 
 This is the first step you should take before doing anything with your console. Save the contents of the microSD to your computer.
 
-The **rg351mp-kernel.dtb** and **rk3326-r35s-linux.dtb** are the most important files. You're probably going to need them in case you have a different screen.
+The **rg351mp-kernel.dtb** and **rk3326-r35s-linux.dtb** are the most important files. You're probably going to need them to fix the problems that the [different screens](https://github.com/manster-zz/R36S-LINKS/wiki/The-R36S#different-display-panels--screen-versions) create.
 
 > [!IMPORTANT]
-> There are at least 5 different screen versions for the R36S that often cause problems ([black screen issue](https://github.com/manster-zz/R36S-LINKS/wiki/Problems-and-Troubleshooting#black-screen-with-backlight)).
+> There are at least 5 different screen / display panel versions for the R36S that often cause problems ([black screen issue](https://github.com/manster-zz/R36S-LINKS/wiki/Problems-and-Troubleshooting#black-screen-with-backlight)).
 
 ***
 
