@@ -141,7 +141,9 @@ R36S .dtb files: [R36S-Device Tree Blob](https://github.com/AeolusUX/R36S-DTB)
 | Transparent Green| <a href='https://github.com/user-attachments/assets/05384828-f048-49c9-8d4f-d969c28633e1'><img src="https://github.com/user-attachments/assets/05384828-f048-49c9-8d4f-d969c28633e1"  width="200"/></a> | |sold by 3C MOKER STORE on aliexoress - first seen in July 2024|
 | ? | <a href='https://github.com/manster-zz/R36S-LINKS/wiki/Unreleased-color'><img src="https://private-user-images.githubusercontent.com/876960/350439323-4c1de294-da8b-4e80-af23-ec1ddadec357.jpg?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjE0OTQxMTIsIm5iZiI6MTcyMTQ5MzgxMiwicGF0aCI6Ii84NzY5NjAvMzUwNDM5MzIzLTRjMWRlMjk0LWRhOGItNGU4MC1hZjIzLWVjMWRkYWRlYzM1Ny5qcGc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQwNzIwJTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MDcyMFQxNjQzMzJaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT0yNTVhMjExYjUxZTM1ZDUyNTJjODUwNWIwYTY3ZmMyNjVmYjc3YjFlOTc1YzM0ZmZjMDQzZjhhODk2NTNkMjk2JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCZhY3Rvcl9pZD0wJmtleV9pZD0wJnJlcG9faWQ9MCJ9._mPYdyGtAtpSZxe6IiyLi-i1BGvNcYTcUcjuJg-2vgo"  width="200"/></a> | |[unreleased color](https://github.com/manster-zz/R36S-LINKS/wiki/Unreleased-color)|
 
-There's also at least one .
+
+
+
 
 ***
 
@@ -182,14 +184,11 @@ Thanks to [AeolusUX (u/norucus)](https://www.reddit.com/user/norucus/) for helpi
 | GAME CONSOLE #4          |[<img src="https://i.imgur.com/3Tus8DC.jpeg" height="150">](https://i.imgur.com/3Tus8DC.jpeg)| | |
 | HANDHELD GAMECONSOLE          |[<img src="https://i.imgur.com/qt0JU89.jpeg" height="150">](https://i.imgur.com/qt0JU89.jpeg)|[<img src="https://i.imgur.com/FTgFz3J.png" width="200">](https://i.imgur.com/FTgFz3J.png)| |
 | POCKET BOY          |[<img src="https://i.imgur.com/dIYiL8X.jpeg" height="150">](https://i.imgur.com/dIYiL8X.jpeg)|[<img src="https://i.imgur.com/qIkqTUD.jpeg" width="200">](https://i.imgur.com/qIkqTUD.jpeg)| Packaging from GameCove |
-| LTAB / LTB01 GAMING CONSOLE          |[<img src="https://i.imgur.com/16Nqoas.jpeg" height="150">](https://i.imgur.com/16Nqoas.jpeg) [<img src="https://github.com/user-attachments/assets/b82f1567-6a96-4335-b3fa-7245f9095785" height="150">](https://github.com/user-attachments/assets/b82f1567-6a96-4335-b3fa-7245f9095785)|[<img src="https://github.com/user-attachments/assets/49fc33a1-f128-4189-8fb6-041e72b042f8" width="200">](https://github.com/user-attachments/assets/49fc33a1-f128-4189-8fb6-041e72b042f8)
+| LTAB / LTB01 GAMING CONSOLE          |[<img src="https://i.imgur.com/16Nqoas.jpeg" height="150">](https://i.imgur.com/16Nqoas.jpeg) [<img src="https://github.com/user-attachments/assets/b82f1567-6a96-4335-b3fa-7245f9095785" height="150">](https://github.com/user-attachments/assets/b82f1567-6a96-4335-b3fa-7245f9095785)|[<img src="https://github.com/user-attachments/assets/d37ff1cb-6e63-465e-85c6-83903e1c242f" width="200">](https://github.com/user-attachments/assets/d37ff1cb-6e63-465e-85c6-83903e1c242f)
  |Packaging from LTAB Gaming Hub|
 | GAME CONSOLE ("GO")         |[<img src="https://i.imgur.com/YQQqPRY.jpeg" width="150" >](https://i.imgur.com/YQQqPRY.jpeg)|[<img src="https://i.imgur.com/RF4y2MA.png" width="200">](https://i.imgur.com/RF4y2MA.png) | [The R36S Clone](https://github.com/manster-zz/R36S-LINKS/wiki/The-R36S#r36s-clone--revision) gets shipped in these according to reddit and aliexpress reviews. (07/2024)|
 
 If you have a new one, or one of the missing back labels, please [share them here](https://www.reddit.com/r/R36S/comments/1dssln7/every_different_r36s_box_and_label_i_could_find/).
-
-
-
 
 
 ***
