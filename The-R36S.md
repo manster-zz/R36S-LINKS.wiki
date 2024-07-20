@@ -202,6 +202,8 @@ The R36S is the successor of the R35S, which is a clone of the Powkiddy RGB20S, 
 
 # R36S Clone / Revision
 
+[<img src="https://i.imgur.com/YQQqPRY.jpg"  width="300" />](https://i.imgur.com/YQQqPRY.jpg)
+
 In June of 2024, vendor(s) on aliexpress were sending out new R36S clones (backlabel is R35S+ or R36S+) with a few differences to the original R36S. There are discussions on reddit [here](https://www.reddit.com/r/R36S/comments/1dpxh14/new_r36s_update_the_r36s_modelsare_a_major/), [here](https://www.reddit.com/r/R36S/comments/1dex50s/new_frost_r36s/) and [here](https://www.reddit.com/r/R36S/comments/1duca26/those_new_r36s_clones_have_a_green_led/) about these newer devices. Known changes are:
 
 * The holes around the joysticks are smaller
