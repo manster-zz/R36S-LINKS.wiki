@@ -145,7 +145,7 @@ There's also at least one .
 
 ***
 
-# Different Boxes and Labels
+# Different Packaging - Boxes - Labels - Sellers
 
 > [!NOTE]
 > The R36S has different manufacturers across china. Some devices get shipped without screen protector, quality control sticker and the back sticker. Earlier models even had a typo on the back label, Consoie instead of Console.
@@ -182,7 +182,8 @@ Thanks to [AeolusUX (u/norucus)](https://www.reddit.com/user/norucus/) for helpi
 | GAME CONSOLE #4          |[<img src="https://i.imgur.com/3Tus8DC.jpeg" height="150">](https://i.imgur.com/3Tus8DC.jpeg)| | |
 | HANDHELD GAMECONSOLE          |[<img src="https://i.imgur.com/qt0JU89.jpeg" height="150">](https://i.imgur.com/qt0JU89.jpeg)|[<img src="https://i.imgur.com/FTgFz3J.png" width="200">](https://i.imgur.com/FTgFz3J.png)| |
 | POCKET BOY          |[<img src="https://i.imgur.com/dIYiL8X.jpeg" height="150">](https://i.imgur.com/dIYiL8X.jpeg)|[<img src="https://i.imgur.com/qIkqTUD.jpeg" width="200">](https://i.imgur.com/qIkqTUD.jpeg)| Packaging from GameCove |
-| LTAB / LTB01 GAMING CONSOLE          |[<img src="https://i.imgur.com/16Nqoas.jpeg" height="150">](https://i.imgur.com/16Nqoas.jpeg) [<img src="https://github.com/user-attachments/assets/b82f1567-6a96-4335-b3fa-7245f9095785" height="150">](https://github.com/user-attachments/assets/b82f1567-6a96-4335-b3fa-7245f9095785)| |Packaging from LTAB Gaming Hub|
+| LTAB / LTB01 GAMING CONSOLE          |[<img src="https://i.imgur.com/16Nqoas.jpeg" height="150">](https://i.imgur.com/16Nqoas.jpeg) [<img src="https://github.com/user-attachments/assets/b82f1567-6a96-4335-b3fa-7245f9095785" height="150">](https://github.com/user-attachments/assets/b82f1567-6a96-4335-b3fa-7245f9095785)|[<img src="https://github.com/user-attachments/assets/49fc33a1-f128-4189-8fb6-041e72b042f8" width="200">](https://github.com/user-attachments/assets/49fc33a1-f128-4189-8fb6-041e72b042f8)
+ |Packaging from LTAB Gaming Hub|
 | GAME CONSOLE ("GO")         |[<img src="https://i.imgur.com/YQQqPRY.jpeg" width="150" >](https://i.imgur.com/YQQqPRY.jpeg)|[<img src="https://i.imgur.com/RF4y2MA.png" width="200">](https://i.imgur.com/RF4y2MA.png) | [The R36S Clone](https://github.com/manster-zz/R36S-LINKS/wiki/The-R36S#r36s-clone--revision) gets shipped in these according to reddit and aliexpress reviews. (07/2024)|
 
 If you have a new one, or one of the missing back labels, please [share them here](https://www.reddit.com/r/R36S/comments/1dssln7/every_different_r36s_box_and_label_i_could_find/).
