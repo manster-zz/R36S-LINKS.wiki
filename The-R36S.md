@@ -246,6 +246,11 @@ Predecessor of the R36S. The [R35S](https://www.youtube.com/watch?v=sM7tBkRTWUY)
 
 # More Clones or Similar Devices
 
+
+### Handheld Devices With The Rockchp RK3326 SoC
+
+[<img src="https://manster-zz.github.io/RK3326/assets/logo.png"  width="300" />](https://manster-zz.github.io/RK3326/)
+
 ### R40S
 
 Release date: 06 / 2024
