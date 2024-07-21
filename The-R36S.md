@@ -277,7 +277,7 @@ Release date: ?
 
 <a href="https://www.youtube.com/watch?v=3u4qIIVUEL8" target="_blank"><img src="http://img.youtube.com/vi/3u4qIIVUEL8/0.jpg" alt="IMAGE ALT TEXT HERE" width="300" /></a>
 
-## 030S
+## O30S
 
 Horizontal device, board says R30S twice.
 
