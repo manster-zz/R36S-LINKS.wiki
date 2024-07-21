@@ -283,6 +283,10 @@ Horizontal device, board says R30S twice.
 
 Release date: 07 / 2024
 
-<a href='https://github.com/manster-zz/R36S-LINKS/assets/876960/826b8abc-fe7a-4eb6-8850-d0c33a21fc25'><img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/826b8abc-fe7a-4eb6-8850-d0c33a21fc25"  width="300" /></a>
-
-<a href="https://www.youtube.com/watch?v=T89W3hx8vJo" target="_blank"><img src="http://img.youtube.com/vi/T89W3hx8vJo/0.jpg" alt="IMAGE ALT TEXT HERE" width="300" /></a>
+<table>
+  <tr>
+    <td><a href='https://github.com/manster-zz/R36S-LINKS/assets/876960/826b8abc-fe7a-4eb6-8850-d0c33a21fc25'><img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/826b8abc-fe7a-4eb6-8850-d0c33a21fc25"  width="300" /></a></td>
+    <td><a href="https://www.youtube.com/watch?v=T89W3hx8vJo" target="_blank"><img src="http://img.youtube.com/vi/T89W3hx8vJo/0.jpg" alt="IMAGE ALT TEXT HERE" width="300" /></a></td>
+    <td><a href='https://www.youtube.com/watch?v=ZnnaYYJaiP8'><img src="http://img.youtube.com/vi/ZnnaYYJaiP8/0.jpg"  width="300" /></a></td>
+  </tr>
+</table>
