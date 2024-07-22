@@ -180,7 +180,7 @@ Read [this thread](https://www.reddit.com/r/SBCGaming/comments/18dbyxe/r36s_left
 # Games Not Saving
 Bad rom dumps can cause this (stock sd cards).
 
-Can also be a user error like not shutting down the device correctly whick causes problems with the auto-save feature.
+Can also be a user error like not shutting down the device correctly which causes problems with the auto-save feature.
 
 ***
 
