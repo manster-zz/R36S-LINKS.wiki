@@ -31,3 +31,7 @@
 ***
 
 ### [Best handheld screen resolution for retro gaming](https://docs.google.com/spreadsheets/d/1n60netUozRP8tDVTzMXORsa8BSzfBiLsUHkBffeDAT4/edit?gid=0#gid=0)
+
+***
+
+### [A guide to choosing a handheld, depending on your budget](https://new.reddit.com/r/SBCGaming/comments/1e8ti58/a_guide_to_choosing_a_handheld_depending_on_your/)
