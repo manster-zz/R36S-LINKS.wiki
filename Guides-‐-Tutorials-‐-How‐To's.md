@@ -57,6 +57,10 @@ The **rg351mp-kernel.dtb** and **rk3326-r35s-linux.dtb** are the most important 
 
 ***
 
+### [Flashing/Installation Guide for ArkOS v2.0](https://ko-fi.com/post/Installation-Guide-for-ArkOS-v2-0-01272024-J3J6TVPH1) (by AeolusUX)
+
+***
+
 ### [My R36S user manual](https://1drv.ms/b/s!AiGazFXK2fBDk5l5n_7EKV8BMcrauQ) (by Clitch77)
 
 ***
@@ -65,7 +69,7 @@ The **rg351mp-kernel.dtb** and **rk3326-r35s-linux.dtb** are the most important 
 
 ***
 
-### [[FRENCH] R36S guide/wiki](https://doc.ubuntu-fr.org/r36s) (by Daebis/)
+### [[FRENCH] R36S guide/wiki](https://doc.ubuntu-fr.org/r36s) (by Daebis)
 </details>
 
 ***
