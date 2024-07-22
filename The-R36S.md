@@ -25,7 +25,7 @@
 </table>
 
 <details>
-<summary>High Resolution Phone Camera Photos</summary>
+<summary>Phone Camera Photos</summary>
 
 <table>
   <tr>
