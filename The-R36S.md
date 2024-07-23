@@ -212,6 +212,8 @@ In June of 2024, vendor(s) on aliexpress were sending out new R36S clones (backl
 * The buttons feel different
 * ?Green LED light instead of blue?
 
+It's unclear where/how those clones are sold. If you look at "Data Frog R36S" listings on aliexpress, and check the review pics, you can spot a few of these clones there.
+
 <table>
   <tr>
     <td><a href='https://github.com/manster-zz/R36S-LINKS/assets/876960/1661a96d-3235-4d27-8740-8073a3128bc4'><img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/1661a96d-3235-4d27-8740-8073a3128bc4"  width="200" /></a></td>
