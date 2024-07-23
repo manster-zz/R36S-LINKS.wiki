@@ -125,6 +125,8 @@ In case you didn't backup you original .dtb files, here's a link (**you need to 
 
 Tool to identify your screen version (backed up files needed): [Which Screen Do I Have?](https://aeolusux.github.io/ArkOS-R3XS/tools/dtbIdentify.htm)
 
+> "device tree blob" - They indicate to the actual driver the location and type of the display hardware (and everything else in the system), because there's no automatic discovery on ARM platforms ([source](https://www.reddit.com/r/SBCGaming/comments/1e9o5nc/comment/lemam7s/?utm_source=share&utm_medium=web3x&utm_name=web3xcss&utm_term=1&utm_content=share_button))
+
 ***
 
 # Different Colors
@@ -143,10 +145,6 @@ Tool to identify your screen version (backed up files needed): [Which Screen Do 
 | Transparent Green| <a href='https://github.com/user-attachments/assets/05384828-f048-49c9-8d4f-d969c28633e1'><img src="https://github.com/user-attachments/assets/05384828-f048-49c9-8d4f-d969c28633e1"  width="200"/></a> | |sold by 3C MOKER STORE on aliexoress - first seen in July 2024|
 | ? | <a href='https://github.com/manster-zz/R36S-LINKS/wiki/Unreleased-color'><img src="https://private-user-images.githubusercontent.com/876960/350439323-4c1de294-da8b-4e80-af23-ec1ddadec357.jpg?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjE0OTQxMTIsIm5iZiI6MTcyMTQ5MzgxMiwicGF0aCI6Ii84NzY5NjAvMzUwNDM5MzIzLTRjMWRlMjk0LWRhOGItNGU4MC1hZjIzLWVjMWRkYWRlYzM1Ny5qcGc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQwNzIwJTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MDcyMFQxNjQzMzJaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT0yNTVhMjExYjUxZTM1ZDUyNTJjODUwNWIwYTY3ZmMyNjVmYjc3YjFlOTc1YzM0ZmZjMDQzZjhhODk2NTNkMjk2JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCZhY3Rvcl9pZD0wJmtleV9pZD0wJnJlcG9faWQ9MCJ9._mPYdyGtAtpSZxe6IiyLi-i1BGvNcYTcUcjuJg-2vgo"  width="200"/></a> | |[unreleased color](https://github.com/manster-zz/R36S-LINKS/wiki/Unreleased-color)|
 
-
-
-
-
 ***
 
 # Different Packaging - Boxes - Labels - Sellers
@@ -163,8 +161,6 @@ Thanks to [AeolusUX (u/norucus)](https://www.reddit.com/user/norucus/) for helpi
 > This varies from manufacturer to manufacturer.
 
 [<img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/e81e2117-a713-4b7c-b9fe-1afc64d591d9"  width="200" />](https://github.com/manster-zz/R36S-LINKS/assets/876960/e81e2117-a713-4b7c-b9fe-1afc64d591d9)
-
-
 
 ***
 
