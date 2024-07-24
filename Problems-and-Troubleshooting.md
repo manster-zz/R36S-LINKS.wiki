@@ -1,6 +1,5 @@
 # Table of Contents
-- [Black Screen With Backlight](#black-screen-with-backlight)
-- [Black Screen Without Backlight](#black-screen-without-backlight)
+- [Black Screen](#black-screen)
 - [Stuck On The Bootlogo](#stuck-on-the-bootlogo)
 - [Stuck During Loading Emulationstation](#stuck-during-loading-emulationstation)
 - [White Lines](#white-lines)
@@ -8,6 +7,7 @@
 - [Themes Keep Disappearing](#themes-keep-disappearing)
 - [Stuck on Boot](#stuck-on-boot)
 - [Stuck in RetroArch](#stuck-in-retroarch)
+- [No Gamepads Detected](#no-gamepads-detected)
 - [Joystick Problems - Stick Drift](#joystick-problems---stick-drift)
 - [Games Not Saving](#games-not-saving)
 - [Emulator Settings Keep Resetting](#emulator-settings-keep-resetting)
@@ -19,7 +19,14 @@
 
 ***
 
-# Black Screen With Backlight
+# Black Screen
+<table>
+  <tr>
+    <td><a href='https://www.reddit.com/r/SBCGaming/comments/1bz5e80/r36s_black_screen_and_speaker_popping/'><img src="https://github.com/user-attachments/assets/8644fe06-4180-44fc-abd6-69ccc37127b8"  width="300" /></a></td>
+    <td><a href='https://www.reddit.com/r/R36S/comments/1ctk89s/broken_device/'><img src="https://github.com/user-attachments/assets/6ef115d2-a4be-4bf4-981f-3e8fbdefa7e0"  width="300" /></a></td>
+  </tr>
+</table>
+
 ## Cause
 Wrong "device tree blob" files (.dtb) in the BOOT partition. There are at least 5 different screen versions for the R36S.
 
@@ -28,15 +35,7 @@ You need to use the correct .dtb files. After flashing your desired Custom Firmw
 
 In case you didn't backup you original .dtb files, here's a link (**you need to re-flash every time you try a different panel**): [R36S-Device Tree Blob](https://github.com/AeolusUX/R36S-DTB)
 
-***
 
-# Black Screen Without Backlight
-## Cause
-
-No TF1 (OS) SD card detected (could be a defective card)
-
-## Solution
-Insert or change the [SD card](https://github.com/manster-zz/R36S-LINKS/wiki/Compatibility-Lists#sd-cards).
 
 ***
 
@@ -164,9 +163,20 @@ Reboot the device and hold B to enter "Boot and Recovery Tools" (BaRT) and choos
 <table>
   <tr>
     <td><a href='https://github.com/user-attachments/assets/d528274f-7df7-4269-afe2-cb7f9f004c74'><img src="https://github.com/user-attachments/assets/d528274f-7df7-4269-afe2-cb7f9f004c74"  width="300" /></a></td>
-    <td>Hold B button during boot to enter this menu</td>
+    <td>Hold B button during boot to enter this menu (ArkOS)</td>
   </tr>
 </table>
+
+***
+
+# No Gamepads Detected
+<a href='https://www.reddit.com/r/R36S/comments/1cmg10p/no_gamepads_detected/'><img src="https://github.com/user-attachments/assets/a729ebfa-4e15-40e0-a822-55b7bbe93783"  width="300"/></a>
+
+## Cause
+Another SD card problem
+
+## Solution
+Change the [SD Card](https://github.com/manster-zz/R36S-LINKS/wiki/Compatibility-Lists#sd-cards)
 
 ***
 
