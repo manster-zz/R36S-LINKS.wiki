@@ -1,11 +1,12 @@
 # Table of Contents
 - [Black Screen With Backlight](#black-screen-with-backlight)
 - [Black Screen Without Backlight](#black-screen-without-backlight)
-- [Stuck On This Bootlogo](#stuck-on-this-bootlogo)
+- [Stuck On The Bootlogo](#stuck-on-the-bootlogo)
 - [Stuck During Loading Emulationstation](#stuck-during-loading-emulationstation)
 - [White Lines](#white-lines)
 - [Small Blinking Line](#small-blinking-line--blinking-cursor)
 - [Themes Keep Disappearing](#themes-keep-disappearing)
+- [Stuck on Boot](#stuck-on-boot)
 - [Stuck in RetroArch](#stuck-in-retroarch)
 - [Joystick Problems - Stick Drift](#joystick-problems---stick-drift)
 - [Games Not Saving](#games-not-saving)
@@ -39,7 +40,7 @@ Insert or change the [SD card](https://github.com/manster-zz/R36S-LINKS/wiki/Com
 
 ***
 
-# Stuck On This Bootlogo
+# Stuck On The Bootlogo
 <table>
   <tr>
     <td><a href='https://github.com/user-attachments/assets/3180a4d5-449a-4f72-8d3a-c1ff0f22b599'><img src="https://github.com/user-attachments/assets/3180a4d5-449a-4f72-8d3a-c1ff0f22b599"  width="300" /></a></td>
@@ -82,7 +83,7 @@ Change the [SD Card](https://github.com/manster-zz/R36S-LINKS/wiki/Compatibility
 </table>
 
 ## Cause
-Battery is empty. It says something like "Low voltage" if you look closely.
+Battery is empty. It says something like "Voltage level" if you look closely.
 
 ## Solution
 Charge the device with a 5V 1.5A-2A adapter and a USB-A to USB-C cable. Charging via Computer/Laptop USB ports also works fine.
@@ -124,6 +125,18 @@ SD card problem - SD card is slowly corrupting/dying
 ## Solution
 Change the [SD Card](https://github.com/manster-zz/R36S-LINKS/wiki/Compatibility-Lists#sd-cards)
 
+![ca2bmdmwctub1]()
+
+***
+
+# Stuck on Boot
+<a href='https://www.reddit.com/r/SBCGaming/comments/17a6bws/rk3326_handheld_troubleshoot/'><img src="https://github.com/user-attachments/assets/9a31b394-cca8-4d66-9ed3-6d2c929f5e24"  width="300" /></a>
+
+## Cause
+Another SD card problem
+
+## Solution
+Change the [SD Card](https://github.com/manster-zz/R36S-LINKS/wiki/Compatibility-Lists#sd-cards)
 
 ***
 
