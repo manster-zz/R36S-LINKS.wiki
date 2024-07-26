@@ -60,8 +60,25 @@ Every other Emulator Project (too many to list)!
 
 [Blogoodf](https://www.youtube.com/@Blogoodf)
 
-
 [TechAntics](https://www.youtube.com/@mytechantics/featured)
+
+[MalmerDK](https://www.youtube.com/@MalmerDK)
+
+[HyperPlay RPG](https://www.youtube.com/@hyperplayrpg)
+
+[MeTube GLVZ](https://www.youtube.com/@metubeglvz)
+
+[2 LOUD Tech](https://www.youtube.com/@2LoudTech)
+
+[Arcade Fun](https://www.youtube.com/@ArcadeFunBR)
+
+[Justin C](https://www.youtube.com/@justinc8157)
+
+[MarkozArte](https://www.youtube.com/@MarkozArte)
+
+
+
+[]()
 
 ## Guides and more
 
@@ -75,7 +92,7 @@ ElVickz
 
 Daebis
 
-u/FreshNoobAcc
+FreshNoobAcc
 
 Tech Tactician
 
@@ -112,6 +129,32 @@ ourigen
 ridgekuhn 
 
 lenord
+
+sniper257
+
+potatowalrus 
+
+Snoo74895
+
+ClerkOver3397
+
+KST-aka-Giga_Chad 
+
+paulosincos 
+
+DystopiaXP
+
+Skromnjaga
+
+gendou_neoretrogamer 
+
+natecubed
+
+kingElec
+
+WWWWWWVWWWWWWWWWWWWV
+
+Mysterious-Still-787
 
 
 
