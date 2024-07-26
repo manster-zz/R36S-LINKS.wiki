@@ -35,7 +35,7 @@ There have also been [reports](https://www.reddit.com/r/R36S/comments/1crogee/pe
 Use quality/branded microSD cards. Please refer to the [SD Card](https://github.com/manster-zz/R36S-LINKS/wiki/Compatibility-Lists#sd-cards) section and [Compatibility List](https://github.com/manster-zz/R36S-LINKS/wiki/Compatibility-Lists#r3xs-tf2-microsd-card-and-wifi-dongle-compatibility-list).
 
 >[!NOTE]
-> Not every card will work in the TF2 slot,
+> Not every card will work in the TF2 slot.
 
 ***
 
