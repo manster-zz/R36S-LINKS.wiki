@@ -52,6 +52,8 @@ ROCKNIX [![GitHub Release](https://img.shields.io/github/v/release/ROCKNIX/distr
 [![](https://i.imgur.com/pXxojUo.png)](https://www.reddit.com/r/R36S/)
 
 ### [r/R36S](https://www.reddit.com/r/R36S/)
+### [r/SBCGaming](https://www.reddit.com/r/SBCGaming/)
+
 
 ***
 
