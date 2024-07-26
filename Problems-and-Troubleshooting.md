@@ -125,7 +125,7 @@ Can happen after upgrading
 Wrong card setting in the menu
 
 ## Solution
-Re-flash the [SD Card](https://github.com/manster-zz/R36S-LINKS/wiki/Compatibility-Lists#sd-cards), or change the rom card slot via a script. Read the comments in [this thread](https://www.reddit.com/r/R36S/comments/1bz2l05/blinking_cursor_top_left_after_flashing_new_sd/) for a possible solution.
+Re-flash the TF1 OS [SD Card](https://github.com/manster-zz/R36S-LINKS/wiki/Compatibility-Lists#sd-cards), or change the rom card slot via a script. Read the comments in [this thread](https://www.reddit.com/r/R36S/comments/1bz2l05/blinking_cursor_top_left_after_flashing_new_sd/) for a possible solution.
 
 ***
 
