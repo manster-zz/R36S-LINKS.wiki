@@ -23,8 +23,8 @@ A patch applied to ROMs to bypass anti-piracy measures and allow the game to run
 **Backlight**  
 A light source behind the screen that enhances visibility, especially useful for playing in low-light conditions.
 
-**BIOS (Basic Input/Output System)**  
-Firmware used to initialize and test hardware components and load the operating system or main firmware.
+**BIOS Files**  
+Firmware files required by emulators to replicate the behavior of original hardware systems. BIOS (Basic Input/Output System) files contain essential code for system initialization and hardware control. They are used to enable compatibility and proper functioning of games and software on emulators by providing the necessary low-level system functions.
 
 **Bootloader**  
 A small program that loads the main operating system or firmware of a device.
@@ -51,6 +51,9 @@ An analog video signal format that combines video data into a single channel.
 **D-Pad (Directional Pad)**  
 A flat, typically four-way directional controller found on most handheld consoles.
 
+**Distro (Distribution)**  
+A packaged version of an operating system that includes the core OS along with additional software, tools, and configurations. In the context of retro gaming, a distro often refers to a customized Linux distribution designed for emulation, such as RetroPie or Lakka, providing a ready-to-use environment for running games and emulators.
+
 **Dumping**  
 The process of copying a game or system's data to a digital file.
 
@@ -62,6 +65,9 @@ A device that provides additional ports and charging capabilities for handheld c
 
 ## E
 
+**EASYROM Partition**  
+A pre-configured storage partition on a device or SD card designed for easy management and organization of ROMs, emulators, and related files. It simplifies the setup process for retro gaming systems, allowing users to quickly access and run their games.
+
 **Emulator**  
 Software that mimics the hardware of a retro console, allowing games to be played on different devices.
 
@@ -72,6 +78,9 @@ A popular graphical frontend for emulators, media players, and other application
 A type of flash storage used in some handheld devices.
 
 ## F
+
+**Fast Forward**  
+A feature in emulators that increases the game speed beyond its normal rate. Used to quickly skip through slower or repetitive sections of a game, it allows players to progress faster by temporarily accelerating the gameplay.
 
 **Firmware**  
 The permanent software programmed into a device's read-only memory, controlling its basic functions.
@@ -101,14 +110,17 @@ A visual interface that allows users to interact with electronic devices through
 
 ## H
 
-**Homebrew**  
-Software created by hobbyists and developers for a closed platform, often used on retro handhelds.
+**HDMI (High-Definition Multimedia Interface)**  
+A digital interface used to transmit audio and video data.
 
 **HLE (High-Level Emulation)**  
 An emulation technique that mimics the behavior of the original hardware rather than replicating it exactly.
 
-**HDMI (High-Definition Multimedia Interface)**  
-A digital interface used to transmit audio and video data.
+**Homebrew**  
+Software created by hobbyists and developers for a closed platform, often used on retro handhelds.
+
+**Hotkey**  
+A keyboard or controller shortcut that performs a specific function or command in software or games. Hotkeys are often used to quickly save states, load states, take screenshots, or access menus in emulators and other applications.
 
 ## I
 
@@ -118,6 +130,9 @@ A type of LCD with better color reproduction and viewing angles compared to stan
 **Input Lag**  
 The delay between a user input and the corresponding action occurring on screen.
 
+**Integer Scaling**  
+A method of resizing images or video by scaling each pixel to a whole number multiple of its original size. This technique preserves the sharpness and clarity of the original graphics, avoiding blurriness and artifacts often associated with non-integer scaling, making it ideal for retro games on modern high-resolution displays.
+
 ## J
 
 **Jailbreak**  
@@ -125,6 +140,11 @@ The process of removing restrictions imposed by the device manufacturer to allow
 
 **Joystick**  
 A control device that can be tilted in various directions to control a game.
+
+## K
+
+**Kernel**  
+The core component of an operating system that manages system resources and communication between hardware and software. The kernel handles tasks such as memory management, process scheduling, and hardware device control, providing a foundation for all other software on the device.
 
 ## L
 
@@ -164,14 +184,17 @@ The original bootloader for the Nintendo DS, often referenced in modding communi
 
 ## O
 
+**OLED (Organic Light Emitting Diode)**  
+A type of display technology known for its high contrast ratios and vibrant colors.
+
 **Open Source**  
 Software with source code that anyone can inspect, modify, and enhance.
 
 **Overclocking**  
 Increasing a handheld's clock speed beyond its factory setting to boost performance.
 
-**OLED (Organic Light Emitting Diode)**  
-A type of display technology known for its high contrast ratios and vibrant colors.
+**Overlays**  
+Graphical elements or images that are displayed on top of the main screen content in emulators or gaming interfaces. They can be used to enhance the visual experience by adding custom borders, button guides, or additional information without modifying the underlying game or application display.
 
 ## P
 
@@ -194,14 +217,26 @@ A feature that allows players to save their game progress instantly, often used 
 **Raspberry Pi**  
 A popular single-board computer often used in DIY handheld projects.
 
+**Release**  
+The official launch or distribution of a game, software, or hardware to the public. In the context of retro handhelds, a release can refer to the availability of a new game, firmware update, emulator, or hardware model.
+
+**RetroArch**  
+A popular open-source frontend for emulators, game engines, and media players. It provides a unified interface for running various emulators, allowing users to configure settings, load games, and manage save states through a single platform. RetroArch supports a wide range of retro gaming systems and is highly customizable.
+
+**RetroArch Emulator Cores**  
+Modular software components within RetroArch that emulate the hardware of various gaming consoles. Each core corresponds to a specific console or platform, such as SNES, NES, or PlayStation, allowing RetroArch to run games from multiple systems through a unified interface. Users can download, configure, and switch between different cores as needed.
+
+**RetroPie**  
+A software package for the Raspberry Pi that allows for the emulation of various retro gaming consoles.
+
+**RK3326**  
+A system-on-a-chip (SoC) developed by Rockchip, commonly used in retro handheld gaming consoles. It features a quad-core ARM Cortex-A35 CPU and a Mali-G31 MP2 GPU, providing the necessary performance for running various emulators and retro games efficiently.
+
 **ROMs (Read-Only Memory)**  
 Digital copies of games or software originally stored on cartridges or other media. Used by emulators to replicate the experience of playing on original hardware. ROMs contain the exact data from the original game or software, enabling playback on various devices.
 
 **ROM Hack**  
 A modification of a game's original ROM file to alter graphics, gameplay, levels, dialogue, or other elements. Often created by fans to fix bugs, add new content, or completely transform the original game experience. ROM hacks require an emulator to play.
-
-**RetroPie**  
-A software package for the Raspberry Pi that allows for the emulation of various retro gaming consoles.
 
 **RGB (Red, Green, Blue)**  
 A color model used for displays and lighting, providing vibrant and accurate color reproduction.
@@ -211,17 +246,29 @@ A color model used for displays and lighting, providing vibrant and accurate col
 **Save State**  
 A feature in emulators that saves the exact state of a game at a particular moment, allowing it to be resumed later.
 
-**Shell**  
-The outer casing of a handheld device.
-
 **SBC (Single Board Computer)**  
-A complete computer built on a single circuit board, often used in DIY handheld projects.
+A complete computer built on a single circuit board, integrating the CPU, memory, and other essential components. SBCs are often used in DIY retro handheld projects and emulation setups due to their compact size, affordability, and versatility.
+
+**Scaler**  
+A device or software that converts a video signal to a different resolution.
+
+**Scraping**  
+The process of automatically collecting metadata and media (such as cover art, game descriptions, and ratings) for ROMs from online databases. Scraping enhances the user interface of emulators and front-ends by providing detailed information and visuals for each game, making it easier to organize and browse the game library.
 
 **Screen Tearing**  
 A visual artifact in video where frames are not properly aligned, causing a tearing effect.
 
-**Scaler**  
-A device or software that converts a video signal to a different resolution.
+**Shaders**  
+Programs used in emulators to apply graphical effects and transformations to the game display. Shaders can enhance the visual quality by simulating CRT monitor effects, adjusting colors, smoothing pixel edges, and adding other visual enhancements to replicate the look and feel of original hardware or to improve aesthetics on modern displays.
+
+**Shell**  
+The outer casing of a handheld device.
+
+**SSH (Secure Shell)**  
+A protocol for securely accessing and managing devices over a network. SSH is commonly used to remotely connect to and control single-board computers (SBCs) or other networked devices, providing a secure channel for command-line interface operations.
+
+**Syncthing**  
+An open-source, continuous file synchronization program that securely synchronizes files between devices over a local network or the internet. Often used to keep game saves, ROMs, and other files up-to-date across multiple retro handhelds or computers.
 
 ## T
 
@@ -277,13 +324,7 @@ A graphical user interface developed by Sony for the PlayStation series and othe
 **Y Cable**  
 A type of cable with one connector at one end and two connectors at the other, often used for charging and data transfer simultaneously.
 
-**YUV (Luminance and Chrominance)**  
-A color encoding system used in video and image processing.
-
 ## Z
 
 **Zero Lag**  
 Refers to the ideal of having no input delay in a gaming setup, crucial for fast-paced games.
-
-**Z-Axis**  
-In 3D gaming, the axis representing depth, allowing for three-dimensional movement.
