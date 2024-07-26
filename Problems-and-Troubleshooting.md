@@ -144,7 +144,7 @@ SD card problem - SD card is slowly corrupting/dying
 ## Solution
 Change the [SD Card](https://github.com/manster-zz/R36S-LINKS/wiki/Compatibility-Lists#sd-cards)
 
-![ca2bmdmwctub1]()
+
 
 ***
 
