@@ -12,6 +12,8 @@
 
 ### [Custom Themes and french Emulationstation translation](https://github.com/chronoss09/Theme-retro-consoles) (by chronoss09)
 
+### [Alekfull-Solo for ArkOS](https://www.youtube.com/watch?v=dVBRjZcsfu0) (by AeolusUX)
+
 ***
 # Bootlogos and Loading Screens
 >[!TIP]
@@ -55,6 +57,14 @@
 
 ### [That's mine :)](https://www.reddit.com/r/R36S/comments/1apr1o2/comment/kq86jxg/)
 <a href='https://www.reddit.com/r/R36S/comments/1apr1o2/comment/kq86jxg/'><img src="https://preview.redd.it/some-free-alternative-logo-pics-v0-p1a4b5mkpcic1.png?width=640&format=png&auto=webp&s=db90f1e04f58a154402de8e87f7ac4e000ee29d3"  width="300" /></a>
+
+### [R36S Arkos "Yoshi's island" Boot custom image](https://www.reddit.com/r/R36S/comments/1e8b726/r36s_arkos_yoshis_island_boot_custom_image/)
+<a href='https://www.reddit.com/r/R36S/comments/1e8b726/r36s_arkos_yoshis_island_boot_custom_image/'><img src="https://github.com/user-attachments/assets/87e2b606-a68f-45d7-9864-4d4839e54362"  width="300" /></a>
+
+### [I wanted to make a more "serious" home screen](https://new.reddit.com/r/R36S/comments/1drcwwb/i_wanted_to_make_a_more_serious_home_screen/)
+<a href='https://new.reddit.com/r/R36S/comments/1drcwwb/i_wanted_to_make_a_more_serious_home_screen/'><img src="https://github.com/user-attachments/assets/bd6565e4-7afa-43c3-b529-05a569f61939"  width="300" /></a>
+
+
 
 ***
 
