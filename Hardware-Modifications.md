@@ -184,6 +184,9 @@
   </tr>
 </table>
 
+Download Template Here:
+<a href='https://www.behance.net/gallery/204114781/R36S-Grip-Template'><img src="https://github.com/user-attachments/assets/3755d003-adaa-4261-875b-247e7ba3edf9"  width="300"/></a>
+
 ### [Highlight Buttons and Slots with marker](https://doc.ubuntu-fr.org/r36s#modifications_hardware)
 
 <a href='https://i.imgur.com/2hxVCQP.jpeg'><img src="https://github.com/user-attachments/assets/18e27be9-1768-4c12-9912-f9e7e8734505"  width="300"/></a>
