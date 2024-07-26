@@ -1,4 +1,5 @@
 # Table of Contents
+- [Stock SD Cards]()
 - [Black Screen](#black-screen)
 - [Stuck On The Bootlogo](#stuck-on-the-bootlogo)
 - [Stuck During Loading Emulationstation](#stuck-during-loading-emulationstation)
@@ -14,8 +15,27 @@
 
 ***
 
+# Stock SD Cards
 >[!CAUTION]
-> ⚠️ The stock microSD cards cause a lot of problems and can get corrupted/defect any time. Change them as soon as possible. Please refer to the [SD Card](https://github.com/manster-zz/R36S-LINKS/wiki/Compatibility-Lists#sd-cards) section and [Compatibility List](https://github.com/manster-zz/R36S-LINKS/wiki/Compatibility-Lists#r3xs-tf2-microsd-card-and-wifi-dongle-compatibility-list).
+> ⚠️ The stock microSD cards (those that get shipped with the device) cause a lot of problems and can get corrupted/defect any time. They are very cheap quality and unreliable. Change them as soon as possible.
+
+<table>
+  <tr>
+    <td><a href='https://github.com/user-attachments/assets/0cb717d5-66d0-47c9-b6b7-fadbb7df7160'><img src="https://github.com/user-attachments/assets/4f2dd0fc-f3c0-4197-bcd7-a58a6971d748"  width="300"/></a></td>
+    <td><a href='https://github.com/user-attachments/assets/46411d26-48aa-434f-ba22-5c26140ffb38'><img src="https://github.com/user-attachments/assets/70047f0b-be88-4284-a9ba-73a20f0779d5"  width="300" /></a></td>
+  </tr>
+</table>
+
+There have also been [reports](https://www.reddit.com/r/R36S/comments/1crogee/people_here_who_didnt_change_the_original_sd_card/) of these cheap cards overheating and destroying the screen.
+
+## Solution
+
+<a href='https://github.com/user-attachments/assets/2fa39b10-dbff-4f31-a09e-ebaae18a6e45'><img src="https://github.com/user-attachments/assets/2fa39b10-dbff-4f31-a09e-ebaae18a6e45"  width="300"/></a>
+
+Use quality/branded microSD cards. Please refer to the [SD Card](https://github.com/manster-zz/R36S-LINKS/wiki/Compatibility-Lists#sd-cards) section and [Compatibility List](https://github.com/manster-zz/R36S-LINKS/wiki/Compatibility-Lists#r3xs-tf2-microsd-card-and-wifi-dongle-compatibility-list).
+
+>[!NOTE]
+> Not every card will work in the TF2 slot,
 
 ***
 
