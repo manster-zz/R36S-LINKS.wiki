@@ -46,8 +46,11 @@ ROCKNIX [![GitHub Release](https://img.shields.io/github/v/release/ROCKNIX/distr
 ### [Problems and Troubleshooting](https://github.com/manster-zz/R36S-LINKS/wiki/Problems-and-Troubleshooting)
 ### [Hardware Modifications](https://github.com/manster-zz/R36S-LINKS/wiki/Hardware-Modifications)
 ### [Misc Links and Other Handhelds](https://github.com/manster-zz/R36S-LINKS/wiki/Misc-Links-and-Other-Handhelds)
+### [Credits & Thanks](https://github.com/manster-zz/R36S-LINKS/wiki/Credits-&-Thanks)
+### [Glossary](https://github.com/manster-zz/R36S-LINKS/wiki/Glossary)
 
 ***
+
 [![](https://i.imgur.com/pXxojUo.png)](https://www.reddit.com/r/R36S/)
 
 ### [r/R36S](https://www.reddit.com/r/R36S/)
