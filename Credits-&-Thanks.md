@@ -1,4 +1,4 @@
-# I would like to say thanks to all the people, teams, developers, projects and communities in this section! Please pardon me if I have not acknowledged any individuals, teams, or projects involved.
+#  In this section I would like to say thanks to all contributors, teams, developers, projects and communities! Please pardon me if I have not acknowledged any individuals, teams, or projects involved.
 
 ## CFW
 
