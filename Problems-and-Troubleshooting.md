@@ -197,10 +197,12 @@ Reboot the device and hold B to enter "Boot and Recovery Tools" (BaRT) and choos
 <a href='https://www.reddit.com/r/R36S/comments/1cmg10p/no_gamepads_detected/'><img src="https://github.com/user-attachments/assets/a729ebfa-4e15-40e0-a822-55b7bbe93783"  width="300"/></a>
 
 ## Cause
-Another SD card problem
+Wrong .dtb files
+
+Or a SD card problem
 
 ## Solution
-Change the [SD Card](https://github.com/manster-zz/R36S-LINKS/wiki/Compatibility-Lists#sd-cards)
+Use the correct .dtb files or change the [SD Card](https://github.com/manster-zz/R36S-LINKS/wiki/Compatibility-Lists#sd-cards)
 
 ***
 
