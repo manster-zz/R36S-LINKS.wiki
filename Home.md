@@ -1,6 +1,4 @@
-<div align="center">🛠 Under Construction 🛠
-
-***
+<div align="center">
 
 # Welcome to the R36S Handheld Wiki!
 [![Hits](https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https%3A%2F%2Fgithub.com%2Fmanster-zz%2FR36S-LINKS%2Fwiki&count_bg=%2379C83D&title_bg=%23555555&icon=&icon_color=%23E7E7E7&title=Views+Daily%2FTotal&edge_flat=false)](https://hits.seeyoufarm.com)
@@ -66,9 +64,7 @@ ROCKNIX [![GitHub Release](https://img.shields.io/github/v/release/ROCKNIX/distr
 ***
 If you have any suggestions or questions, please contact me [here](https://www.reddit.com/user/_manster_/) or leave a message under [Discussions](https://github.com/manster-zz/R36S-LINKS/discussions). Thanks!
 
-***
 
-🛠 Under Construction 🛠
 </div>
 
 <!-- You found an easter egg!
