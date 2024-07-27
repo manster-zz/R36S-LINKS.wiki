@@ -117,7 +117,7 @@ Price: ~$40 (on aliexpress sale sometimes only around $25)
 # Different Display Panels / Screen Versions
 
 > [!CAUTION]
-> There are at least 5 different screen versions for the R36S that often cause problems while setting up the SD card with the Custom Firmware ([black screen](https://github.com/manster-zz/R36S-LINKS/wiki/Problems-and-Troubleshooting#black-screen-with-backlight)).
+> There are at least 5 different screen versions for the R36S that often cause problems while setting up the SD card with the Custom Firmware ([black screen](https://github.com/manster-zz/R36S-LINKS/wiki/Problems-and-Troubleshooting#black-screen)).
 
 You need to use the correct .dtb files. After flashing your desired Custom Firmware to the SD card and **BEFORE** booting up your device, delete the .dtb files in the BOOT partition and replace them with those from your original/stock SD card (see [Backup](https://github.com/manster-zz/R36S-LINKS/wiki/Guides-%E2%80%90-Tutorials-%E2%80%90-How%E2%80%90To's#backup-your-stock-sd-card)).
 
