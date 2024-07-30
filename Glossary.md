@@ -10,13 +10,8 @@ Straight from ChatGPT lol
 A control stick on a handheld device used to provide a range of motion inputs for controlling games.
 
 **Aspect Ratio**  
-The proportional relationship between a display's width and height, commonly 4:3 for retro games.
+The proportional relationship between a display's width and height.
 
-**Auto-Flash**  
-A feature that automatically detects and installs firmware updates.
-
-**AP (Anti-Piracy) Patch**  
-A patch applied to ROMs to bypass anti-piracy measures and allow the game to run correctly on emulators or flash carts.
 
 ## B
 
@@ -43,9 +38,6 @@ A modified version of the device's firmware that adds extra features or removes 
 **Cartridge Slot**  
 A physical slot on a handheld console for inserting game cartridges.
 
-**Composite Video**  
-An analog video signal format that combines video data into a single channel.
-
 ## D
 
 **D-Pad (Directional Pad)**  
@@ -56,9 +48,6 @@ A packaged version of an operating system that includes the core OS along with a
 
 **Dumping**  
 The process of copying a game or system's data to a digital file.
-
-**DMA (Direct Memory Access)**  
-A feature that allows certain hardware subsystems to access system memory independently of the CPU.
 
 **Docking Station**  
 A device that provides additional ports and charging capabilities for handheld consoles.
@@ -109,9 +98,6 @@ A display mode that shows images in shades of gray, commonly used in early handh
 A visual interface that allows users to interact with electronic devices through graphical icons and visual indicators.
 
 ## H
-
-**HDMI (High-Definition Multimedia Interface)**  
-A digital interface used to transmit audio and video data.
 
 **HLE (High-Level Emulation)**  
 An emulation technique that mimics the behavior of the original hardware rather than replicating it exactly.
@@ -178,9 +164,6 @@ A type of flash memory used for storing firmware and other data on a handheld de
 
 **Nostalgia**  
 A sentimental longing for the past, often driving interest in retro gaming.
-
-**NTR (Nintendo DS) Bootloader**  
-The original bootloader for the Nintendo DS, often referenced in modding communities.
 
 ## O
 
@@ -278,9 +261,6 @@ A type of LCD commonly used in older handheld devices, known for its fast respon
 **Translation Patch**  
 A file that changes the language of a game, often used to play games that were never released in one's native language.
 
-**Touchscreen**  
-A display that responds to touch input, allowing for direct interaction with the screen.
-
 **Trigger Buttons**  
 Buttons typically located on the top of a handheld device, used for actions such as shooting or accelerating.
 
@@ -320,9 +300,6 @@ An API for Xbox controllers, allowing for standardized input across different ga
 A graphical user interface developed by Sony for the PlayStation series and other devices.
 
 ## Y
-
-**Y Cable**  
-A type of cable with one connector at one end and two connectors at the other, often used for charging and data transfer simultaneously.
 
 ## Z
 
