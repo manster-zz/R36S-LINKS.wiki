@@ -4,23 +4,30 @@
 [![Hits](https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https%3A%2F%2Fgithub.com%2Fmanster-zz%2FR36S-LINKS%2Fwiki&count_bg=%2379C83D&title_bg=%23555555&icon=&icon_color=%23E7E7E7&title=Views+Daily%2FTotal&edge_flat=false)](https://hits.seeyoufarm.com)
 ***
 
-<a href='https://github.com/manster-zz/R36S-LINKS/assets/876960/a42bdd20-91c8-42c7-855d-c503d7848147'><img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/a42bdd20-91c8-42c7-855d-c503d7848147"  width="600"/></a></td>
+<a href='https://github.com/manster-zz/R36S-LINKS/assets/876960/a42bdd20-91c8-42c7-855d-c503d7848147'><img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/a42bdd20-91c8-42c7-855d-c503d7848147"  width="600"/></a>
 
 ***
 
 ![ezgif-2-37f55fee72](https://github.com/user-attachments/assets/15be54da-ab73-43be-aafa-8d4ce8ac910a)
 
-
 ***
 
 <table>
   <tr>
-    <td><a href='https://www.youtube.com/watch?v=myeSuR5mNCc'><img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/73075b7e-5fb5-4261-b2da-7170fe131b9a"  width="300"/></a></td>
-    <td><a href='https://www.youtube.com/watch?v=1JazW_Rf0Ko'><img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/c60fa8a3-5904-4bf7-9770-000b687f2eb4"  width="300"/></a></td>
-    <td><a href='https://retroready.nl/2023/11/21/r36s-review/'><img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/d7b93296-e57b-42fb-a066-90192fd37c74"  width="300"/></a></td>
-    <td><a href='https://www.youtube.com/watch?v=3t4qPmXnvTM'><img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/40f5f982-4089-478c-8bec-5ee6f01b9fba"  width="300"/></a></td>
+    <td><a href='https://www.youtube.com/watch?v=myeSuR5mNCc'><img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/73075b7e-5fb5-4261-b2da-7170fe131b9a"  width="400"/></a></td>
+    <td><a href='https://www.youtube.com/watch?v=1JazW_Rf0Ko'><img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/c60fa8a3-5904-4bf7-9770-000b687f2eb4"  width="400"/></a></td>
   </tr>
 </table>
+<table>
+  <tr>
+    <td><a href='https://retroready.nl/2023/11/21/r36s-review/'><img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/d7b93296-e57b-42fb-a066-90192fd37c74"  width="400"/></a></td>
+    <td><a href='https://www.youtube.com/watch?v=3t4qPmXnvTM'><img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/40f5f982-4089-478c-8bec-5ee6f01b9fba"  width="400"/></a></td>
+  </tr>
+</table>
+
+***
+
+<a href='https://github.com/user-attachments/assets/43d8c9d1-84d0-410c-b63e-3815bd54513b'><img src="https://github.com/user-attachments/assets/a7726d1e-e4a0-4086-b75d-b400c200f4bc"  width="300"/></a>
 
 ***
 
@@ -64,7 +71,8 @@ ROCKNIX [![GitHub Release](https://img.shields.io/github/v/release/ROCKNIX/distr
 ### [Retro Handhelds Discord](https://discord.gg/retrohandhelds)
 
 ***
-If you have any suggestions or questions, please contact me [here](https://www.reddit.com/user/_manster_/) or leave a message under [Discussions](https://github.com/manster-zz/R36S-LINKS/discussions). Thanks!
+
+If you have any suggestions or questions, please contact me [here](https://www.reddit.com/user/_manster_/) or leave a message under [Discussions](https://github.com/manster-zz/R36S-LINKS/discussions). I would be happy to receive feedback. Thanks!
 
 
 </div>
