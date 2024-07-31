@@ -4,8 +4,14 @@
 
 ## A
 
+**AmberELEC**  
+A Linux-based operating system designed for retro handheld gaming devices, particularly those based on the RK3326 chipset. AmberELEC offers a user-friendly interface, extensive emulator support, and customization options to optimize the retro gaming experience. It is a popular choice for devices like the Anbernic RG351 series.
+
 **Analog Stick**  
 A control stick on a handheld device used to provide a range of motion inputs for controlling games.
+
+**ArkOS**  
+A Linux-based operating system specifically designed for retro handheld gaming devices. ArkOS provides a user-friendly interface, robust emulation support, and various customization options to enhance the gaming experience. It is often used on devices like the RK3326-based handhelds.
 
 **Aspect Ratio**  
 The proportional relationship between a display's width and height.
