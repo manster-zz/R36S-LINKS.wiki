@@ -2,6 +2,7 @@
 - [General Guides](#general-guides)
 - [RetroArch Guides](#retroarch-guides)
 - [Transfering files via WiFi](#transfering-files-via-wifi)
+- [Transfering files via Android Phone](#transfering-files-via-android-phone)
 - [Cloud Saves- Syncthing and Backups](#cloud-saves--syncthing-and-backups)
 
 ***
@@ -44,6 +45,12 @@
 
 ***
 
+# Transfering files via Android Phone
+Thanks to No-Anywhere-8127 for this tip!
+
+>You can access R36S files on your android phone without WiFi or removing your SD card. When the R36S is connected as USB tethering, go to the network info under the options on R36S and take note of IP address omitting "/24". Then select enable remote service under the options. After these you can access your files with any android file manager with samba client using the IP address.
+
+***
 # Cloud Saves- Syncthing and Backups
 
 ### [ArkOS Syncthing](https://lenord.me/posts/syncthing_arkos/)
