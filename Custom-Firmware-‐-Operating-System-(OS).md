@@ -68,8 +68,9 @@
 [<img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/1ba003f0-4926-4add-885b-67c41cc1c1f6"  width="300"  />](https://github.com/christianhaitian/arkos/wiki)
 
 ### Download
-[![GitHub Release](https://img.shields.io/github/v/release/christianhaitian/arkos)](https://github.com/AeolusUX/ArkOS-R3XS?tab=readme-ov-file#download-links)
-#### https://github.com/christianhaitian/arkos/releases
+[![GitHub Release](https://img.shields.io/github/v/release/christianhaitian/arkos)](https://github.com/christianhaitian/arkos/wiki#download-links)
+#### https://github.com/christianhaitian/arkos/wiki#download-links
+#### https://www.reddit.com/r/SBCGaming/comments/18kztju/r36s_arkos_image_12152023/?
 ### Wiki / Documentation / FAQ / How-To
 #### https://github.com/christianhaitian/arkos/wiki
 
