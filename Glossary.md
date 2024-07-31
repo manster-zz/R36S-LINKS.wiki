@@ -1,8 +1,6 @@
-Straight from ChatGPT lol
+# Retro Handhelds Glossary
 
-***
-
-# Retro Handheld Glossary
+> Some of these are obvious, but I'm trying to make this site "future-proof".
 
 ## A
 
@@ -11,7 +9,6 @@ A control stick on a handheld device used to provide a range of motion inputs fo
 
 **Aspect Ratio**  
 The proportional relationship between a display's width and height.
-
 
 ## B
 
@@ -35,9 +32,6 @@ The speed at which a handheld's processor operates, measured in MHz or GHz, affe
 **Custom Firmware (CFW)**  
 A modified version of the device's firmware that adds extra features or removes restrictions.
 
-**Cartridge Slot**  
-A physical slot on a handheld console for inserting game cartridges.
-
 ## D
 
 **D-Pad (Directional Pad)**  
@@ -46,25 +40,25 @@ A flat, typically four-way directional controller found on most handheld console
 **Distro (Distribution)**  
 A packaged version of an operating system that includes the core OS along with additional software, tools, and configurations. In the context of retro gaming, a distro often refers to a customized Linux distribution designed for emulation, such as RetroPie or Lakka, providing a ready-to-use environment for running games and emulators.
 
+**.dtb Files (Device Tree Blob)** 
+They indicate to the actual driver the location and type of the display hardware (and everything else in the system), because there's no automatic discovery on ARM platforms ([source](https://www.reddit.com/r/SBCGaming/comments/1e9o5nc/comment/lemam7s/?utm_source=share&utm_medium=web3x&utm_name=web3xcss&utm_term=1&utm_content=share_button))
+
 **Dumping**  
 The process of copying a game or system's data to a digital file.
-
-**Docking Station**  
-A device that provides additional ports and charging capabilities for handheld consoles.
 
 ## E
 
 **EASYROM Partition**  
 A pre-configured storage partition on a device or SD card designed for easy management and organization of ROMs, emulators, and related files. It simplifies the setup process for retro gaming systems, allowing users to quickly access and run their games.
 
+**eMMC (embedded MultiMediaCard)**  
+A type of flash storage used in some handheld devices.
+
 **Emulator**  
 Software that mimics the hardware of a retro console, allowing games to be played on different devices.
 
 **Emulation Station**  
 A popular graphical frontend for emulators, media players, and other applications.
-
-**eMMC (embedded MultiMediaCard)**  
-A type of flash storage used in some handheld devices.
 
 ## F
 
@@ -80,11 +74,11 @@ A cartridge with re-writable memory used to run homebrew software or backups of 
 **Flashing Firmware**  
 The process of installing or updating the low-level software (firmware) that controls a device's hardware. This involves erasing the old firmware and replacing it with a new version to fix bugs, add features, or improve performance. It requires following specific steps and precautions to avoid rendering the device inoperable.
 
-**FPS (Frames Per Second)**  
-The number of frames displayed per second in a game, affecting smoothness of gameplay.
-
 **FPGA (Field-Programmable Gate Array)**  
 A type of integrated circuit used in some modern emulation devices for accurate hardware emulation.
+
+**FPS (Frames Per Second)**  
+The number of frames displayed per second in a game, affecting smoothness of gameplay.
 
 ## G
 
@@ -110,14 +104,14 @@ A keyboard or controller shortcut that performs a specific function or command i
 
 ## I
 
-**IPS (In-Plane Switching) Screen**  
-A type of LCD with better color reproduction and viewing angles compared to standard TFT screens.
-
 **Input Lag**  
 The delay between a user input and the corresponding action occurring on screen.
 
 **Integer Scaling**  
 A method of resizing images or video by scaling each pixel to a whole number multiple of its original size. This technique preserves the sharpness and clarity of the original graphics, avoiding blurriness and artifacts often associated with non-integer scaling, making it ideal for retro games on modern high-resolution displays.
+
+**IPS (In-Plane Switching) Screen**  
+A type of LCD with better color reproduction and viewing angles compared to standard TFT screens.
 
 ## J
 
@@ -137,22 +131,23 @@ The core component of an operating system that manages system resources and comm
 **Launcher**  
 Software that organizes and starts games and applications on a handheld device.
 
+**LED (Light Emitting Diode)**  
+A type of display technology known for its bright and energy-efficient screens.
+
 **Lithium-Ion Battery**  
 A type of rechargeable battery commonly used in handheld devices for its high energy density.
 
-**LED (Light Emitting Diode)**  
-A type of display technology known for its bright and energy-efficient screens.
 
 ## M
 
 **MAME (Multiple Arcade Machine Emulator)**  
 A popular emulator for running arcade game ROMs.
 
-**Modding**  
-The act of modifying hardware or software to add features or enhance performance.
-
 **MicroSD Card**  
 A small, removable memory card used for storage in many handheld devices.
+
+**Modding**  
+The act of modifying hardware or software to add features or enhance performance.
 
 **Multicart**  
 A game cartridge containing multiple games, often used for older consoles.
@@ -212,6 +207,9 @@ Modular software components within RetroArch that emulate the hardware of variou
 **RetroPie**  
 A software package for the Raspberry Pi that allows for the emulation of various retro gaming consoles.
 
+**RGB (Red, Green, Blue)**  
+A color model used for displays and lighting, providing vibrant and accurate color reproduction.
+
 **RK3326**  
 A system-on-a-chip (SoC) developed by Rockchip, commonly used in retro handheld gaming consoles. It features a quad-core ARM Cortex-A35 CPU and a Mali-G31 MP2 GPU, providing the necessary performance for running various emulators and retro games efficiently.
 
@@ -219,10 +217,7 @@ A system-on-a-chip (SoC) developed by Rockchip, commonly used in retro handheld 
 Digital copies of games or software originally stored on cartridges or other media. Used by emulators to replicate the experience of playing on original hardware. ROMs contain the exact data from the original game or software, enabling playback on various devices.
 
 **ROM Hack**  
-A modification of a game's original ROM file to alter graphics, gameplay, levels, dialogue, or other elements. Often created by fans to fix bugs, add new content, or completely transform the original game experience. ROM hacks require an emulator to play.
-
-**RGB (Red, Green, Blue)**  
-A color model used for displays and lighting, providing vibrant and accurate color reproduction.
+A modification of a game's original ROM file to alter graphics, gameplay, levels, dialogue, or other elements. Often created by fans to fix bugs, add new content, or completely transform the original game experience.
 
 ## S
 
