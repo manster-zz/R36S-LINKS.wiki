@@ -55,11 +55,11 @@ Use quality/branded microSD cards. Please refer to the [SD Card](https://github.
 Wrong "device tree blob" files (.dtb) in the BOOT partition. There are at least 5 different screen versions for the R36S.
 
 ## Solution
-You need to use the correct .dtb files. After flashing your desired Custom Firmware to the SD card and **BEFORE** booting up your device, delete the .dtb files in the BOOT partition and replace them with those from your original/stock SD card (see [Backup](https://github.com/manster-zz/R36S-LINKS/wiki/Guides-%E2%80%90-Tutorials-%E2%80%90-How%E2%80%90To's#backup-your-stock-sd-card)).
+You need to use the correct .dtb files. After flashing your desired Custom Firmware to the SD card and **BEFORE**<sup>1</sup> booting up your device, **delete**<sup>2</sup> the .dtb files in the BOOT partition and replace them with those from your original/stock SD card (see [Backup](https://github.com/manster-zz/R36S-LINKS/wiki/Guides-%E2%80%90-Tutorials-%E2%80%90-How%E2%80%90To's#backup-your-stock-sd-card)).
 
-In case you didn't backup you original .dtb files, here's a link (**you need to re-flash every time you try a different panel**): [R36S-Device Tree Blob](https://github.com/AeolusUX/R36S-DTB)
+In case you didn't backup you original .dtb files, here's a link to all the different versions (**you need to re-flash every time you try a different panel**<sup>3</sup>): [R36S-Device Tree Blob](https://github.com/AeolusUX/R36S-DTB)
 
-
+> <sup>1 2 3</sup> It's important to follow these steps exactly.
 
 ***
 
