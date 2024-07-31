@@ -119,11 +119,16 @@ Price: ~$40 (on aliexpress sale sometimes only around $25)
 > [!CAUTION]
 > There are at least 5 different screen versions for the R36S that often cause problems while setting up the SD card with the Custom Firmware ([black screen](https://github.com/manster-zz/R36S-LINKS/wiki/Problems-and-Troubleshooting#black-screen)).
 
-You need to use the correct .dtb files. After flashing your desired Custom Firmware to the SD card and **BEFORE** booting up your device, delete the .dtb files in the BOOT partition and replace them with those from your original/stock SD card (see [Backup](https://github.com/manster-zz/R36S-LINKS/wiki/Guides-%E2%80%90-Tutorials-%E2%80%90-How%E2%80%90To's#backup-your-stock-sd-card)).
+You need to use the correct .dtb files. After flashing your desired Custom Firmware to the SD card and **BEFORE**<sup>1</sup> booting up your device, **delete**<sup>2</sup> the .dtb files in the BOOT partition and replace them with those from your original/stock SD card (see [Backup](https://github.com/manster-zz/R36S-LINKS/wiki/Guides-%E2%80%90-Tutorials-%E2%80%90-How%E2%80%90To's#backup-your-stock-sd-card)).
 
-In case you didn't backup you original .dtb files, here's a link (**you need to re-flash every time you try a different panel**): [R36S-Device Tree Blob](https://github.com/AeolusUX/R36S-DTB)
+In case you didn't backup you original .dtb files, here's a link to all the different versions (**you need to re-flash every time you try a different panel**<sup>3</sup>): [R36S-Device Tree Blob](https://github.com/AeolusUX/R36S-DTB)
 
-Tool to identify your screen version (backed up files needed): [Which Screen Do I Have?](https://aeolusux.github.io/ArkOS-R3XS/tools/dtbIdentify.htm)
+> <sup>1 2 3</sup> It's important to follow these steps exactly.
+
+***
+
+### Tool to identify your screen version (backed up .dtb file needed)
+[Which Screen Do I Have?](https://aeolusux.github.io/ArkOS-R3XS/tools/dtbIdentify.htm)
 
 > "device tree blob" - They indicate to the actual driver the location and type of the display hardware (and everything else in the system), because there's no automatic discovery on ARM platforms ([source](https://www.reddit.com/r/SBCGaming/comments/1e9o5nc/comment/lemam7s/?utm_source=share&utm_medium=web3x&utm_name=web3xcss&utm_term=1&utm_content=share_button))
 
