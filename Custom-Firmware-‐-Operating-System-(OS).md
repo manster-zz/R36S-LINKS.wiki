@@ -70,7 +70,7 @@
 ### Download
 [![GitHub Release](https://img.shields.io/github/v/release/christianhaitian/arkos)](https://github.com/christianhaitian/arkos/wiki#download-links)
 #### https://github.com/christianhaitian/arkos/wiki#download-links
-#### https://www.reddit.com/r/SBCGaming/comments/18kztju/r36s_arkos_image_12152023/?
+#### https://www.reddit.com/r/SBCGaming/comments/18kztju/r36s_arkos_image_12152023/
 ### Wiki / Documentation / FAQ / How-To
 #### https://github.com/christianhaitian/arkos/wiki
 
