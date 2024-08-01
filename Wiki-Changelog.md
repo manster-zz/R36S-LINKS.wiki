@@ -1,5 +1,6 @@
 #### 01.08.2024
 * added videos to the Transparent Blue #2, Transparent Green and Transparent Red [Colors](https://github.com/manster-zz/R36S-LINKS/wiki/The-R36S#different-colors)
+* added link and thumbnail from OGTechNick's video to the Colors section
 
 #### 31.07.2024
 * added [Random Images](https://github.com/manster-zz/R36S-LINKS/wiki/Random-Images) page
