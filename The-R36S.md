@@ -136,6 +136,7 @@ In case you didn't backup you original .dtb files, here's a link to all the diff
 
 # Different Colors
 
+<a href='https://www.youtube.com/watch?v=EqNoimuq59k'><img src="https://github.com/user-attachments/assets/1d3eec53-a187-4cb6-8764-ac678b0184f4"  width="700"/></a>
 
 | Color     | Preview       | Hands-on ![](https://img.shields.io/badge/YouTube-FF0000?style=flat&logo=youtube&logoColor=white)    |Notes|
 | ---------------|:-------------:|:-------------:|:-------------:|
