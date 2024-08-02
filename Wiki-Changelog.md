@@ -1,3 +1,6 @@
+#### 02.08.2024
+* added [JELOS](https://github.com/manster-zz/R36S-LINKS/wiki/Custom-Firmware-%E2%80%90-Operating-System-(OS)#jelos) to the CFW page
+
 #### 01.08.2024
 * added videos to the Transparent Blue #2, Transparent Green and Transparent Red [Colors](https://github.com/manster-zz/R36S-LINKS/wiki/The-R36S#different-colors)
 * added link and thumbnail from OGTechNick's video to the Colors section
