@@ -27,6 +27,10 @@
 
 ***
 
+These custom firmwares usually have a special version of [EmulationStation](https://emulation.gametechwiki.com/index.php/EmulationStation) as a Frontend.
+
+***
+
 # ArkOS Community Maintained Image
 
 [<img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/c8548044-6ffb-42e7-805f-7aa35686895e"  width="200"  />](https://aeolusux.github.io/ArkOS-R3XS/)
