@@ -37,7 +37,7 @@ The R36S has 2 microSD card slots. Users can choose between a 1 card and a 2 car
 
 ## Advantages of a dual SD card setup:
 
-* If the OS somehow gets corrupted or defect or if you break something while tinkering, it's easier to replace/re-flashing the cfw. No need for re-copy all the roms/scraped images.
+* If the OS somehow gets corrupted or defect or if you break something while tinkering, it's easier to replace/re-flashing the cfw. No need to re-copy all the roms/scraped images.
 
 * Your saves/retroarch configs are stored on the roms card. They are safe there in case a update goes wrong or the OS card fails.
 
