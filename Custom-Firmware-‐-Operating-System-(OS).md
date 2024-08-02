@@ -4,6 +4,7 @@
 - [ROCKNIX](#rocknix)
 - [ArkOS](#arkos)
 - [cHAos multi panel R3xS](#chaos-multi-panel-r3xs)
+- [JELOS](#jelos)
 - [UnofficialOS](#unofficialos)
 - [Lakka](#lakka)
 - [Xorg](#xorg)
@@ -66,6 +67,8 @@
 ### Wiki / Documentation / FAQ / How-To
 #### https://rocknix.org/devices/unbranded/game-console-r35s-r36s/
 
+>ROCKNIX started as a fork of JELOS by a few of the former JELOS team members.
+
 *** 
 
 # ArkOS
@@ -80,6 +83,7 @@
 #### https://github.com/christianhaitian/arkos/wiki
 
 ***
+
 # cHAos multi panel R3xS 
 
 [<img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/dae6759e-917e-4a89-95e0-432185435388"  width="300"  />](https://github.com/tech4bot)
@@ -91,6 +95,16 @@ Debug image, supports 3 different display panels, fork of AmberELEC.
 #### https://github.com/tech4bot/r35s/releases
 ### Wiki / Documentation / FAQ / How-To
 #### https://amberelec.org/guides/getting-started
+
+***
+
+# JELOS
+
+[<img src="https://github.com/user-attachments/assets/3b223fdc-03c0-4b51-903c-9addf35ead04"  width="300"  />](https://github.com/JustEnoughLinuxOS/distribution)
+
+>The JELOS project has come to an end, however the sources will continue to be made available. Binaries are no longer provided.
+
+ROCKNIX is a continuation of JELOS.
 
 ***
 
