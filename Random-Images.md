@@ -22,3 +22,16 @@ These were spotted in Aliexpress reviews from 3C MOKER Store
 These are still getting sold! (August 2024)
 
 <a href='https://github.com/user-attachments/assets/a15e52d0-6170-41f7-9640-070196ec44dd'><img src="https://github.com/user-attachments/assets/a15e52d0-6170-41f7-9640-070196ec44dd"  width="400"/></a>
+
+# My purple R36S
+
+  <tr>
+    <td><a href='https://github.com/manster-zz/R36S-LINKS/assets/876960/0e1100bb-20d5-46e8-bd7c-097443349531'><img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/3f2d09e4-cd85-411e-8168-46b44a9b2662"  width="200" /></a></td>
+    <td><a href='https://github.com/manster-zz/R36S-LINKS/assets/876960/cc99f4e9-4179-4d24-b86a-c596ec0ac233'><img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/0a262fcb-76ed-4e4a-b192-efa2e1ba381d"  width="200" /></a></td>
+    <td><a href='https://github.com/manster-zz/R36S-LINKS/assets/876960/38bf1380-dc0f-4f04-bb49-dace7dae3ed1'><img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/bb2491ad-de7e-479d-8cfb-db6b34a90d2e"  width="200" /></a></td>
+    <td><a href='https://github.com/manster-zz/R36S-LINKS/assets/876960/0cff1443-4917-451f-b6a9-be5782352e1f'><img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/8972c5d5-b14c-47e0-a05d-10dd841af676"  width="200" /></a></td>
+    <td><a href='https://github.com/manster-zz/R36S-LINKS/assets/876960/54617b48-a63d-407e-81d2-96882801bbe8'><img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/d1e65858-6b8a-464f-bc44-7227280de3bd"  width="200" /></a></td>
+    <td><a href='https://github.com/manster-zz/R36S-LINKS/assets/876960/3929f1ab-e7c0-4bc0-b5b6-73a4104d7309'><img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/7f05d26c-42b6-4792-ba5d-b99bab2b5968"  width="200" /></a></td>
+  </tr>
+</table>
+
