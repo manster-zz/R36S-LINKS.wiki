@@ -1,3 +1,6 @@
+#### 03.08.2024
+* added [Anbernic Handheld Buyer's Guide](https://docs.google.com/spreadsheets/d/12udFCIpSNTk5gqCmmtXhXgmsv0yWPp7hFO_sz8eDcfg/edit?gid=0#gid=0) to the Misc Links and Other Handhelds page
+
 #### 02.08.2024
 * added [JELOS](https://github.com/manster-zz/R36S-LINKS/wiki/Custom-Firmware-%E2%80%90-Operating-System-(OS)#jelos) to the CFW page
 
