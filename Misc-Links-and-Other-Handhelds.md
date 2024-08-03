@@ -18,6 +18,10 @@
 
 ***
 
+### [Anbernic Handheld Buyer's Guide](https://docs.google.com/spreadsheets/d/12udFCIpSNTk5gqCmmtXhXgmsv0yWPp7hFO_sz8eDcfg/edit?gid=0#gid=0)
+
+***
+
 ### [Best price for each Handhelds Spreadsheet](https://docs.google.com/spreadsheets/d/1-3yJqvvcqd1hzTdHzBrL-mhuw0i6Aw6vXLq51sEGnhA/edit?gid=0#gid=0)
 
 ***
