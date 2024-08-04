@@ -343,4 +343,4 @@ The R36S has 2 microSD card slots. Users can choose between a 1 card and a 2 car
 
 > A comprehensive list and reddit thread of confirmed working [PortMaster](https://portmaster.games/games.html) games.
 
-### [Portmaster Games Tested & Working on R36S ArkOS 2.0 (v07042024)](https://new.reddit.com/r/SBCGaming/comments/1dxql05/portmaster_games_tested_working_on_r36s_arkos_20/)
+### [Portmaster Games Tested & Working on R36S ArkOS (v07042024)](https://www.reddit.com/r/R36S/comments/1e7j92p/portmaster_games_tested_working_on_r36s_arkos/)
