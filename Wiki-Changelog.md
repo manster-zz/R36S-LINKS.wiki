@@ -1,3 +1,6 @@
+### 04.08.2024
+* added [Storage Cases ‐ Bags](https://github.com/manster-zz/R36S-LINKS/wiki/Storage-Cases-%E2%80%90-Bags) page
+
 #### 03.08.2024
 * added [Anbernic Handheld Buyer's Guide](https://docs.google.com/spreadsheets/d/12udFCIpSNTk5gqCmmtXhXgmsv0yWPp7hFO_sz8eDcfg/edit?gid=0#gid=0) to the Misc Links and Other Handhelds page
 
