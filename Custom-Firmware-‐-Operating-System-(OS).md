@@ -12,7 +12,7 @@
 
 ***
 
-| :memo:        | Refer to the [Guides](https://github.com/manster-zz/R36S-LINKS/wiki/Guides-%E2%80%90-Tutorials-%E2%80%90-How%E2%80%90To's) section or the provided links below for help with installing these firmwares.       |
+| :memo:        | Refer to the [Guides](https://github.com/manster-zz/R36S-LINKS/wiki/Guides-%E2%80%90-Tutorials-%E2%80%90-How%E2%80%90To's) section or the provided links below for help with installing / flashing these firmwares.       |
 |---------------|:---------------------------------------------|
 
 ***
