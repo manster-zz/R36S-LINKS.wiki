@@ -3,6 +3,7 @@
 * added [R36S Case](https://github.com/manster-zz/R36S-LINKS/wiki/Hardware-Modifications#r36s-case-) to the CAD models and 3D printing files section
 * added [All black mod](https://github.com/manster-zz/R36S-LINKS/wiki/Hardware-Modifications#all-black-mod-) to the Misc Mods section
 * added [Themes for AmberELEC](https://github.com/manster-zz/R36S-LINKS/wiki/Themes,-Bootlogos-and-Loading-Screens#themes-for-amberelec)
+* added [Random EmulationStation Themes](https://github.com/manster-zz/R36S-LINKS/wiki/Themes,-Bootlogos-and-Loading-Screens#random-emulationstation-themes)
 
 ### 04.08.2024
 * added [Storage Cases ‐ Bags](https://github.com/manster-zz/R36S-LINKS/wiki/Storage-Cases-%E2%80%90-Bags) page
