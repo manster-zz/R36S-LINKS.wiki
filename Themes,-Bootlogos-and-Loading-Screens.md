@@ -1,5 +1,6 @@
 # Table of Contents
 - [Themes](#themes)
+- [Themes for AmberELEC](#themes-for-amberelec)
 - [Bootlogos and Loading Screens](#bootlogos-and-loading-screens)
 - [Single Bootlogos](#single-bootlogos)
 - [Guides](#guides)
@@ -15,6 +16,140 @@
 ### [Alekfull-Solo for ArkOS](https://www.youtube.com/watch?v=dVBRjZcsfu0) (by AeolusUX)
 
 ***
+
+# Themes for AmberELEC
+> Some of these themes display the playtime in the gamelist. A few of these do not work correctly (see images).
+
+### [Handheld-Simple](https://github.com/SzalikDesigns/amberelec-handheld-simple)
+<table>
+  <tr>
+    <td><a href='https://github.com/user-attachments/assets/bad48688-a4cc-4fb7-8dbc-778bc7fd5a04'><img src="https://github.com/user-attachments/assets/bad48688-a4cc-4fb7-8dbc-778bc7fd5a04"  width="300" /></a></td>
+    <td><a href='https://github.com/user-attachments/assets/a8bd7403-3069-49b7-99bb-c8f3f90ac718'><img src="https://github.com/user-attachments/assets/a8bd7403-3069-49b7-99bb-c8f3f90ac718"  width="300" /></a></td>
+  </tr>
+</table>
+
+### [351noir](https://github.com/SzalikDesigns/amberelec-351noir)
+<table>
+  <tr>
+    <td><a href=''><img src=""  width="300" /></a></td>
+    <td><a href=''><img src=""  width="300" /></a></td>
+  </tr>
+</table>
+
+### [8bit](https://github.com/SzalikDesigns/amberelec-8bit)
+<table>
+  <tr>
+    <td><a href=''><img src=""  width="300" /></a></td>
+    <td><a href=''><img src=""  width="300" /></a></td>
+  </tr>
+</table>
+
+### [Chicueloap](https://github.com/SzalikDesigns/amberelec-chicueloap)
+<table>
+  <tr>
+    <td><a href=''><img src=""  width="300" /></a></td>
+    <td><a href=''><img src=""  width="300" /></a></td>
+  </tr>
+</table>
+
+### [Cosmic Rise](https://github.com/SzalikDesigns/amberelec-cosmicrise)
+<table>
+  <tr>
+    <td><a href=''><img src=""  width="300" /></a></td>
+    <td><a href=''><img src=""  width="300" /></a></td>
+  </tr>
+</table>
+
+### [CrazyBoy](https://github.com/SzalikDesigns/amberelec-crazyboy)
+<table>
+  <tr>
+    <td><a href=''><img src=""  width="300" /></a></td>
+    <td><a href=''><img src=""  width="300" /></a></td>
+  </tr>
+</table>
+
+### [EpiCody](https://github.com/SzalikDesigns/amberelec-epicody)
+<table>
+  <tr>
+    <td><a href=''><img src=""  width="300" /></a></td>
+    <td><a href=''><img src=""  width="300" /></a></td>
+  </tr>
+</table>
+
+### [Fundamental](https://github.com/SzalikDesigns/amberelec-fundamental)
+<table>
+  <tr>
+    <td><a href=''><img src=""  width="300" /></a></td>
+    <td><a href=''><img src=""  width="300" /></a></td>
+  </tr>
+</table>
+
+### [GBZ](https://github.com/SzalikDesigns/amberelec-gbz-v)
+<table>
+  <tr>
+    <td><a href=''><img src=""  width="300" /></a></td>
+    <td><a href=''><img src=""  width="300" /></a></td>
+  </tr>
+</table>
+
+### [Minimalistic](https://github.com/SzalikDesigns/amberelec-minimal)
+<table>
+  <tr>
+    <td><a href=''><img src=""  width="300" /></a></td>
+    <td><a href=''><img src=""  width="300" /></a></td>
+  </tr>
+</table>
+
+### [NES Mini](https://github.com/SzalikDesigns/amberelec-nes-mini)
+<table>
+  <tr>
+    <td><a href=''><img src=""  width="300" /></a></td>
+    <td><a href=''><img src=""  width="300" /></a></td>
+  </tr>
+</table>
+
+### [Roleta](https://github.com/SzalikDesigns/amberelec-roleta)
+<table>
+  <tr>
+    <td><a href=''><img src=""  width="300" /></a></td>
+    <td><a href=''><img src=""  width="300" /></a></td>
+  </tr>
+</table>
+
+### [Spin Master](https://github.com/SzalikDesigns/amberelec-spin-master)
+<table>
+  <tr>
+    <td><a href=''><img src=""  width="300" /></a></td>
+    <td><a href=''><img src=""  width="300" /></a></td>
+  </tr>
+</table>
+
+### [Super Sweet](https://github.com/SzalikDesigns/amberelec-supersweet)
+<table>
+  <tr>
+    <td><a href=''><img src=""  width="300" /></a></td>
+    <td><a href=''><img src=""  width="300" /></a></td>
+  </tr>
+</table>
+
+### [Supreme](https://github.com/SzalikDesigns/amberelec-supreme)
+<table>
+  <tr>
+    <td><a href=''><img src=""  width="300" /></a></td>
+    <td><a href=''><img src=""  width="300" /></a></td>
+  </tr>
+</table>
+
+### [Switch](https://github.com/SzalikDesigns/amberelec-switch)
+<table>
+  <tr>
+    <td><a href=''><img src=""  width="300" /></a></td>
+    <td><a href=''><img src=""  width="300" /></a></td>
+  </tr>
+</table>
+
+***
+
 # Bootlogos and Loading Screens
 >[!TIP]
 >You can easily create your own logos. 640x480 - 24-bit color depth - .bmp format
