@@ -4,6 +4,7 @@
 - [Transfering files via WiFi](#transfering-files-via-wifi)
 - [Transfering files via Android Phone](#transfering-files-via-android-phone)
 - [Cloud Saves- Syncthing and Backups](#cloud-saves--syncthing-and-backups)
+- [Things you can do with a internet connection](#things-you-can-do-with-a-internet-connection)
 
 ***
 
@@ -51,6 +52,7 @@ Thanks to No-Anywhere-8127 for this tip!
 >You can access R36S files on your android phone without WiFi or removing your SD card. When the R36S is connected as USB tethering, go to the network info under the options on R36S and take note of IP address omitting "/24". Then select enable remote service under the options. After these you can access your files with any android file manager with samba client using the IP address.
 
 ***
+
 # Cloud Saves- Syncthing and Backups
 
 ### [ArkOS Syncthing](https://lenord.me/posts/syncthing_arkos/)
@@ -60,3 +62,25 @@ Thanks to No-Anywhere-8127 for this tip!
 ### [AmberELEC Rclone Cloud Backup](https://amberelec.org/guides/getting-to-know-amberelec#cloud-backup)
 
 ### [ROCKNIX Syncthing and Rclone](https://rocknix.org/configure/cloud-sync/)
+
+***
+
+# Things you can do with a internet connection
+
+* Transferring files with [FileZilla](https://amberelec.org/guides/transferring-files#windows-pc--sftp-harder) or [FileBrowser](https://github.com/christianhaitian/arkos/wiki/Frequently-Asked-Questions---rg351mp#q-how-do-i-use-arkos-browser-for-managing-my-roms-via-a-web-browser)
+
+* [Syncthing](https://www.youtube.com/watch?v=PSx-BkMOPF4) to sync saves and states between devices
+
+* [Scraping](https://www.youtube.com/watch?v=ZH1gSxvHmPU)
+
+* [Portmaster](https://portmaster.games/games.html)
+
+* Firmware updates
+
+* [RetroAchievements](https://retrogamecorps.com/2023/03/27/arkos-starter-guide/)
+
+* [Netplay](https://retrogamecorps.com/2021/01/12/guide-retroarch-netplay-on-handheld-devices/)
+
+* [Game Streaming/Moonlight](https://retrogamecorps.com/2021/09/23/guide-moonlight-on-retro-handhelds/)
+
+* [rclone cloud backup](https://amberelec.org/guides/getting-to-know-amberelec#cloud-backup)
