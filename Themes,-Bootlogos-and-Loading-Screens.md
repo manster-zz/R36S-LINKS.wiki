@@ -31,120 +31,120 @@
 ### [351noir](https://github.com/SzalikDesigns/amberelec-351noir)
 <table>
   <tr>
-    <td><a href=''><img src=""  width="300" /></a></td>
-    <td><a href=''><img src=""  width="300" /></a></td>
+    <td><a href='https://github.com/user-attachments/assets/30f936a4-576f-4d0c-91da-2f06aeac2316'><img src="https://github.com/user-attachments/assets/30f936a4-576f-4d0c-91da-2f06aeac2316"  width="300" /></a></td>
+    <td><a href='https://github.com/user-attachments/assets/5017d413-e00b-4c6c-ab33-da8e32066428'><img src="https://github.com/user-attachments/assets/5017d413-e00b-4c6c-ab33-da8e32066428"  width="300" /></a></td>
   </tr>
 </table>
 
 ### [8bit](https://github.com/SzalikDesigns/amberelec-8bit)
 <table>
   <tr>
-    <td><a href=''><img src=""  width="300" /></a></td>
-    <td><a href=''><img src=""  width="300" /></a></td>
+    <td><a href='https://github.com/user-attachments/assets/f1641dc9-2738-4b02-aa28-15cec533cfb3'><img src="https://github.com/user-attachments/assets/f1641dc9-2738-4b02-aa28-15cec533cfb3"  width="300" /></a></td>
+    <td><a href='https://github.com/user-attachments/assets/3321d273-4321-45cd-a772-1515aebe49ff'><img src="https://github.com/user-attachments/assets/3321d273-4321-45cd-a772-1515aebe49ff"  width="300" /></a></td>
   </tr>
 </table>
 
 ### [Chicueloap](https://github.com/SzalikDesigns/amberelec-chicueloap)
 <table>
   <tr>
-    <td><a href=''><img src=""  width="300" /></a></td>
-    <td><a href=''><img src=""  width="300" /></a></td>
+    <td><a href='https://github.com/user-attachments/assets/a53548a0-42a1-4793-9e27-8321799b4f62'><img src="https://github.com/user-attachments/assets/a53548a0-42a1-4793-9e27-8321799b4f62"  width="300" /></a></td>
+    <td><a href='https://github.com/user-attachments/assets/19ad7a0d-bf9d-4e21-bef7-7fd56a5b8888'><img src="https://github.com/user-attachments/assets/19ad7a0d-bf9d-4e21-bef7-7fd56a5b8888"  width="300" /></a></td>
   </tr>
 </table>
 
 ### [Cosmic Rise](https://github.com/SzalikDesigns/amberelec-cosmicrise)
 <table>
   <tr>
-    <td><a href=''><img src=""  width="300" /></a></td>
-    <td><a href=''><img src=""  width="300" /></a></td>
+    <td><a href='https://github.com/user-attachments/assets/2b19ab47-260d-4533-8aa9-2b6b2bfb45b6'><img src="https://github.com/user-attachments/assets/2b19ab47-260d-4533-8aa9-2b6b2bfb45b6"  width="300" /></a></td>
+    <td><a href='https://github.com/user-attachments/assets/14aa35b6-927f-4b33-a127-b54a7b7cd3d6'><img src="https://github.com/user-attachments/assets/14aa35b6-927f-4b33-a127-b54a7b7cd3d6"  width="300" /></a></td>
   </tr>
 </table>
 
 ### [CrazyBoy](https://github.com/SzalikDesigns/amberelec-crazyboy)
 <table>
   <tr>
-    <td><a href=''><img src=""  width="300" /></a></td>
-    <td><a href=''><img src=""  width="300" /></a></td>
+    <td><a href='https://github.com/user-attachments/assets/4b8b45ae-a860-42d8-8503-46a7ec6d946d'><img src="https://github.com/user-attachments/assets/4b8b45ae-a860-42d8-8503-46a7ec6d946d"  width="300" /></a></td>
+    <td><a href='https://github.com/user-attachments/assets/bcecb30c-e52d-484e-9e6e-825f2005563e'><img src="https://github.com/user-attachments/assets/bcecb30c-e52d-484e-9e6e-825f2005563e"  width="300" /></a></td>
   </tr>
 </table>
 
 ### [EpiCody](https://github.com/SzalikDesigns/amberelec-epicody)
 <table>
   <tr>
-    <td><a href=''><img src=""  width="300" /></a></td>
-    <td><a href=''><img src=""  width="300" /></a></td>
+    <td><a href='https://github.com/user-attachments/assets/2d7a6441-90e3-43e0-b2b5-3bb30d27cf94'><img src="https://github.com/user-attachments/assets/2d7a6441-90e3-43e0-b2b5-3bb30d27cf94"  width="300" /></a></td>
+    <td><a href='https://github.com/user-attachments/assets/887f850d-378f-424f-8281-55d71ff6c6d4'><img src="https://github.com/user-attachments/assets/887f850d-378f-424f-8281-55d71ff6c6d4"  width="300" /></a></td>
   </tr>
 </table>
 
 ### [Fundamental](https://github.com/SzalikDesigns/amberelec-fundamental)
 <table>
   <tr>
-    <td><a href=''><img src=""  width="300" /></a></td>
-    <td><a href=''><img src=""  width="300" /></a></td>
+    <td><a href='https://github.com/user-attachments/assets/632c9174-4f31-4fa5-97fc-ae0658fa44fc'><img src="https://github.com/user-attachments/assets/632c9174-4f31-4fa5-97fc-ae0658fa44fc"  width="300" /></a></td>
+    <td><a href='https://github.com/user-attachments/assets/c426af12-7762-47b4-80ef-3a57d25e9f35'><img src="https://github.com/user-attachments/assets/c426af12-7762-47b4-80ef-3a57d25e9f35"  width="300" /></a></td>
   </tr>
 </table>
 
-### [GBZ](https://github.com/SzalikDesigns/amberelec-gbz-v)
+### [GBZ-V](https://github.com/SzalikDesigns/amberelec-gbz-v)
 <table>
   <tr>
-    <td><a href=''><img src=""  width="300" /></a></td>
-    <td><a href=''><img src=""  width="300" /></a></td>
+    <td><a href='https://github.com/user-attachments/assets/98525094-0b28-4646-b932-9e436a6b9704'><img src="https://github.com/user-attachments/assets/98525094-0b28-4646-b932-9e436a6b9704"  width="300" /></a></td>
+    <td><a href='https://github.com/user-attachments/assets/166d48ad-ccec-4e98-90dc-9c73a38de394'><img src="https://github.com/user-attachments/assets/166d48ad-ccec-4e98-90dc-9c73a38de394"  width="300" /></a></td>
   </tr>
 </table>
 
 ### [Minimalistic](https://github.com/SzalikDesigns/amberelec-minimal)
 <table>
   <tr>
-    <td><a href=''><img src=""  width="300" /></a></td>
-    <td><a href=''><img src=""  width="300" /></a></td>
+    <td><a href='https://github.com/user-attachments/assets/1375a0fe-15a0-4607-8a71-ad1644518fac'><img src="https://github.com/user-attachments/assets/1375a0fe-15a0-4607-8a71-ad1644518fac"  width="300" /></a></td>
+    <td><a href='https://github.com/user-attachments/assets/f16cb956-baf1-4799-b00d-8fd9396ffa98'><img src="https://github.com/user-attachments/assets/f16cb956-baf1-4799-b00d-8fd9396ffa98"  width="300" /></a></td>
   </tr>
 </table>
 
 ### [NES Mini](https://github.com/SzalikDesigns/amberelec-nes-mini)
 <table>
   <tr>
-    <td><a href=''><img src=""  width="300" /></a></td>
-    <td><a href=''><img src=""  width="300" /></a></td>
+    <td><a href='https://github.com/user-attachments/assets/28ceea6b-7773-4476-ace5-4cad34355d90'><img src="https://github.com/user-attachments/assets/28ceea6b-7773-4476-ace5-4cad34355d90"  width="300" /></a></td>
+    <td><a href='https://github.com/user-attachments/assets/21be7540-d33b-47d9-873f-3411c289c0b8'><img src="https://github.com/user-attachments/assets/21be7540-d33b-47d9-873f-3411c289c0b8"  width="300" /></a></td>
   </tr>
 </table>
 
 ### [Roleta](https://github.com/SzalikDesigns/amberelec-roleta)
 <table>
   <tr>
-    <td><a href=''><img src=""  width="300" /></a></td>
-    <td><a href=''><img src=""  width="300" /></a></td>
+    <td><a href='https://github.com/user-attachments/assets/48a54003-9250-41eb-a142-1f58fb61a70e'><img src="https://github.com/user-attachments/assets/48a54003-9250-41eb-a142-1f58fb61a70e"  width="300" /></a></td>
+    <td><a href='https://github.com/user-attachments/assets/478b41e8-9510-4bdb-b1ae-1f230cd78288'><img src="https://github.com/user-attachments/assets/478b41e8-9510-4bdb-b1ae-1f230cd78288"  width="300" /></a></td>
   </tr>
 </table>
 
 ### [Spin Master](https://github.com/SzalikDesigns/amberelec-spin-master)
 <table>
   <tr>
-    <td><a href=''><img src=""  width="300" /></a></td>
-    <td><a href=''><img src=""  width="300" /></a></td>
+    <td><a href='https://github.com/user-attachments/assets/4d7bbed6-8ede-497c-95b3-ba2c24e2a3b9'><img src="https://github.com/user-attachments/assets/4d7bbed6-8ede-497c-95b3-ba2c24e2a3b9"  width="300" /></a></td>
+    <td><a href='https://github.com/user-attachments/assets/8492553a-5b38-4334-b143-fd47bf1074ae'><img src="https://github.com/user-attachments/assets/8492553a-5b38-4334-b143-fd47bf1074ae"  width="300" /></a></td>
   </tr>
 </table>
 
 ### [Super Sweet](https://github.com/SzalikDesigns/amberelec-supersweet)
 <table>
   <tr>
-    <td><a href=''><img src=""  width="300" /></a></td>
-    <td><a href=''><img src=""  width="300" /></a></td>
+    <td><a href='https://github.com/user-attachments/assets/d4aa622b-4a8e-49a2-ac28-81034c2f596f'><img src="https://github.com/user-attachments/assets/d4aa622b-4a8e-49a2-ac28-81034c2f596f"  width="300" /></a></td>
+    <td><a href='https://github.com/user-attachments/assets/c37ff14f-f391-4296-971f-1c1bcca7e689'><img src="https://github.com/user-attachments/assets/c37ff14f-f391-4296-971f-1c1bcca7e689"  width="300" /></a></td>
   </tr>
 </table>
 
 ### [Supreme](https://github.com/SzalikDesigns/amberelec-supreme)
 <table>
   <tr>
-    <td><a href=''><img src=""  width="300" /></a></td>
-    <td><a href=''><img src=""  width="300" /></a></td>
+    <td><a href='https://github.com/user-attachments/assets/d62734a9-ebdf-445d-abcc-0b10a646931b'><img src="https://github.com/user-attachments/assets/d62734a9-ebdf-445d-abcc-0b10a646931b"  width="300" /></a></td>
+    <td><a href='https://github.com/user-attachments/assets/5bacfab5-1834-4b94-bdaa-e34f090aed40'><img src="https://github.com/user-attachments/assets/5bacfab5-1834-4b94-bdaa-e34f090aed40"  width="300" /></a></td>
   </tr>
 </table>
 
 ### [Switch](https://github.com/SzalikDesigns/amberelec-switch)
 <table>
   <tr>
-    <td><a href=''><img src=""  width="300" /></a></td>
-    <td><a href=''><img src=""  width="300" /></a></td>
+    <td><a href='https://github.com/user-attachments/assets/8ac8cf15-6faf-4d2e-b818-298f6f806176'><img src="https://github.com/user-attachments/assets/8ac8cf15-6faf-4d2e-b818-298f6f806176"  width="300" /></a></td>
+    <td><a href='https://github.com/user-attachments/assets/472aa490-0507-43e9-a4f7-47cf44c25d73'><img src="https://github.com/user-attachments/assets/472aa490-0507-43e9-a4f7-47cf44c25d73"  width="300" /></a></td>
   </tr>
 </table>
 
