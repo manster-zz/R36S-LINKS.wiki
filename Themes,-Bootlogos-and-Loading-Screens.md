@@ -15,7 +15,7 @@
 ***
 
 # Themes for AmberELEC
-> Some of these themes display the playtime in the gamelist. A few of these do not work correctly (see images). Tested on R36S with AmberELEC prerelease-20240616.
+> Handheld-Simple and 351noir themes display the playtime in the gamelist. Tested on R36S with AmberELEC prerelease-20240616.
 
 ### [Handheld-Simple](https://github.com/SzalikDesigns/amberelec-handheld-simple)
 <table>
@@ -97,13 +97,7 @@
   </tr>
 </table>
 
-### [NES Mini](https://github.com/SzalikDesigns/amberelec-nes-mini)
-<table>
-  <tr>
-    <td><a href='https://github.com/user-attachments/assets/28ceea6b-7773-4476-ace5-4cad34355d90'><img src="https://github.com/user-attachments/assets/28ceea6b-7773-4476-ace5-4cad34355d90"  width="300" /></a></td>
-    <td><a href='https://github.com/user-attachments/assets/21be7540-d33b-47d9-873f-3411c289c0b8'><img src="https://github.com/user-attachments/assets/21be7540-d33b-47d9-873f-3411c289c0b8"  width="300" /></a></td>
-  </tr>
-</table>
+
 
 ### [Roleta](https://github.com/SzalikDesigns/amberelec-roleta)
 <table>
@@ -121,13 +115,7 @@
   </tr>
 </table>
 
-### [Super Sweet](https://github.com/SzalikDesigns/amberelec-supersweet)
-<table>
-  <tr>
-    <td><a href='https://github.com/user-attachments/assets/d4aa622b-4a8e-49a2-ac28-81034c2f596f'><img src="https://github.com/user-attachments/assets/d4aa622b-4a8e-49a2-ac28-81034c2f596f"  width="300" /></a></td>
-    <td><a href='https://github.com/user-attachments/assets/c37ff14f-f391-4296-971f-1c1bcca7e689'><img src="https://github.com/user-attachments/assets/c37ff14f-f391-4296-971f-1c1bcca7e689"  width="300" /></a></td>
-  </tr>
-</table>
+
 
 ### [Supreme](https://github.com/SzalikDesigns/amberelec-supreme)
 <table>
@@ -142,6 +130,14 @@
   <tr>
     <td><a href='https://github.com/user-attachments/assets/8ac8cf15-6faf-4d2e-b818-298f6f806176'><img src="https://github.com/user-attachments/assets/8ac8cf15-6faf-4d2e-b818-298f6f806176"  width="300" /></a></td>
     <td><a href='https://github.com/user-attachments/assets/472aa490-0507-43e9-a4f7-47cf44c25d73'><img src="https://github.com/user-attachments/assets/472aa490-0507-43e9-a4f7-47cf44c25d73"  width="300" /></a></td>
+  </tr>
+</table>
+
+***
+
+<table>
+  <tr>
+    <td><a href='https://github.com/manster-zz/R36S-LINKS/wiki/Random-Page#themes-that-do-not-work-correctly-see-images'>Themes that do not work correctly</a></td>
   </tr>
 </table>
 
