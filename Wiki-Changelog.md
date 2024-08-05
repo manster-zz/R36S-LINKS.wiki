@@ -4,6 +4,7 @@
 * added [All black mod](https://github.com/manster-zz/R36S-LINKS/wiki/Hardware-Modifications#all-black-mod-) to the Misc Mods section
 * added [Themes for AmberELEC](https://github.com/manster-zz/R36S-LINKS/wiki/Themes,-Bootlogos-and-Loading-Screens#themes-for-amberelec)
 * added [Random EmulationStation Themes](https://github.com/manster-zz/R36S-LINKS/wiki/Themes,-Bootlogos-and-Loading-Screens#random-emulationstation-themes)
+* corrected dimensions (13cm × 8.3cm × 3.5cm) - measured by me
 
 ### 04.08.2024
 * added [Storage Cases ‐ Bags](https://github.com/manster-zz/R36S-LINKS/wiki/Storage-Cases-%E2%80%90-Bags) page
