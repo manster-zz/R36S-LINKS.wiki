@@ -64,7 +64,8 @@
 ### [I wanted to make a more "serious" home screen](https://new.reddit.com/r/R36S/comments/1drcwwb/i_wanted_to_make_a_more_serious_home_screen/)
 <a href='https://new.reddit.com/r/R36S/comments/1drcwwb/i_wanted_to_make_a_more_serious_home_screen/'><img src="https://github.com/user-attachments/assets/bd6565e4-7afa-43c3-b529-05a569f61939"  width="300" /></a>
 
-
+### [Minimalistic ArkOS boot logo](https://new.reddit.com/r/R36S/comments/1ek3cf1/minimalistic_arkos_boot_logo/)
+<a href='https://new.reddit.com/r/R36S/comments/1ek3cf1/minimalistic_arkos_boot_logo/'><img src="https://github.com/user-attachments/assets/98b0c855-8081-443c-9842-485a19e9c576"  width="300" /></a>
 
 ***
 
