@@ -170,6 +170,10 @@
   </tr>
 </table>
 
+### [All black mod](https://www.reddit.com/r/R36S/comments/1e8vhd9/console_modded_without_spending_a_dollar/) ![](https://img.shields.io/badge/Reddit-%23FF4500.svg?style=flat&logo=Reddit&logoColor=white)
+
+<a href='https://www.reddit.com/r/R36S/comments/1e8vhd9/console_modded_without_spending_a_dollar/'><img src="https://github.com/user-attachments/assets/79f5e3ef-3636-4150-85e7-634c67e4f9cc"  width="300" /></a>
+
 ### [The best R36S mod is black tape over the blue light.](https://www.reddit.com/r/R36S/comments/1bzsvnd/the_best_r36s_mod_is_black_tape_over_the_blue/) ![](https://img.shields.io/badge/Reddit-%23FF4500.svg?style=flat&logo=Reddit&logoColor=white)
 
 <a href='https://www.reddit.com/r/R36S/comments/1bzsvnd/the_best_r36s_mod_is_black_tape_over_the_blue/'><img src="https://github.com/user-attachments/assets/35bc6606-9ea6-4837-92ca-f979aa861084"  width="300"/></a>
@@ -198,6 +202,7 @@
 </table>
 
 Download Template Here:
+
 <a href='https://www.behance.net/gallery/204114781/R36S-Grip-Template'><img src="https://github.com/user-attachments/assets/3755d003-adaa-4261-875b-247e7ba3edf9"  width="300"/></a>
 
 ### [Highlight Buttons and Slots with marker](https://doc.ubuntu-fr.org/r36s#modifications_hardware)
