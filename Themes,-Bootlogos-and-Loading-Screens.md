@@ -1,24 +1,21 @@
 # Table of Contents
-- [Themes](#themes)
+- [Emulationstation Theme Gallery](#emulationstation-theme-gallery)
 - [Themes for AmberELEC](#themes-for-amberelec)
+- [Random EmulationStation Themes](#random-emulationstation-themes)
 - [Bootlogos and Loading Screens](#bootlogos-and-loading-screens)
 - [Single Bootlogos](#single-bootlogos)
 - [Guides](#guides)
 
 ***
 
-# Themes
+# Emulationstation Theme Gallery
 
 ### [Emulationstation Theme Gallery](https://github.com/Jetup13/Emulationstation-OGA-Theme-Gallery)
-
-### [Custom Themes and french Emulationstation translation](https://github.com/chronoss09/Theme-retro-consoles) (by chronoss09)
-
-### [Alekfull-Solo for ArkOS](https://www.youtube.com/watch?v=dVBRjZcsfu0) (by AeolusUX)
 
 ***
 
 # Themes for AmberELEC
-> Some of these themes display the playtime in the gamelist. A few of these do not work correctly (see images).
+> Some of these themes display the playtime in the gamelist. A few of these do not work correctly (see images). Tested on R36S with AmberELEC prerelease-20240616.
 
 ### [Handheld-Simple](https://github.com/SzalikDesigns/amberelec-handheld-simple)
 <table>
@@ -145,6 +142,82 @@
   <tr>
     <td><a href='https://github.com/user-attachments/assets/8ac8cf15-6faf-4d2e-b818-298f6f806176'><img src="https://github.com/user-attachments/assets/8ac8cf15-6faf-4d2e-b818-298f6f806176"  width="300" /></a></td>
     <td><a href='https://github.com/user-attachments/assets/472aa490-0507-43e9-a4f7-47cf44c25d73'><img src="https://github.com/user-attachments/assets/472aa490-0507-43e9-a4f7-47cf44c25d73"  width="300" /></a></td>
+  </tr>
+</table>
+
+***
+
+# Random EmulationStation Themes
+
+### [Custom Themes and french Emulationstation translation](https://github.com/chronoss09/Theme-retro-consoles) (by chronoss09)
+
+### [Alekfull-Solo for ArkOS](https://www.youtube.com/watch?v=dVBRjZcsfu0) (by AeolusUX)
+
+***
+
+> Themes below have been tested by me on a R36S with AmberELEC prerelease-20240616.
+
+### [Nintendo 3DS](https://github.com/Malixx92/es-theme-3ds)
+<table>
+  <tr>
+    <td><a href='https://github.com/user-attachments/assets/321491f6-32f8-428f-9d9c-e92eecd8fee3'><img src="https://github.com/user-attachments/assets/321491f6-32f8-428f-9d9c-e92eecd8fee3"  width="300" /></a></td>
+    <td><a href='https://github.com/user-attachments/assets/f68a1133-38c0-4bb4-ae74-328f77890e71'><img src="https://github.com/user-attachments/assets/f68a1133-38c0-4bb4-ae74-328f77890e71"  width="300" /></a></td>
+  </tr>
+</table>
+
+### [AleKFULL-NX](https://github.com/EmuELEC/es-theme-alekfull-EmueELEC)
+<table>
+  <tr>
+    <td><a href='https://github.com/user-attachments/assets/86db5504-c6c9-40ea-9c07-f7ac4b2e1066'><img src="https://github.com/user-attachments/assets/86db5504-c6c9-40ea-9c07-f7ac4b2e1066"  width="300" /></a></td>
+    <td><a href='https://github.com/user-attachments/assets/601f933f-c553-4c75-a83f-dcee5833400c'><img src="https://github.com/user-attachments/assets/601f933f-c553-4c75-a83f-dcee5833400c"  width="300" /></a></td>
+  </tr>
+</table>
+
+### [EmuELEC-clean-style](https://github.com/EmuELEC/es-theme-EmuELEC-clean-style)
+<table>
+  <tr>
+    <td><a href='https://github.com/user-attachments/assets/4661e67d-7caa-45bc-b2e8-a187d7a54ec6'><img src="https://github.com/user-attachments/assets/4661e67d-7caa-45bc-b2e8-a187d7a54ec6"  width="300" /></a></td>
+    <td><a href='https://github.com/user-attachments/assets/58d47929-8627-4e46-a840-1be90617a3d7'><img src="https://github.com/user-attachments/assets/58d47929-8627-4e46-a840-1be90617a3d7"  width="300" /></a></td>
+  </tr>
+</table>
+
+### [Graphite OGA](https://github.com/mtoensing/es-theme-Graphite-OGA)
+<table>
+  <tr>
+    <td><a href='https://github.com/user-attachments/assets/5bc36a84-48dc-4346-8bfa-ac12f1e1b881'><img src="https://github.com/user-attachments/assets/5bc36a84-48dc-4346-8bfa-ac12f1e1b881"  width="300" /></a></td>
+    <td><a href='https://github.com/user-attachments/assets/ad6851c7-3dca-4399-913d-dd7477ed4bd1'><img src="https://github.com/user-attachments/assets/ad6851c7-3dca-4399-913d-dd7477ed4bd1"  width="300" /></a></td>
+  </tr>
+</table>
+
+### [MetaPixel](https://github.com/mattrixk/es-theme-metapixel)
+<table>
+  <tr>
+    <td><a href='https://github.com/user-attachments/assets/8751fa79-f65a-4155-8b5f-d15fc0a74045'><img src="https://github.com/user-attachments/assets/8751fa79-f65a-4155-8b5f-d15fc0a74045"  width="300" /></a></td>
+    <td><a href='https://github.com/user-attachments/assets/1b8526da-b106-46b5-b08f-b8eddef6c75e'><img src="https://github.com/user-attachments/assets/1b8526da-b106-46b5-b08f-b8eddef6c75e"  width="300" /></a></td>
+  </tr>
+</table>
+
+### [New-EmuELEC](https://github.com/EmuELEC/es-theme-New-EmuELEC)
+<table>
+  <tr>
+    <td><a href='https://github.com/user-attachments/assets/8a80419e-580d-4ac2-abec-510824f180f5'><img src="https://github.com/user-attachments/assets/8a80419e-580d-4ac2-abec-510824f180f5"  width="300" /></a></td>
+    <td><a href='https://github.com/user-attachments/assets/55a58236-70f7-44f5-9979-92171f945731'><img src="https://github.com/user-attachments/assets/55a58236-70f7-44f5-9979-92171f945731"  width="300" /></a></td>
+  </tr>
+</table>
+
+### [TFT](https://github.com/anthonycaccese/es-theme-tft)
+<table>
+  <tr>
+    <td><a href='https://github.com/user-attachments/assets/9b7264e6-f440-497e-91a6-4f24850b0bce'><img src="https://github.com/user-attachments/assets/9b7264e6-f440-497e-91a6-4f24850b0bce"  width="300" /></a></td>
+    <td><a href='https://github.com/user-attachments/assets/c70b6d50-083e-4d73-9e32-ec47b4e73db1'><img src="https://github.com/user-attachments/assets/c70b6d50-083e-4d73-9e32-ec47b4e73db1"  width="300" /></a></td>
+  </tr>
+</table>
+
+### [White Logo 4:3](https://github.com/hoover900/es-theme-White-Logo-4-3)
+<table>
+  <tr>
+    <td><a href='https://github.com/user-attachments/assets/08880665-1f8e-443a-9c4a-d7e5f2fe5a36'><img src="https://github.com/user-attachments/assets/08880665-1f8e-443a-9c4a-d7e5f2fe5a36"  width="300" /></a></td>
+    <td><a href='https://github.com/user-attachments/assets/65e87bd7-4b04-4e30-91e8-14158022d02c'><img src="https://github.com/user-attachments/assets/65e87bd7-4b04-4e30-91e8-14158022d02c"  width="300" /></a></td>
   </tr>
 </table>
 
