@@ -1,7 +1,7 @@
 ### 05.08.2024
 * added [Minimalistic ArkOS boot logo](https://github.com/manster-zz/R36S-LINKS/wiki/Themes,-Bootlogos-and-Loading-Screens#minimalistic-arkos-boot-logo)
 * added [R36S Case](https://github.com/manster-zz/R36S-LINKS/wiki/Hardware-Modifications#r36s-case-) to the CAD models and 3D printing files section
-* added [All black mod](https://github.com/manster-zz/R36S-LINKS/wiki/Hardware-Modifications#all-black-mod-) to the Misc Modssection
+* added [All black mod](https://github.com/manster-zz/R36S-LINKS/wiki/Hardware-Modifications#all-black-mod-) to the Misc Mods section
 
 ### 04.08.2024
 * added [Storage Cases ‐ Bags](https://github.com/manster-zz/R36S-LINKS/wiki/Storage-Cases-%E2%80%90-Bags) page
