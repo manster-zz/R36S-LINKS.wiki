@@ -1,3 +1,8 @@
+### 05.08.2024
+* added [Minimalistic ArkOS boot logo](https://github.com/manster-zz/R36S-LINKS/wiki/Themes,-Bootlogos-and-Loading-Screens#minimalistic-arkos-boot-logo)
+* added [R36S Case](https://github.com/manster-zz/R36S-LINKS/wiki/Hardware-Modifications#r36s-case-) to the CAD models and 3D printing files section
+* added [All black mod](https://github.com/manster-zz/R36S-LINKS/wiki/Hardware-Modifications#all-black-mod-) to the Misc Modssection
+
 ### 04.08.2024
 * added [Storage Cases ‐ Bags](https://github.com/manster-zz/R36S-LINKS/wiki/Storage-Cases-%E2%80%90-Bags) page
 * updated [Portmaster Compatibility Thread](https://www.reddit.com/r/R36S/comments/1e7j92p/portmaster_games_tested_working_on_r36s_arkos/) link
