@@ -93,6 +93,19 @@
   </tr>
 </table>
 
+
+### [R36S Case](https://www.reddit.com/r/SBCGaming/comments/1ablo5b/created_a_r36s_case/) ![](https://img.shields.io/badge/Reddit-%23FF4500.svg?style=flat&logo=Reddit&logoColor=white)
+
+<table>
+  <tr>
+    <td><a href='https://www.reddit.com/r/SBCGaming/comments/1ablo5b/created_a_r36s_case/'><img src="https://github.com/user-attachments/assets/dfd1ca14-961c-4fb5-85c4-e6115d8fc68e"  width="300" /></a></td>
+    <td><a href='https://www.reddit.com/r/SBCGaming/comments/1ablo5b/created_a_r36s_case/'><img src="https://github.com/user-attachments/assets/a060d3d6-5993-4ae1-ba0c-04e131ca67c9"  width="300" /></a></td>
+    <td><a href='https://www.reddit.com/r/SBCGaming/comments/1ablo5b/created_a_r36s_case/'><img src="https://github.com/user-attachments/assets/f731fd65-6a52-4d7b-9ff6-1527f6ad2369"  width="300" /></a></td>
+  </tr>
+</table>
+
+
+
 ***
 
 # Internal WiFi Mods
