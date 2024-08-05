@@ -60,13 +60,13 @@ Price: ~$40 (on aliexpress sale sometimes only around $25)
 | OS                      | Linux                 |
 | Storage                 | 2x microSD card slots |
 | Battery                 | 3200mAh <sup>1</sup>             |
-| Dimensions              | 11.9cm × 8cm × 3.5cm <sup>2</sup>   |
-| Weight                  | 187 g <sup>3</sup>             |
+| Dimensions              | 13cm × 8.3cm × 3.5cm    |
+| Weight                  | 187 g <sup>2</sup>             |
 
 
 > <sup>1</sup> Some sellers state that the battery is 3500mAh, but that's not true. Usually it's a removable 3.7 V 3200 mAh Li-ion battery (type 804066) with a standard 2-pin JST 1.25mm connector - [Battery Replacement Guide](https://techtactician.com/r36s-handheld-battery-replacement/)
 
-> <sup>2 3</sup> needs confirmation
+> <sup>2</sup> needs confirmation
 
 ***
 
