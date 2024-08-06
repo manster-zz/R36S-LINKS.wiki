@@ -130,7 +130,7 @@ Outdated / Last Update Apr 27, 2023
 
 Outdated / lightweight Linux distribution with RetroArch interface
 ### Download
-#### https://www.lakka.tv/get/macos/rg351mp/
+#### https://www.lakka.tv/get/
 ### Wiki / Documentation / FAQ / How-To
 #### https://www.lakka.tv/doc/Home/
 
