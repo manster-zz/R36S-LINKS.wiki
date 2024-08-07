@@ -29,15 +29,15 @@
   </tr>
 </table>
 
-
-
-
 ### Emulator and roms
 Fast-Forward performance with standard settings and without frameskip.
 * GBA - gpSP
      * Pokemon - FireRed Version (USA, Europe)
 * SNES - Supafaust
      * Super Mario World (USA)
+
+### Device
+Transparent black R36S. Original display.  Sold By: YYDZ GAME Store (2024-03-19)
 
 ***
 
@@ -97,8 +97,7 @@ Fast-Forward performance with standard settings and without frameskip.
   <tr>
     <th>Firmware<br></th>
     <th>TF1 (OS)</th>
-    <th>Boot time <sup>fresh install</sup></th>
-    <th>Boot time <sup>with roms</sup></th>
+    <th>Boot time</th>
     <th>GBA</th>
     <th>SNES</th>
   </tr></thead>
@@ -107,31 +106,27 @@ Fast-Forward performance with standard settings and without frameskip.
     <td>AmberELEC</td>
     <td><img src="https://github.com/user-attachments/assets/6017239c-b2b6-4984-a8d6-00a7b50b6de9"  height="70" /></td>
     <td>28s</td>
-    <td></td>
-    <td></td>
-    <td></td>
+    <td>385 FPS</td>
+    <td>150 FPS</td>
   </tr>
   <tr>
     <td>AmberELEC</td>
     <td><img src="https://github.com/user-attachments/assets/2d0851b6-2b32-4a62-a73d-60528039a963"  height="70" /></td>
     <td>28s</td>
-    <td></td>
-    <td></td>
-    <td></td>
+    <td>395 FPS</td>
+    <td>150 FPS</td>
   </tr>
   <tr>
     <td>ArkOS</td>
     <td><img src="https://github.com/user-attachments/assets/6017239c-b2b6-4984-a8d6-00a7b50b6de9"  height="70" /></td>
     <td>15s</td>
-    <td></td>
-    <td></td>
-    <td></td>
+    <td>470 FPS</td>
+    <td>140 FPS</td>
   </tr>
   <tr>
     <td>ArkOS</td>
     <td><img src="https://github.com/user-attachments/assets/2d0851b6-2b32-4a62-a73d-60528039a963"  height="70" /></td>
     <td>15s</td>
-    <td></td>
     <td></td>
     <td></td>
   </tr>
@@ -141,13 +136,11 @@ Fast-Forward performance with standard settings and without frameskip.
     <td>15s</td>
     <td></td>
     <td></td>
-    <td></td>
   </tr>
   <tr>
     <td>ROCKNIX</td>
     <td><img src="https://github.com/user-attachments/assets/2d0851b6-2b32-4a62-a73d-60528039a963"  height="70" /></td>
     <td>32s</td>
-    <td></td>
     <td></td>
     <td></td>
   </tr>
@@ -157,6 +150,7 @@ Fast-Forward performance with standard settings and without frameskip.
 ***
 
 # Stock SD Cards
+Boot process is fast. Very poor GBA performance.
 
 <table><thead>
   <tr>
@@ -189,9 +183,44 @@ Fast-Forward performance with standard settings and without frameskip.
     <td>32GB</td>
     <td>64GB - 15092 games</td>
     <td>18s</td>
-    <td>180</td>
-    <td>134</td>
+    <td>180 FPS</td>
+    <td>134 FPS</td>
   </tr>
+  <tr>
+    <td>ArkOS 04232022</td>
+    <td>stock SD 32GB</td>
+    <td><img src="https://github.com/user-attachments/assets/5786849f-a743-4578-aba4-98fd1bbd5a39"  height="70" /> <sup>1</sup></td>
+    <td>23s</td>
+    <td>180 FPS</td>
+    <td>134 FPS</td>
+  </tr>
+    <td>ArkOS</td>
+    <td><img src="https://github.com/user-attachments/assets/6017239c-b2b6-4984-a8d6-00a7b50b6de9"  height="70" /></td>
+    <td>stock SD 64GB - 15092 games</td>
+    <td>18s</td>
+    <td>400 FPS</td>
+    <td>140 FPS</td>
+  </tr>
+
 </tbody>
 </table>
 
+<sup>1</sup> Samsung EVO Select (2021) loaded with 1393 games
+
+***
+
+# Misc stuff
+
+### ArkOS
+* Flashing the image with Rufus takes about  minutes.
+* First Boot Process for ArkOS takes about 3 minutes.
+* Using ArkOS on a 16GB card leaves 5.49GB of space in the EASYROMS partition.
+* Using ArkOS on a 32GB card leaves GB of space in the EASYROMS partition.
+* Fast-Forward speed of up to 900 FPS is possible in Pokemon - FireRed Version (USA, Europe) with the GBA - gpSP core.
+
+### AmberELEC
+* Flashing the image with Rufus takes about X minutes
+* First Boot Process for AmberELEC takes about X minutes.
+* Using AmberELEC on a 16GB card leaves GB of space in the GAMES partition.
+* Using AmberELEC on a 32GB card leaves 22.7GB of space in the GAMES partition.
+* Fast-Forward speed of up to 650 FPS is possible in Pokemon - FireRed Version (USA, Europe) with the GBA - gpSP core.
