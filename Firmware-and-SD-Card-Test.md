@@ -23,6 +23,9 @@
 
 ### microSD Cards
 
+> [!IMPORTANT]
+> Refer to the [SD Card section](https://github.com/manster-zz/R36S-LINKS/wiki/Compatibility-Lists#sd-cards) for compatibility. Not every card works in the TF2 slot.
+
 <table>
   <tr>
     <td><img src="https://github.com/user-attachments/assets/5786849f-a743-4578-aba4-98fd1bbd5a39"  height="70" /></td>
