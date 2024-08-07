@@ -212,8 +212,8 @@ Boot process is fast. Very poor GBA performance.
 # Misc stuff
 
 ### ArkOS
-* Flashing the image with Rufus takes about  minutes.
-* First Boot Process for ArkOS takes about 3 minutes.
+* Flashing the image with Rufus takes about 10 minutes.
+* First Boot Process for ArkOS takes about 3-4 minutes.
 * Using ArkOS on a 16GB card leaves 5.49GB of space in the EASYROMS partition.
 * Using ArkOS on a 32GB card leaves GB of space in the EASYROMS partition.
 * Fast-Forward speed of up to 900 FPS is possible in Pokemon - FireRed Version (USA, Europe) with the GBA - gpSP core.
