@@ -186,7 +186,8 @@ Graphical elements or images that are displayed on top of the main screen conten
 The number of pixels per inch (PPI) on a screen, affecting sharpness and clarity.
 
 **Port**  
-Adapting software so it can run on a different platform than originally intended.
+A version of a game that has been adapted to run on a different platform from the original. This can involve changes to the graphics, controls, or other aspects to suit the new platform's capabilities.
+
 
 **Patch**  
 A piece of software designed to update or fix issues in existing programs or games.
