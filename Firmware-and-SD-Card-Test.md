@@ -180,16 +180,16 @@ Boot process is fast. Very poor GBA performance.
     <td>64GB - 15077 games</td>
     <td>❌</td>
     <td>20s</td>
-    <td>180</td>
-    <td>144</td>
+    <td>180 FPS</td>
+    <td>144 FPS</td>
   </tr>
   <tr>
     <td>ArkOS 04232022</td>
     <td>64GB - 15086 games</td>
     <td>❌</td>
     <td>16s</td>
-    <td>180</td>
-    <td>133</td>
+    <td>180 FPS</td>
+    <td>133 FPS</td>
   </tr>
   <tr>
     <td>ArkOS 04232022</td>
