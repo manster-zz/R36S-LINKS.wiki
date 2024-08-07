@@ -38,9 +38,9 @@
 
 Brand: GAME CONSOLE | GAME STATION | POCKET BOY
 
-Release date: 10 / 2023
+:date:Release date: 10 / 2023
 
-Price: ~$40 (on aliexpress sale sometimes only around $25)
+:moneybag:Price: ~$40 (on aliexpress sale sometimes only around $25)
 
 | Specification      <br> | Detail                |
 | ----------------------- | --------------------- |
@@ -59,12 +59,12 @@ Price: ~$40 (on aliexpress sale sometimes only around $25)
 | Speaker                 | Mono 8W speaker       |
 | OS                      | Linux                 |
 | Storage                 | 2x microSD card slots |
-| Battery                 | 3200mAh <sup>1</sup>             |
+| Battery                 | 3000/3200mAh <sup>1</sup>             |
 | Dimensions              | 13cm × 8.3cm × 3.5cm    |
 | Weight                  | 187 g <sup>2</sup>             |
 
 
-> <sup>1</sup> Some sellers state that the battery is 3500mAh, but that's not true. Usually it's a removable 3.7 V 3200 mAh Li-ion battery (type 804066) with a standard 2-pin JST 1.25mm connector - [Battery Replacement Guide](https://techtactician.com/r36s-handheld-battery-replacement/)
+> <sup>1</sup> :battery:Some sellers state that the battery is 3500mAh, but that's not true. Usually it's a removable 3.7 V 3000 or 3200 mAh Li-ion battery (type 804066) with a standard 2-pin JST 1.25mm connector - [Battery Replacement Guide](https://techtactician.com/r36s-handheld-battery-replacement/)
 
 > <sup>2</sup> needs confirmation
 
