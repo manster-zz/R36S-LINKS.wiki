@@ -1,9 +1,9 @@
 # Table of Contents
 - [ArkOS Community Maintained Image](#arkos-community-maintained-image)
 - [AmberELEC](#amberelec)
-- [ROCKNIX](#rocknix)
 - [ArkOS](#arkos)
 - [cHAos multi panel R3xS](#chaos-multi-panel-r3xs)
+- [ROCKNIX](#rocknix)
 - [JELOS](#jelos)
 - [UnofficialOS](#unofficialos)
 - [Lakka](#lakka)
@@ -18,7 +18,7 @@
 ***
 
 >[!TIP]
-> The recommended Firmwares are **Community Maintained ArkOS**, **AmberELEC** and **ROCKNIX**.
+> The recommended Firmwares are **Community Maintained ArkOS** and **AmberELEC**.
 
 ***
 
@@ -61,20 +61,6 @@ These custom firmwares usually have a special version of [EmulationStation](http
 
 ***
 
-# ROCKNIX
-
-[<img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/486c32e2-ee2f-491f-9205-24d8bc6fc075"  width="300"  />](https://rocknix.org/)
-
-### Download
-[![GitHub Release](https://img.shields.io/github/v/release/ROCKNIX/distribution)](https://github.com/ROCKNIX/distribution/releases)
-#### https://github.com/ROCKNIX/distribution/releases
-### Wiki / Documentation / FAQ / How-To
-#### https://rocknix.org/devices/unbranded/game-console-r35s-r36s/
-
->ROCKNIX started as a fork of JELOS by a few of the former JELOS team members.
-
-*** 
-
 # ArkOS
 
 [<img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/1ba003f0-4926-4add-885b-67c41cc1c1f6"  width="300"  />](https://github.com/christianhaitian/arkos/wiki)
@@ -101,6 +87,20 @@ Debug image, supports 3 different display panels, fork of AmberELEC.
 #### https://amberelec.org/guides/getting-started
 
 ***
+
+# ROCKNIX
+
+[<img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/486c32e2-ee2f-491f-9205-24d8bc6fc075"  width="300"  />](https://rocknix.org/)
+
+### Download
+[![GitHub Release](https://img.shields.io/github/v/release/ROCKNIX/distribution)](https://github.com/ROCKNIX/distribution/releases)
+#### https://github.com/ROCKNIX/distribution/releases
+### Wiki / Documentation / FAQ / How-To
+#### https://rocknix.org/devices/unbranded/game-console-r35s-r36s/
+
+>ROCKNIX started as a fork of JELOS by a few of the former JELOS team members.
+
+*** 
 
 # JELOS
 
