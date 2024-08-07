@@ -1,5 +1,6 @@
 ### 07.08.2024
 * removed ROCKNIX from the "recommended firmwares" tip and reorganized the Custom Firmware ‐ Operating System (OS) page
+* added [Firmware and SD Card Test](https://github.com/manster-zz/R36S-LINKS/wiki/Firmware-and-SD-Card-Test)
 
 ### 05.08.2024
 * added [Minimalistic ArkOS boot logo](https://github.com/manster-zz/R36S-LINKS/wiki/Themes,-Bootlogos-and-Loading-Screens#minimalistic-arkos-boot-logo)
