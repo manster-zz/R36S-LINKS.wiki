@@ -10,7 +10,7 @@
 
 # Emulationstation Theme Gallery
 
-### [Emulationstation Theme Gallery](https://github.com/Jetup13/Emulationstation-OGA-Theme-Gallery)
+# [Link to the Emulationstation Theme Gallery](https://github.com/Jetup13/Emulationstation-OGA-Theme-Gallery)
 
 ***
 
