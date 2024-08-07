@@ -18,7 +18,7 @@
 ***
 
 >[!TIP]
-> The recommended Firmwares are **Community Maintained ArkOS** and **AmberELEC**.
+> The recommended Firmwares are **Community Maintained ArkOS** and **AmberELEC**. [Firmware and SD Card Test](https://github.com/manster-zz/R36S-LINKS/wiki/Firmware-and-SD-Card-Test)
 
 ***
 
