@@ -1,10 +1,19 @@
-# Firmware and SD Card Test
+# Conclusion
 
-> [!IMPORTANT]
-> Some inconsistencies here were probably caused due to different settings during the test.
+* Minimal performance difference between different SD cards
+* ArkOS has better fast-forward performance for GBA + SNES
+* ArkOS takes about 15-16 seconds to boot
+* AmberELEC takes between 24-33 seconds to boot
+* Themes can affect the boot time by a few seconds
+* Time needed for flashing process + initial boot up/partition creation ranges from 2-14 minutes
+* I can recommend ArkOS and AmberELEC. Features are almost identical.
+* I can't recommend ROCKNIX (see [reddit thread](https://www.reddit.com/r/R36S/comments/1elwviq/does_anyone_have_experience_with_rocknix_on_the/))
+* Instead of using Lakka, I can recommend [this feature](https://github.com/christianhaitian/arkos/wiki/Frequently-Asked-Questions---CHI#q-what-is-bart-and-how-do-i-access-it) in ArkOS
+* Stock SD cards suck
 
 ***
 
+# Firmware and SD Card Test
 
 ### Firmwares
 * AmberELEC-RG351MP.aarch64-prerelease-20240804_1341.img
@@ -117,44 +126,16 @@ Transparent black R36S. Original display.  Sold By: YYDZ GAME Store (2024-03-19)
 <tbody>
   <tr>
     <td>AmberELEC</td>
-    <td><img src="https://github.com/user-attachments/assets/6017239c-b2b6-4984-a8d6-00a7b50b6de9"  height="70" /></td>
-    <td>28s</td>
-    <td>385 FPS</td>
-    <td>150 FPS</td>
-  </tr>
-  <tr>
-    <td>AmberELEC</td>
-    <td><img src="https://github.com/user-attachments/assets/2d0851b6-2b32-4a62-a73d-60528039a963"  height="70" /></td>
-    <td>28s</td>
-    <td>395 FPS</td>
-    <td>150 FPS</td>
-  </tr>
-  <tr>
-    <td>AmberELEC</td>
-    <td><img src="https://github.com/user-attachments/assets/5786849f-a743-4578-aba4-98fd1bbd5a39"  height="70" /></td>
-    <td>24s</td>
-    <td>385 FPS</td>
+    <td><img src="https://github.com/user-attachments/assets/6017239c-b2b6-4984-a8d6-00a7b50b6de9"  height="70" /><img src="https://github.com/user-attachments/assets/2d0851b6-2b32-4a62-a73d-60528039a963"  height="70" /><img src="https://github.com/user-attachments/assets/5786849f-a743-4578-aba4-98fd1bbd5a39"  height="70" /><img src="https://github.com/user-attachments/assets/5d7862cf-af85-4b03-8167-cdb124790529"  height="70" /></td>
+    <td>24-28s <sup>1</sup></td>
+    <td>385-395 FPS</td>
     <td>150 FPS</td>
   </tr>
   <tr>
     <td>ArkOS</td>
-    <td><img src="https://github.com/user-attachments/assets/6017239c-b2b6-4984-a8d6-00a7b50b6de9"  height="70" /></td>
+    <td><img src="https://github.com/user-attachments/assets/6017239c-b2b6-4984-a8d6-00a7b50b6de9"  height="70" /><img src="https://github.com/user-attachments/assets/2d0851b6-2b32-4a62-a73d-60528039a963"  height="70" /><img src="https://github.com/user-attachments/assets/5786849f-a743-4578-aba4-98fd1bbd5a39"  height="70" /><img src="https://github.com/user-attachments/assets/5d7862cf-af85-4b03-8167-cdb124790529"  height="70" /></td>
     <td>15s</td>
-    <td>470 FPS <sup>1</sup></td>
-    <td>140 FPS</td>
-  </tr>
-  <tr>
-    <td>ArkOS</td>
-    <td><img src="https://github.com/user-attachments/assets/2d0851b6-2b32-4a62-a73d-60528039a963"  height="70" /></td>
-    <td>15s</td>
-    <td>415 FPS</td>
-    <td>140 FPS</td>
-  </tr>
-  <tr>
-    <td>ArkOS</td>
-    <td><img src="https://github.com/user-attachments/assets/5786849f-a743-4578-aba4-98fd1bbd5a39"  height="70" /></td>
-    <td>15s</td>
-    <td>405 FPS</td>
+    <td>405-415 FPS</td>
     <td>140 FPS</td>
   </tr>
   <tr>
@@ -174,7 +155,7 @@ Transparent black R36S. Original display.  Sold By: YYDZ GAME Store (2024-03-19)
 </tbody>
 </table>
 
-<sup>1</sup> was probably caused by some different setting
+<sup>1</sup> Fastest was Samsung EVO Select (2021)
 
 ***
 
@@ -246,13 +227,14 @@ Boot process is fast. Very poor GBA performance.
 ### ArkOS
 * Flashing the image with Rufus takes up to 10 minutes. Fastest was on Samsung EVO Select (2021) 128GB with 2min 10s.
 * First Boot Process for ArkOS takes about 3-4 minutes.
-* Using ArkOS on a 16GB card leaves 5.49GB of space in the EASYROMS partition.
-* Using ArkOS on a 32GB card leaves 20.8GB of space in the EASYROMS partition.
+* Using ArkOS on a 16GB card leaves 5.49GB of space for the EASYROMS partition.
+* Using ArkOS on a 32GB card leaves 20.8GB of space for the EASYROMS partition.
 * Fast-Forward speed of up to 900 FPS is possible in Pokemon - FireRed Version (USA, Europe) with the GBA - gpSP core.
 
 ### AmberELEC
-* Flashing the image with Rufus takes about up to minutes. Fastest was on Samsung EVO Select (2021) 128GB with 50s.
+* Flashing the image with Rufus takes about up to 6 minutes. Fastest was on Samsung EVO Select (2021) 128GB with 50s.
 * First Boot Process for AmberELEC takes about 1-2 minutes.
-* Using AmberELEC on a 16GB card leaves GB of space in the GAMES partition.
-* Using AmberELEC on a 32GB card leaves 22.7GB of space in the GAMES partition.
+* Using AmberELEC on a 16GB card leaves 7.44GB of space for the GAMES partition.
+* Using AmberELEC on a 32GB card leaves 22.7GB of space for the GAMES partition.
 * Fast-Forward speed of up to 650 FPS is possible in Pokemon - FireRed Version (USA, Europe) with the GBA - gpSP core.
+* Does not support custom boot and loading screens.
