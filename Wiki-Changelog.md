@@ -1,5 +1,6 @@
 #### 08.08.2024
 * re-organized the sidebar
+* re-wrote the solution to fix the [Black Screen](https://github.com/manster-zz/R36S-LINKS/wiki/Problems-and-Troubleshooting#black-screen) issue
 
 #### 07.08.2024
 * removed ROCKNIX from the "recommended firmwares" tip and reorganized the Custom Firmware ‐ Operating System (OS) page
