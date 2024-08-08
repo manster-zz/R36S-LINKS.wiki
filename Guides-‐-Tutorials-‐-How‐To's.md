@@ -12,7 +12,7 @@
 
 This is the first step you should take before doing anything with your console. Save the contents of the microSD to your computer.
 
-The :page_facing_up:**`rg351mp-kernel.dtb`** and :page_facing_up:**`rk3326-r35s-linux.dtb`** from the :file_folder:BOOT partition are the most important files. You're probably going to need them to fix the problems that the [different screens](https://github.com/manster-zz/R36S-LINKS/wiki/The-R36S#different-display-panels--screen-versions) create.
+The :page_facing_up:**`rk3326-r35s-linux.dtb`** from the :file_folder:BOOT partition is the most important file. You're probably going to need this to fix the problems that the [different screens](https://github.com/manster-zz/R36S-LINKS/wiki/The-R36S#different-display-panels--screen-versions) create.
 
 > [!IMPORTANT]
 > There are at least 5 different screen / display panel versions for the R36S that often cause problems ([black screen issue](https://github.com/manster-zz/R36S-LINKS/wiki/Problems-and-Troubleshooting#black-screen)) within the firmware flashing/install process.
