@@ -1,6 +1,6 @@
 # Table of Contents
 - [SD Cards](#sd-cards)
-- [R3XS TF2 microSD Card and WiFi Dongle Compatibility List](#r3xs-tf2-microsd-card-and-wifi-dongle-compatibility-list)
+- [WiFi Dongles](#wifi-dongles)
 - [N64 Compatability List](#n64-compatability-list)
 - [PSP Compatability List](#psp-compatability-list)
 - [Game Compatability Videos](#game-compatability-videos-)
@@ -25,12 +25,6 @@ The R36S has 2 microSD card slots. Users can choose between a 1 card and a 2 car
 > [!WARNING]  
 > Not every card will work in the TF2 slot, please refer to the following spreadsheet.
 
-## R3XS TF2 microSD Card and WiFi Dongle Compatibility List
-
-[<img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/8ddaa6fb-a532-4335-9946-c065c97bcc73"  width="250"  />](https://docs.google.com/spreadsheets/d/1gWxtr-GmwWop-_qGUq022RXxK2aTLpPg9Qra68TQLI8/edit?gid=0#gid=0)
-
-### https://docs.google.com/spreadsheets/d/1gWxtr-GmwWop-_qGUq022RXxK2aTLpPg9Qra68TQLI8/edit?gid=0#gid=0
-
 ## Advantages of a dual SD card setup:
 
 * If the OS somehow gets corrupted or defect or if you break something while tinkering, it's easier to replace/re-flashing the cfw. No need to re-copy all the roms/scraped images.
@@ -41,7 +35,12 @@ The R36S has 2 microSD card slots. Users can choose between a 1 card and a 2 car
 
 * You can swap rom cards between devices that have different display panels.
 
+***
 
+# WiFi Dongles
+
+### [R3XS TF2 microSD Card and WiFi Dongle Compatibility List](https://docs.google.com/spreadsheets/d/1gWxtr-GmwWop-_qGUq022RXxK2aTLpPg9Qra68TQLI8/edit?gid=0#gid=0)
+[<img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/8ddaa6fb-a532-4335-9946-c065c97bcc73"  width="250"  />](https://docs.google.com/spreadsheets/d/1gWxtr-GmwWop-_qGUq022RXxK2aTLpPg9Qra68TQLI8/edit?gid=0#gid=0)
 
 ***
 
