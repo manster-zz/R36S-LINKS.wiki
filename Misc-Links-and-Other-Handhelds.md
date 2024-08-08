@@ -1,6 +1,6 @@
 # Table of Contents
 
-- [Biggest Communities <img src="https://github.com/user-attachments/assets/19b5fd7e-e20f-4eb3-8ed3-d9ca61ecc3e8"  width="30"/>](#biggest-communities-)
+- [Big Communities <img src="https://github.com/user-attachments/assets/19b5fd7e-e20f-4eb3-8ed3-d9ca61ecc3e8"  width="30"/>](#big-communities-)
 - [Other Communities <img src="https://github.com/user-attachments/assets/f91cae7f-1707-4f64-9a6f-5b798b84965d"  width="30"/>](#other-communities-)
 - [Handheld Spreadsheets and Lists <img src="https://github.com/user-attachments/assets/a7620046-7991-497f-a0d7-f50dbc7f41c3"  width="30"/>](#handheld-spreadsheets-and-lists-)
 - [General Retro Emulation Handheld Links <img src="https://github.com/user-attachments/assets/29c6b946-7f6a-4720-b17d-aeda4ec8afaa"  width="30"/>](#general-retro-emulation-handheld-links-)
@@ -11,13 +11,14 @@
 
 ***
 
-# Biggest Communities ![icons8-steigende-tendenz-48](https://github.com/user-attachments/assets/19b5fd7e-e20f-4eb3-8ed3-d9ca61ecc3e8)
+# Big Communities ![icons8-steigende-tendenz-48](https://github.com/user-attachments/assets/19b5fd7e-e20f-4eb3-8ed3-d9ca61ecc3e8)
 
-[Retro Handhelds Discord](https://discord.gg/retrohandhelds)
 
-[r/SBCGaming](https://www.reddit.com/r/SBCGaming/)
 
-[r/MiyooMini](https://www.reddit.com/r/MiyooMini/)
+
+![icons8-stern-gefüllt-30](https://github.com/user-attachments/assets/d2c9a5bf-5e98-4aad-ae8d-6c58da575ab6) [Retro Handhelds Discord](https://discord.gg/retrohandhelds)
+
+![icons8-stern-gefüllt-30](https://github.com/user-attachments/assets/d2c9a5bf-5e98-4aad-ae8d-6c58da575ab6) [r/SBCGaming](https://www.reddit.com/r/SBCGaming/)
 
 [r/ANBERNIC](https://www.reddit.com/r/ANBERNIC/)
 
@@ -25,27 +26,51 @@
 
 [r/emulation](https://www.reddit.com/r/emulation/)
 
+[r/MiyooMini](https://www.reddit.com/r/MiyooMini/)
+
 [r/RetroArch](https://www.reddit.com/r/RetroArch/)
 
+[r/retrogaming](https://www.reddit.com/r/retrogaming/)
+
+[r/retroid](https://www.reddit.com/r/retroid/)
+
+[r/RG35XX](https://www.reddit.com/r/RG35XX/)
+
+
+[]()
+
+[]()
+
+***
+
 # Other Communities ![icons8-reddit-48](https://github.com/user-attachments/assets/f91cae7f-1707-4f64-9a6f-5b798b84965d)
+<sup>over 1k members</sup>
+
+[r/AnaloguePocket](https://www.reddit.com/r/AnaloguePocket/)
+
+[r/ayaneo](https://www.reddit.com/r/ayaneo/)
+
+[r/batocera](https://www.reddit.com/r/batocera/)
+
+[r/emudeck](https://www.reddit.com/r/emudeck/)
+
+[r/fpgagaming](https://www.reddit.com/r/fpgagaming/)
 
 [r/Miyoo](https://www.reddit.com/r/Miyoo/)
 
-[r/miyooa30](https://www.reddit.com/r/miyooa30/)
+[r/odinhandheld](https://www.reddit.com/r/odinhandheld/)
+
+[r/odroid](https://www.reddit.com/r/odroid/)
+
+[r/pico8](https://www.reddit.com/r/pico8/)
 
 [r/PowKiddy](https://www.reddit.com/r/PowKiddy/)
 
 [r/R36S](https://www.reddit.com/r/R36S/)
 
-[r/RG280V](https://www.reddit.com/r/RG280V/)
-
-[r/RG28XX](https://www.reddit.com/r/RG28XX/)
-
 [r/RG350](https://www.reddit.com/r/RG350/)
 
-[r/RG35](https://www.reddit.com/r/RG351/)
-
-[r/RG35XX](https://www.reddit.com/r/RG35XX/)
+[r/RG351](https://www.reddit.com/r/RG351/)
 
 [r/RG353M](https://www.reddit.com/r/RG353M/)
 
@@ -89,9 +114,11 @@
 
 # General Retro Emulation Handheld Links ![icons8-internet-48](https://github.com/user-attachments/assets/29c6b946-7f6a-4720-b17d-aeda4ec8afaa)
 
-[Retro Game Corps (emulation guides, tips, and reviews)](https://retrogamecorps.com/)
+[Retro Game Corps](https://retrogamecorps.com/) (emulation guides, tips, and reviews)
 
-[Joey's Retro Handhelds (reviews, tips, tricks and retro emulation)](https://joeysretrohandhelds.com/)
+[Joey's Retro Handhelds](https://joeysretrohandhelds.com/) (reviews, tips, tricks and retro emulation)
+
+[Retro Handhelds](https://retrohandhelds.gg/) (community of sites, projects, and servers)
 
 [Device Input Lag Reference v2](https://docs.google.com/spreadsheets/d/1RltJBQJjsyeNYTN67gnZN6eVs14de9n20twEcfbQSSw/edit?gid=0#gid=0)
 
@@ -103,11 +130,9 @@
 
 [Which device is right for me?](https://www.reddit.com/r/SBCGaming/comments/1bl9oky/which_device_is_right_for_me_if_youre_new_to_the/)
 
-[]()
+[Welcome to the world of retro gaming handhelds! (Guides, resources, and more) - 2023 Update](https://www.reddit.com/r/SBCGaming/comments/182bnjo/welcome_to_the_world_of_retro_gaming_handhelds/) (lots of links to resources for many handhelds, subreddits, discord servers, youtube channels, firmwares,...)
 
-[]()
-
-[]()
+[Emulation General Wiki](https://emulation.gametechwiki.com/index.php/Main_Page)
 
 ***
 
@@ -131,9 +156,9 @@
 
 [Official RetroArch / Libretro Documentation](https://docs.libretro.com/)
 
-[RetroArch Starter Guide (Core options, RetroAchievements, Cheats,...)](https://retrogamecorps.com/2022/02/28/retroarch-starter-guide/)
+[RetroArch Starter Guide](https://retrogamecorps.com/2022/02/28/retroarch-starter-guide/) (Core options, RetroAchievements, Cheats,...)
 
-[Handheld Screen Settings (Overlays, Shaders, Colorization,...)](https://retrogamecorps.com/2021/01/28/guide-handheld-screen-settings-for-rg351-devices/)
+[Handheld Screen Settings](https://retrogamecorps.com/2021/01/28/guide-handheld-screen-settings-for-rg351-devices/) (Overlays, Shaders, Colorization,...)
 
 [RetroArch Perfect Overlays for 640x480 Handhelds](https://github.com/ourigen/perfect_overlays)
 
@@ -151,7 +176,6 @@
 
 # YouTube Channels ![icons8-youtube-48](https://github.com/user-attachments/assets/7fb1f83c-b652-4557-a879-680134d353c8)
 
-
 [Retro Game Corps](https://www.youtube.com/@RetroGameCorps)
 
 [Joey's Retro Handhelds](https://www.youtube.com/channel/UCwUiHJUm1wpSaUXiQt_H12A)
@@ -167,7 +191,7 @@
 []()
 
 []()
-
+<sup>probably missing hundreds here</sup>
 
 
 ***
@@ -186,11 +210,16 @@
 
 [Recommended DS games that require little to no touchpad controls](https://docs.google.com/spreadsheets/d/1gVtPEthhrM9hTZoNCDMVzqb4U9RGclv2YAr55rlQ59E/edit?gid=0#gid=0)
 
-[]()
+[GameBrew](https://www.gamebrew.org/wiki/Main_Page) (a wiki dedicated to homebrew for all Video Game Systems)
 
 []()
 
 []()
+
+***
+
+If there are any errors or important links missing, please send me a message at [reddit}(https://www.reddit.com/user/_manster_/).
+
 ***
 
 <sub>Icons from [Icons8](https://icons8.com/)</sub>
