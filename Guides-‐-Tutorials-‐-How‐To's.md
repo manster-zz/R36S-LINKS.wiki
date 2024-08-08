@@ -49,6 +49,10 @@ The :page_facing_up:**`rg351mp-kernel.dtb`** and :page_facing_up:**`rk3326-r35s-
 <details>
 <summary>➡️ CLICK HERE TO SHOW THE GUIDES ⬅️</summary>
 
+### [R35S/R36S Setup Guide](https://joeysretrohandhelds.com/guides/r35s-r36s-setup-guide/) (by Joey's Retro Handhelds)
+
+***
+
 ### [R36S BASIC CONFIGURATION](https://docs.google.com/document/d/1TXIiTF2NsHRsSbUkRIKl5hbDRXB5qOFdIuEhmOaG_jE/edit#heading=h.ldazq3k939ff) (by KuvZz)
 
 ***
