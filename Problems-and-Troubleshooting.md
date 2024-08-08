@@ -27,9 +27,18 @@ There have also been [reports](https://www.reddit.com/r/R36S/comments/1crogee/pe
 
 ## Solution
 
-<a href='https://github.com/user-attachments/assets/8af6c1e7-f83e-4775-a981-e1ad9a332a65'><img src="https://github.com/user-attachments/assets/8af6c1e7-f83e-4775-a981-e1ad9a332a65"  width="600"/></a>
+![samsung](https://github.com/user-attachments/assets/f58674e4-67b2-4107-836b-75faa01fbd2e)
+![61nIJnYeOPL _AC_SL1500_](https://github.com/user-attachments/assets/cba51b0a-edf3-4a0a-8ad9-471e0891b55a)
+![71jjW9GLOTL _AC_SL1500_](https://github.com/user-attachments/assets/5750b10a-d7cb-4a72-abe8-30afed2259ce)
+![71NbDJc7kPL _AC_SL1500_](https://github.com/user-attachments/assets/ce4bd58d-b999-4cc6-ae63-90b319a4773a)
+![610RGwnMXCL _AC_SL1000_](https://github.com/user-attachments/assets/7e58bbcf-b3c6-43d1-801b-0ed888dcb763)
+![ktc-product-flash-microsd-sdcs2-64gb-sp-1-zm-lg](https://github.com/user-attachments/assets/fa65b935-e37f-410a-8257-daae9e8f1cbf)
+![61reR1Z5yAL _AC_SL1430_](https://github.com/user-attachments/assets/78e0b2b1-0398-4b0a-88c1-1885a4a913e7)
+![Screenshot 2024-08-08 at 02-15-27 Amazon com PNY 128GB](https://github.com/user-attachments/assets/c3d4a903-e30c-40d9-8413-10d7485bd704)
+![Screenshot 2024-08-08 at 02-15-55 Amazon com PNY 64GB P](https://github.com/user-attachments/assets/9d6f0951-c2bc-4142-8ffd-fa3b7275cfb7)
+![Screenshot 2024-08-08 at 02-16-30 Amazon com INLAND Mic](https://github.com/user-attachments/assets/cf9d091e-d6a5-43d5-a4d8-d7aa3c35c018)
 
-Use quality/branded microSD cards. Please refer to the [SD Card](https://github.com/manster-zz/R36S-LINKS/wiki/Compatibility-Lists#sd-cards) section and [Compatibility List](https://github.com/manster-zz/R36S-LINKS/wiki/Compatibility-Lists#r3xs-tf2-microsd-card-and-wifi-dongle-compatibility-list).
+Use quality/branded microSD cards. Please refer to the [SD Card](https://github.com/manster-zz/R36S-LINKS/wiki/Compatibility-Lists#sd-cards) section and [Compatibility List](https://docs.google.com/spreadsheets/d/1gWxtr-GmwWop-_qGUq022RXxK2aTLpPg9Qra68TQLI8/edit?gid=0#gid=0).
 
 >[!NOTE]
 > Not every card will work in the TF2 slot.
