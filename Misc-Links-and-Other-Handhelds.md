@@ -218,7 +218,7 @@
 
 ***
 
-If there are any errors or important links missing, please send me a message at [reddit}(https://www.reddit.com/user/_manster_/).
+If there are any errors or important links missing, please send me a message at [reddit](https://www.reddit.com/user/_manster_/).
 
 ***
 
