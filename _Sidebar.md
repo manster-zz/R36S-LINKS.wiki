@@ -19,8 +19,14 @@
 
 * [Themes, Bootlogos, Loading Screens](https://github.com/manster-zz/R36S-LINKS/wiki/Themes,-Bootlogos-and-Loading-Screens)
 * [Advanced Guides ‐ Tutorials](https://github.com/manster-zz/R36S-LINKS/wiki/Advanced-Guides-%E2%80%90-Tutorials-%E2%80%90-How%E2%80%90To's)
-* [Problems and Troubleshooting](https://github.com/manster-zz/R36S-LINKS/wiki/Problems-and-Troubleshooting)
 * [Hardware Modifications](https://github.com/manster-zz/R36S-LINKS/wiki/Hardware-Modifications)
+
+***
+
+### Help Section
+* [Problems and Troubleshooting](https://github.com/manster-zz/R36S-LINKS/wiki/Problems-and-Troubleshooting)
+* [Black Screen Fix](https://github.com/manster-zz/R36S-LINKS/wiki/Problems-and-Troubleshooting#black-screen)
+* [Stuck during Boot](https://github.com/manster-zz/R36S-LINKS/wiki/Problems-and-Troubleshooting#stuck-on-the-bootlogo)
 
 ***
 
