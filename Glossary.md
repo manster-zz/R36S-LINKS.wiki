@@ -1,7 +1,5 @@
 # Retro Handhelds Glossary
 
-> Some of these are obvious, but I'm trying to make this site "future-proof".
-
 ## A
 
 **AmberELEC**  
