@@ -8,40 +8,41 @@
 
 [r/ANBERNIC](https://www.reddit.com/r/ANBERNIC/)
 
-[]()
+[r/EmulationOnAndroid](https://www.reddit.com/r/EmulationOnAndroid/)
 
-[]()
+[r/emulation](https://www.reddit.com/r/emulation/)
 
-[]()
+[r/RetroArch](https://www.reddit.com/r/RetroArch/)
 
 # Other Communities ![icons8-reddit-48](https://github.com/user-attachments/assets/f91cae7f-1707-4f64-9a6f-5b798b84965d)
 
+[r/Miyoo](https://www.reddit.com/r/Miyoo/)
+
+[r/miyooa30](https://www.reddit.com/r/miyooa30/)
 
 [r/PowKiddy](https://www.reddit.com/r/PowKiddy/)
 
-[r/Miyoo](https://www.reddit.com/r/Miyoo/)
-
 [r/R36S](https://www.reddit.com/r/R36S/)
 
-[r/RG35XX](https://www.reddit.com/r/RG35XX/)
-
-[r/RGB30](https://www.reddit.com/r/RGB30/)
-
-[r/RG353V](https://www.reddit.com/r/RG353V/)
-
-[r/RG353M](https://www.reddit.com/r/RG353M/)
+[r/RG280V](https://www.reddit.com/r/RG280V/)
 
 [r/RG28XX](https://www.reddit.com/r/RG28XX/)
-
-[r/RG280V](https://www.reddit.com/r/RG280V/)
 
 [r/RG350](https://www.reddit.com/r/RG350/)
 
 [r/RG35](https://www.reddit.com/r/RG351/)
 
+[r/RG35XX](https://www.reddit.com/r/RG35XX/)
+
+[r/RG353M](https://www.reddit.com/r/RG353M/)
+
+[r/RG353V](https://www.reddit.com/r/RG353V/)
+
 [r/RG405M](https://www.reddit.com/r/RG405M/)
 
-[r/miyooa30](https://www.reddit.com/r/miyooa30/)
+[r/RGB30](https://www.reddit.com/r/RGB30/)
+
+
 
 []()
 
@@ -149,7 +150,7 @@
 
 [Retro Handhelds](https://www.youtube.com/@retrohandhelds)
 
-[https://www.youtube.com/@RetroDodo](https://www.youtube.com/@RetroDodo)
+[RetroDodo](https://www.youtube.com/@RetroDodo)
 
 []()
 
@@ -169,10 +170,15 @@
 
 [Great retro games that can be finished in one sitting](https://www.reddit.com/r/patientgamers/comments/cpqp7o/a_great_retro_game_that_can_be_finished_in_one/)
 
+[Game of the month list from r/EmulationOnAndroid](https://www.reddit.com/r/EmulationOnAndroid/wiki/gotm/)
+
+[]()
+
 []()
 
 []()
 
+[]()
 ***
 
 <sub>Icons from [Icons8](https://icons8.com/)</sub>
