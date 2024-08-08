@@ -37,8 +37,6 @@ ArkOS Community Image [![GitHub Release](https://img.shields.io/github/v/release
 
 AmberELEC [![GitHub Pre-Release](https://img.shields.io/github/release-pre/AmberELEC/AmberELEC-prerelease?style=flat)](https://github.com/AmberELEC/AmberELEC-prerelease/releases/)
 
-ROCKNIX [![GitHub Release](https://img.shields.io/github/v/release/ROCKNIX/distribution?style=flat)](https://github.com/ROCKNIX/distribution/releases)
-
 ***
 
 ### [The R36S](https://github.com/manster-zz/R36S-LINKS/wiki/The-R36S)
@@ -53,6 +51,8 @@ ROCKNIX [![GitHub Release](https://img.shields.io/github/v/release/ROCKNIX/distr
 ### [Misc Links and Other Handhelds](https://github.com/manster-zz/R36S-LINKS/wiki/Misc-Links-and-Other-Handhelds)
 ### [Credits & Thanks](https://github.com/manster-zz/R36S-LINKS/wiki/Credits-&-Thanks)
 ### [Glossary](https://github.com/manster-zz/R36S-LINKS/wiki/Glossary)
+
+
 
 ***
 
