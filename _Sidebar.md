@@ -1,12 +1,12 @@
 [<img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/eece7f3c-8ec5-455b-90ad-809eea981365" />](https://github.com/manster-zz/R36S-LINKS/wiki)
 
-## Introduction
+### Introduction
 * [Home](https://github.com/manster-zz/R36S-LINKS/wiki)
 * [The R36S](https://github.com/manster-zz/R36S-LINKS/wiki/The-R36S)
 
 ***
 
-## Getting Started
+### Getting Started
 
 * [Guides ‐ Tutorials ‐ How‐To's](https://github.com/manster-zz/R36S-LINKS/wiki/Guides-%E2%80%90-Tutorials-%E2%80%90-How%E2%80%90To's)
 * [Custom Firmware ‐ Operating System](https://github.com/manster-zz/R36S-LINKS/wiki/Custom-Firmware-%E2%80%90-Operating-System-(OS))
@@ -15,7 +15,7 @@
 
 ***
 
-## Guides
+### Guides
 
 * [Themes, Bootlogos and Loading Screens](https://github.com/manster-zz/R36S-LINKS/wiki/Themes,-Bootlogos-and-Loading-Screens)
 * [Advanced Guides ‐ Tutorials ‐ How‐To's](https://github.com/manster-zz/R36S-LINKS/wiki/Advanced-Guides-%E2%80%90-Tutorials-%E2%80%90-How%E2%80%90To's)
@@ -24,7 +24,7 @@
 
 ***
 
-## Other
+### Other
 * [Misc Links and Other Handhelds](https://github.com/manster-zz/R36S-LINKS/wiki/Misc-Links-and-Other-Handhelds)
 * [Credits & Thanks](https://github.com/manster-zz/R36S-LINKS/wiki/Credits-&-Thanks)
 * [Glossary](https://github.com/manster-zz/R36S-LINKS/wiki/Glossary)
