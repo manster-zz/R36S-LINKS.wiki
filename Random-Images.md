@@ -7,6 +7,11 @@
 # Transparent green
 ![gree](https://github.com/user-attachments/assets/edbe1dd3-5821-4cb6-b8b2-3693c1fa465f)
 
+# Transparent blue
+![1Unbenannt](https://github.com/user-attachments/assets/21ccf39f-28b7-4695-b509-f4bb29f3727c)
+
+![Unbenannt](https://github.com/user-attachments/assets/a8d11528-74ad-4dd9-9cf8-47814cf2e6e8)
+
 # Clones
 These were spotted in Aliexpress reviews from 3C MOKER Store
 
