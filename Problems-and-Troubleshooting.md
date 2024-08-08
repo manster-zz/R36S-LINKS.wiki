@@ -57,11 +57,23 @@ Use quality/branded microSD cards. Please refer to the [SD Card](https://github.
 Wrong "device tree blob" files (.dtb) in the BOOT partition. There are at least 5 different screen versions for the R36S.
 
 ## Solution
-You need to use the correct .dtb files. After flashing your desired Custom Firmware to the SD card and **BEFORE**<sup>1</sup> booting up your device, **delete**<sup>2</sup> the .dtb files in the BOOT partition and replace them with those from your original/stock SD card (see [Backup](https://github.com/manster-zz/R36S-LINKS/wiki/Guides-%E2%80%90-Tutorials-%E2%80%90-How%E2%80%90To's#backup-your-stock-sd-card)).
+You need to use the correct .dtb file. After flashing [ArkOS Community Maintained Image](https://github.com/manster-zz/R36S-LINKS/wiki/Custom-Firmware-%E2%80%90-Operating-System-(OS)#arkos-community-maintained-image) to the SD card and before booting up your device, replace the :page_facing_up:**`rk3326-r35s-linux.dtb`** file in the :file_folder:`BOOT` partition with the one from your original/stock SD card (see [Backup](https://github.com/manster-zz/R36S-LINKS/wiki/Guides-%E2%80%90-Tutorials-%E2%80%90-How%E2%80%90To's#backup-your-stock-sd-card)).
 
-In case you didn't backup you original .dtb files, here's a link to all the different versions (**you need to re-flash every time you try a different panel**<sup>3</sup>): [R36S-Device Tree Blob](https://github.com/AeolusUX/R36S-DTB)
+In case you didn't backup you original :page_facing_up:**`rk3326-r35s-linux.dtb`** file, here's a link to all the different versions : [R36S-Device Tree Blob](https://github.com/AeolusUX/R36S-DTB)
 
-> <sup>1 2 3</sup> It's important to follow these steps exactly.
+#### AmberELEC
+Rename your original :page_facing_up:**`rk3326-r35s-linux.dtb`** to :page_facing_up:**`rk3326-rg351mp-linux.dtb`** and replace this file on the :file_folder:`AMBRELC` partition.
+
+## Further Troubleshooting
+* Try the Panel 4 (V5) version of [ArkOS Community Maintained Image](https://github.com/manster-zz/R36S-LINKS/wiki/Custom-Firmware-%E2%80%90-Operating-System-(OS)#arkos-community-maintained-image)
+* Make sure you are using the correct dtb file with the correct name
+* Re-flash every time you try a different .dtb
+* Replace the .dtb file before booting up the first time
+* Delete the .dtb file first instead of replacing it
+* Use a different tool for flashing (Rufus, Win32DiskImager, ApplePi-Baker). balenaEtcher is not recommended
+* Flash the firmware image on a different PC
+
+
 
 ***
 
