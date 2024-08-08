@@ -10,12 +10,8 @@
 
 # SD Cards
 
-***
-
 >[!CAUTION]
-> ⚠️ The stock microSD cards cause a lot of problems and can get corrupted/defect any time. Change them as soon as possible.
-
-***
+> ⚠️ The stock microSD cards (those that get shipped with the device) cause a lot of problems and can get corrupted/defect any time. They are very cheap quality and unreliable. Change them as soon as possible.
 
 The R36S has 2 microSD card slots. Users can choose between a 1 card and a 2 card setup (explained in the [guides](https://github.com/manster-zz/R36S-LINKS/wiki/Guides-%E2%80%90-Tutorials-%E2%80%90-How%E2%80%90To's)).
 
