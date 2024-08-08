@@ -1,24 +1,65 @@
-# Communities
+# Biggest Communities ![icons8-steigende-tendenz-48](https://github.com/user-attachments/assets/19b5fd7e-e20f-4eb3-8ed3-d9ca61ecc3e8)
 
 [Retro Handhelds Discord](https://discord.gg/retrohandhelds)
 
 [r/SBCGaming](https://www.reddit.com/r/SBCGaming/)
 
-[r/R36S](https://www.reddit.com/r/R36S/)
+[r/MiyooMini](https://www.reddit.com/r/MiyooMini/)
 
 [r/ANBERNIC](https://www.reddit.com/r/ANBERNIC/)
 
+[]()
+
+[]()
+
+[]()
+
+# Other Communities ![icons8-reddit-48](https://github.com/user-attachments/assets/f91cae7f-1707-4f64-9a6f-5b798b84965d)
+
+
 [r/PowKiddy](https://www.reddit.com/r/PowKiddy/)
 
-[r/MiyooMini](https://www.reddit.com/r/MiyooMini/)
+[r/Miyoo](https://www.reddit.com/r/Miyoo/)
+
+[r/R36S](https://www.reddit.com/r/R36S/)
 
 [r/RG35XX](https://www.reddit.com/r/RG35XX/)
 
 [r/RGB30](https://www.reddit.com/r/RGB30/)
 
+[r/RG353V](https://www.reddit.com/r/RG353V/)
+
+[r/RG353M](https://www.reddit.com/r/RG353M/)
+
+[r/RG28XX](https://www.reddit.com/r/RG28XX/)
+
+[r/RG280V](https://www.reddit.com/r/RG280V/)
+
+[r/RG350](https://www.reddit.com/r/RG350/)
+
+[r/RG35](https://www.reddit.com/r/RG351/)
+
+[r/RG405M](https://www.reddit.com/r/RG405M/)
+
+[r/miyooa30](https://www.reddit.com/r/miyooa30/)
+
+[]()
+
+[]()
+
+[]()
+
+[]()
+
+[]()
+
+[]()
+
+[]()
+
 ***
 
-# Handheld Spreadsheets, Lists and Guides
+# Handheld Spreadsheets, Lists and Guides ![icons8-liste-48](https://github.com/user-attachments/assets/a7620046-7991-497f-a0d7-f50dbc7f41c3)
 
 [Handhelds Google Spreadsheet](https://docs.google.com/spreadsheets/d/1irg60f9qsZOkhp0cwOU7Cy4rJQeyusEUzTNQzhoTYTU/edit?gid=0#gid=0)
 
@@ -36,7 +77,7 @@
 
 ***
 
-# General Retro Emulation Handheld Links
+# General Retro Emulation Handheld Links ![icons8-internet-48](https://github.com/user-attachments/assets/29c6b946-7f6a-4720-b17d-aeda4ec8afaa)
 
 [Retro Game Corps (emulation guides, tips, and reviews)](https://retrogamecorps.com/)
 
@@ -56,7 +97,8 @@
 
 ***
 
-# Screens and Settings
+# Screens and Settings ![icons8-monitor-48](https://github.com/user-attachments/assets/c2279c57-7b04-4e75-8479-a04a3d68fad9) ![icons8-maulschlüssel-48](https://github.com/user-attachments/assets/4d3ad7a0-bc53-4b82-9469-4997a563cb8c)
+
 
 [Console to Screen Comparison Tool](https://shauninman.com/utils/screens/)
 
@@ -72,7 +114,7 @@
 
 ***
 
-# RetroArch Related Links
+# RetroArch Related Links <img src="https://github.com/user-attachments/assets/032499dd-a576-4e3d-b954-55df151ef4de"  width="50"/>
 
 [Official RetroArch / Libretro Documentation](https://docs.libretro.com/)
 
@@ -94,7 +136,8 @@
 
 ***
 
-# YouTube Channels
+# YouTube Channels ![icons8-youtube-48](https://github.com/user-attachments/assets/7fb1f83c-b652-4557-a879-680134d353c8)
+
 
 [Retro Game Corps](https://www.youtube.com/@RetroGameCorps)
 
@@ -116,8 +159,7 @@
 
 ***
 
-# Games Related Links
-
+# Games Related Links ![icons8-apfel-arcade-48](https://github.com/user-attachments/assets/c3cff81c-4ef4-4a1a-9e0c-1de246f598a7)
 
 [D-pad only games](https://docs.google.com/spreadsheets/d/112l0zithCgB3pQRxW9NJwoayHTo60lRziXgg4_Ck3ko/edit?gid=359772601#gid=359772601)
 
@@ -125,8 +167,12 @@
 
 [List of great homebrew games](https://www.reddit.com/r/MiyooMini/comments/1b3qmj8/my_list_of_great_homebrew_games/)
 
-[]()
+[Great retro games that can be finished in one sitting](https://www.reddit.com/r/patientgamers/comments/cpqp7o/a_great_retro_game_that_can_be_finished_in_one/)
 
 []()
 
 []()
+
+***
+
+<sub>Icons from [Icons8](https://icons8.com/)</sub>
