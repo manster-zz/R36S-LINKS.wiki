@@ -1,13 +1,13 @@
 # Table of Contents
 
-- [Biggest Communities ![icons8-steigende-tendenz-48](https://github.com/user-attachments/assets/19b5fd7e-e20f-4eb3-8ed3-d9ca61ecc3e8)](https://github.com/manster-zz/R36S-LINKS/wiki/Misc-Links-and-Other-Handhelds/_edit#biggest-communities-)
-- [Other Communities ![icons8-reddit-48](https://github.com/user-attachments/assets/f91cae7f-1707-4f64-9a6f-5b798b84965d)](#other-communities---icons8-reddit-48--https---githubcom-user-attachments-assets-f91cae7f-1707-4f64-9a6f-5b798b84965d-)
-- [Handheld Spreadsheets and Lists ![icons8-liste-48](https://github.com/user-attachments/assets/a7620046-7991-497f-a0d7-f50dbc7f41c3)](#handheld-spreadsheets-and-lists---icons8-liste-48--https---githubcom-user-attachments-assets-a7620046-7991-497f-a0d7-f50dbc7f41c3-)
-- [General Retro Emulation Handheld Links ![icons8-internet-48](https://github.com/user-attachments/assets/29c6b946-7f6a-4720-b17d-aeda4ec8afaa)](#general-retro-emulation-handheld-links---icons8-internet-48--https---githubcom-user-attachments-assets-29c6b946-7f6a-4720-b17d-aeda4ec8afaa-)
-- [Screens and Settings ![icons8-monitor-48](https://github.com/user-attachments/assets/c2279c57-7b04-4e75-8479-a04a3d68fad9) ![icons8-maulschlüssel-48](https://github.com/user-attachments/assets/4d3ad7a0-bc53-4b82-9469-4997a563cb8c)](#screens-and-settings---icons8-monitor-48--https---githubcom-user-attachments-assets-c2279c57-7b04-4e75-8479-a04a3d68fad9----icons8-maulschl-ssel-48--https---githubcom-user-attachments-assets-4d3ad7a0-bc53-4b82-9469-4997a563cb8c-)
-- [RetroArch Related Links <img src="https://github.com/user-attachments/assets/032499dd-a576-4e3d-b954-55df151ef4de"  width="50"/>](#retroarch-related-links--img-src--https---githubcom-user-attachments-assets-032499dd-a576-4e3d-b954-55df151ef4de---width--50---)
-- [YouTube Channels ![icons8-youtube-48](https://github.com/user-attachments/assets/7fb1f83c-b652-4557-a879-680134d353c8)](#youtube-channels---icons8-youtube-48--https---githubcom-user-attachments-assets-7fb1f83c-b652-4557-a879-680134d353c8-)
-- [Games Related Links ![icons8-apfel-arcade-48](https://github.com/user-attachments/assets/c3cff81c-4ef4-4a1a-9e0c-1de246f598a7)](#games-related-links---icons8-apfel-arcade-48--https---githubcom-user-attachments-assets-c3cff81c-4ef4-4a1a-9e0c-1de246f598a7-)
+- [Biggest Communities <img src="https://github.com/user-attachments/assets/19b5fd7e-e20f-4eb3-8ed3-d9ca61ecc3e8"  width="30"/>](#biggest-communities-)
+- [Other Communities <img src="https://github.com/user-attachments/assets/f91cae7f-1707-4f64-9a6f-5b798b84965d"  width="30"/>](#other-communities-)
+- [Handheld Spreadsheets and Lists <img src="https://github.com/user-attachments/assets/a7620046-7991-497f-a0d7-f50dbc7f41c3"  width="30"/>](#handheld-spreadsheets-and-lists-)
+- [General Retro Emulation Handheld Links <img src="https://github.com/user-attachments/assets/29c6b946-7f6a-4720-b17d-aeda4ec8afaa"  width="30"/>](#general-retro-emulation-handheld-links-)
+- [Screens and Settings <img src="https://github.com/user-attachments/assets/c2279c57-7b04-4e75-8479-a04a3d68fad9"  width="30"/> <img src="https://github.com/user-attachments/assets/4d3ad7a0-bc53-4b82-9469-4997a563cb8c"  width="30"/>](#screens-and-settings--)
+- [RetroArch Related Links <img src="https://github.com/user-attachments/assets/032499dd-a576-4e3d-b954-55df151ef4de"  width="30"/>](#retroarch-related-links-)
+- [YouTube Channels <img src="https://github.com/user-attachments/assets/7fb1f83c-b652-4557-a879-680134d353c8"  width="30"/>](#youtube-channels-)
+- [Games Related Links <img src="https://github.com/user-attachments/assets/c3cff81c-4ef4-4a1a-9e0c-1de246f598a7"  width="30"/>](#games-related-links-)
 
 ***
 
