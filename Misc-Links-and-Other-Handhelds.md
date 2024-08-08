@@ -2,19 +2,19 @@
 
 [Retro Handhelds Discord](https://discord.gg/retrohandhelds)
 
-[r/SBCGaming) Gaming & Retro Handhelds](https://www.reddit.com/r/SBCGaming/)
+[r/SBCGaming](https://www.reddit.com/r/SBCGaming/)
 
 [r/R36S](https://www.reddit.com/r/R36S/)
 
-[r/ANBERNIC/](https://www.reddit.com/r/ANBERNIC/)
+[r/ANBERNIC](https://www.reddit.com/r/ANBERNIC/)
 
-[r/PowKiddy/](https://www.reddit.com/r/PowKiddy/)
+[r/PowKiddy](https://www.reddit.com/r/PowKiddy/)
 
-[r/MiyooMini/](https://www.reddit.com/r/MiyooMini/)
+[r/MiyooMini](https://www.reddit.com/r/MiyooMini/)
 
-[r/RG35XX/](https://www.reddit.com/r/RG35XX/)
+[r/RG35XX](https://www.reddit.com/r/RG35XX/)
 
-[r/RGB30/](https://www.reddit.com/r/RGB30/)
+[r/RGB30](https://www.reddit.com/r/RGB30/)
 
 ***
 
@@ -36,7 +36,27 @@
 
 ***
 
-# General Retro Emulation Handhelds Links
+# General Retro Emulation Handheld Links
+
+[Retro Game Corps (emulation guides, tips, and reviews)](https://retrogamecorps.com/)
+
+[Joey's Retro Handhelds (reviews, tips, tricks and retro emulation)](https://joeysretrohandhelds.com/)
+
+[Device Input Lag Reference v2](https://docs.google.com/spreadsheets/d/1RltJBQJjsyeNYTN67gnZN6eVs14de9n20twEcfbQSSw/edit?gid=0#gid=0)
+
+[Game Streaming / Moonlight on Retro Handhelds](https://retrogamecorps.com/2021/09/23/guide-moonlight-on-retro-handhelds/)
+
+[]()
+
+[]()
+
+[]()
+
+[]()
+
+***
+
+# Screens and Settings
 
 [Console to Screen Comparison Tool](https://shauninman.com/utils/screens/)
 
@@ -48,7 +68,21 @@
 
 [Video Settings For Handhelds (Scaling, Shaders, Filters, Aspect Ratio)](https://docs.google.com/document/d/12DmacLCtLKdMoQyNDwBm0tOSOb5-vey6BWHL-oG8DrI/edit)
 
-[Device Input Lag Reference v2](https://docs.google.com/spreadsheets/d/1RltJBQJjsyeNYTN67gnZN6eVs14de9n20twEcfbQSSw/edit?gid=0#gid=0)
+[Guide to Aspect Ratio’s & Resolutions on Retro Handhelds](https://joeysretrohandhelds.com/guides/the-guide-to-aspect-ratios-resolutions-on-retro-handhelds/)
+
+***
+
+# RetroArch Related Links
+
+[Official RetroArch / Libretro Documentation](https://docs.libretro.com/)
+
+[RetroArch Starter Guide (Core options, RetroAchievements, Cheats,...)](https://retrogamecorps.com/2022/02/28/retroarch-starter-guide/)
+
+[Handheld Screen Settings (Overlays, Shaders, Colorization,...)](https://retrogamecorps.com/2021/01/28/guide-handheld-screen-settings-for-rg351-devices/)
+
+[RetroArch Perfect Overlays for 640x480 Handhelds](https://github.com/ourigen/perfect_overlays)
+
+[RetroArch NetPlay on Handheld Devices](https://retrogamecorps.com/2021/01/12/guide-retroarch-netplay-on-handheld-devices/)
 
 []()
 
@@ -58,7 +92,21 @@
 
 []()
 
-[]()
+***
+
+# YouTube Channels
+
+[Retro Game Corps](https://www.youtube.com/@RetroGameCorps)
+
+[Joey's Retro Handhelds](https://www.youtube.com/channel/UCwUiHJUm1wpSaUXiQt_H12A)
+
+[ETA PRIME](https://www.youtube.com/@ETAPRIME)
+
+[Taki Udon](https://www.youtube.com/@TakiUdon)
+
+[Retro Handhelds](https://www.youtube.com/@retrohandhelds)
+
+[https://www.youtube.com/@RetroDodo](https://www.youtube.com/@RetroDodo)
 
 []()
 
