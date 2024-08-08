@@ -1,26 +1,30 @@
 [<img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/eece7f3c-8ec5-455b-90ad-809eea981365" />](https://github.com/manster-zz/R36S-LINKS/wiki)
 
-
+## Introduction
 * [Home](https://github.com/manster-zz/R36S-LINKS/wiki)
 * [The R36S](https://github.com/manster-zz/R36S-LINKS/wiki/The-R36S)
+
+***
+
+## Getting Started
+
 * [Guides ‐ Tutorials ‐ How‐To's](https://github.com/manster-zz/R36S-LINKS/wiki/Guides-%E2%80%90-Tutorials-%E2%80%90-How%E2%80%90To's)
-   * [Backup your stock SD card](https://github.com/manster-zz/R36S-LINKS/wiki/Guides-%E2%80%90-Tutorials-%E2%80%90-How%E2%80%90To's#backup-your-stock-sd-card)
-   * [Change the stock SD card](https://github.com/manster-zz/R36S-LINKS/wiki/Guides-%E2%80%90-Tutorials-%E2%80%90-How%E2%80%90To's#change-the-stock-sd-card)
-   * [Written Guides](https://github.com/manster-zz/R36S-LINKS/wiki/Guides-%E2%80%90-Tutorials-%E2%80%90-How%E2%80%90To's#written-guides---tutorials---how-tos)
-   * [Video Guides](https://github.com/manster-zz/R36S-LINKS/wiki/Guides-%E2%80%90-Tutorials-%E2%80%90-How%E2%80%90To's#video-guides---tutorials---how-tos)
 * [Custom Firmware ‐ Operating System](https://github.com/manster-zz/R36S-LINKS/wiki/Custom-Firmware-%E2%80%90-Operating-System-(OS))
 * [Hotkeys](https://github.com/manster-zz/R36S-LINKS/wiki/Hotkeys)
 * [Compatibility Lists](https://github.com/manster-zz/R36S-LINKS/wiki/Compatibility-Lists)
-   * [SD Cards](https://github.com/manster-zz/R36S-LINKS/wiki/Compatibility-Lists#sd-cards)
-   * [WiFi Dongles](https://github.com/manster-zz/R36S-LINKS/wiki/Compatibility-Lists#r3xs-tf2-microsd-card-and-wifi-dongle-compatibility-list)
-   * [N64 Games](https://github.com/manster-zz/R36S-LINKS/wiki/Compatibility-Lists#n64-compatability-list)
-   * [PSP Games](https://github.com/manster-zz/R36S-LINKS/wiki/Compatibility-Lists#psp-compatability-list)
-   * [Sega Saturn - Dreamcast - PSP](https://github.com/manster-zz/R36S-LINKS/wiki/Compatibility-Lists#game-compatability-videos-)
-   * [PortMaster](https://github.com/manster-zz/R36S-LINKS/wiki/Compatibility-Lists#portmaster-compatibility)
+
+***
+
+## Guides
+
 * [Themes, Bootlogos and Loading Screens](https://github.com/manster-zz/R36S-LINKS/wiki/Themes,-Bootlogos-and-Loading-Screens)
 * [Advanced Guides ‐ Tutorials ‐ How‐To's](https://github.com/manster-zz/R36S-LINKS/wiki/Advanced-Guides-%E2%80%90-Tutorials-%E2%80%90-How%E2%80%90To's)
 * [Problems and Troubleshooting](https://github.com/manster-zz/R36S-LINKS/wiki/Problems-and-Troubleshooting)
 * [Hardware Modifications](https://github.com/manster-zz/R36S-LINKS/wiki/Hardware-Modifications)
+
+***
+
+## Other
 * [Misc Links and Other Handhelds](https://github.com/manster-zz/R36S-LINKS/wiki/Misc-Links-and-Other-Handhelds)
 * [Credits & Thanks](https://github.com/manster-zz/R36S-LINKS/wiki/Credits-&-Thanks)
 * [Glossary](https://github.com/manster-zz/R36S-LINKS/wiki/Glossary)
