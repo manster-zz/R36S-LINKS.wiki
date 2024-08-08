@@ -1,3 +1,16 @@
+# Table of Contents
+
+- [Biggest Communities ![icons8-steigende-tendenz-48](https://github.com/user-attachments/assets/19b5fd7e-e20f-4eb3-8ed3-d9ca61ecc3e8)](https://github.com/manster-zz/R36S-LINKS/wiki/Misc-Links-and-Other-Handhelds/_edit#biggest-communities-)
+- [Other Communities ![icons8-reddit-48](https://github.com/user-attachments/assets/f91cae7f-1707-4f64-9a6f-5b798b84965d)](#other-communities---icons8-reddit-48--https---githubcom-user-attachments-assets-f91cae7f-1707-4f64-9a6f-5b798b84965d-)
+- [Handheld Spreadsheets and Lists ![icons8-liste-48](https://github.com/user-attachments/assets/a7620046-7991-497f-a0d7-f50dbc7f41c3)](#handheld-spreadsheets-and-lists---icons8-liste-48--https---githubcom-user-attachments-assets-a7620046-7991-497f-a0d7-f50dbc7f41c3-)
+- [General Retro Emulation Handheld Links ![icons8-internet-48](https://github.com/user-attachments/assets/29c6b946-7f6a-4720-b17d-aeda4ec8afaa)](#general-retro-emulation-handheld-links---icons8-internet-48--https---githubcom-user-attachments-assets-29c6b946-7f6a-4720-b17d-aeda4ec8afaa-)
+- [Screens and Settings ![icons8-monitor-48](https://github.com/user-attachments/assets/c2279c57-7b04-4e75-8479-a04a3d68fad9) ![icons8-maulschlüssel-48](https://github.com/user-attachments/assets/4d3ad7a0-bc53-4b82-9469-4997a563cb8c)](#screens-and-settings---icons8-monitor-48--https---githubcom-user-attachments-assets-c2279c57-7b04-4e75-8479-a04a3d68fad9----icons8-maulschl-ssel-48--https---githubcom-user-attachments-assets-4d3ad7a0-bc53-4b82-9469-4997a563cb8c-)
+- [RetroArch Related Links <img src="https://github.com/user-attachments/assets/032499dd-a576-4e3d-b954-55df151ef4de"  width="50"/>](#retroarch-related-links--img-src--https---githubcom-user-attachments-assets-032499dd-a576-4e3d-b954-55df151ef4de---width--50---)
+- [YouTube Channels ![icons8-youtube-48](https://github.com/user-attachments/assets/7fb1f83c-b652-4557-a879-680134d353c8)](#youtube-channels---icons8-youtube-48--https---githubcom-user-attachments-assets-7fb1f83c-b652-4557-a879-680134d353c8-)
+- [Games Related Links ![icons8-apfel-arcade-48](https://github.com/user-attachments/assets/c3cff81c-4ef4-4a1a-9e0c-1de246f598a7)](#games-related-links---icons8-apfel-arcade-48--https---githubcom-user-attachments-assets-c3cff81c-4ef4-4a1a-9e0c-1de246f598a7-)
+
+***
+
 # Biggest Communities ![icons8-steigende-tendenz-48](https://github.com/user-attachments/assets/19b5fd7e-e20f-4eb3-8ed3-d9ca61ecc3e8)
 
 [Retro Handhelds Discord](https://discord.gg/retrohandhelds)
@@ -60,9 +73,9 @@
 
 ***
 
-# Handheld Spreadsheets, Lists and Guides ![icons8-liste-48](https://github.com/user-attachments/assets/a7620046-7991-497f-a0d7-f50dbc7f41c3)
+# Handheld Spreadsheets and Lists ![icons8-liste-48](https://github.com/user-attachments/assets/a7620046-7991-497f-a0d7-f50dbc7f41c3)
 
-[Handhelds Google Spreadsheet](https://docs.google.com/spreadsheets/d/1irg60f9qsZOkhp0cwOU7Cy4rJQeyusEUzTNQzhoTYTU/edit?gid=0#gid=0)
+[Handhelds Google Spreadsheet](https://docs.google.com/spreadsheets/d/1irg60f9qsZOkhp0cwOU7Cy4rJQeyusEUzTNQzhoTYTU/edit?gid=0#gid=0) (very extensive and detailed)
 
 [Joey's Retro Handhelds List](https://joeysretrohandhelds.com/handheld-list/)
 
@@ -71,10 +84,6 @@
 [Handheld Devices With The Rockchp RK3326 SoC](https://manster-zz.github.io/RK3326/)
 
 [Best price for each Handhelds Spreadsheet](https://docs.google.com/spreadsheets/d/1-3yJqvvcqd1hzTdHzBrL-mhuw0i6Aw6vXLq51sEGnhA/edit?gid=0#gid=0)
-
-[A guide to choosing a handheld, depending on your budget](https://www.reddit.com/r/SBCGaming/comments/1e8ti58/a_guide_to_choosing_a_handheld_depending_on_your/)
-
-[Which device is right for me?](https://www.reddit.com/r/SBCGaming/comments/1bl9oky/which_device_is_right_for_me_if_youre_new_to_the/)
 
 ***
 
@@ -88,7 +97,11 @@
 
 [Game Streaming / Moonlight on Retro Handhelds](https://retrogamecorps.com/2021/09/23/guide-moonlight-on-retro-handhelds/)
 
-[]()
+[Android Emulation Starter Guide](https://retrogamecorps.com/2022/03/13/android-emulation-starter-guide/)
+
+[A guide to choosing a handheld, depending on your budget](https://www.reddit.com/r/SBCGaming/comments/1e8ti58/a_guide_to_choosing_a_handheld_depending_on_your/)
+
+[Which device is right for me?](https://www.reddit.com/r/SBCGaming/comments/1bl9oky/which_device_is_right_for_me_if_youre_new_to_the/)
 
 []()
 
@@ -99,7 +112,6 @@
 ***
 
 # Screens and Settings ![icons8-monitor-48](https://github.com/user-attachments/assets/c2279c57-7b04-4e75-8479-a04a3d68fad9) ![icons8-maulschlüssel-48](https://github.com/user-attachments/assets/4d3ad7a0-bc53-4b82-9469-4997a563cb8c)
-
 
 [Console to Screen Comparison Tool](https://shauninman.com/utils/screens/)
 
@@ -162,8 +174,6 @@
 
 # Games Related Links ![icons8-apfel-arcade-48](https://github.com/user-attachments/assets/c3cff81c-4ef4-4a1a-9e0c-1de246f598a7)
 
-[D-pad only games](https://docs.google.com/spreadsheets/d/112l0zithCgB3pQRxW9NJwoayHTo60lRziXgg4_Ck3ko/edit?gid=359772601#gid=359772601)
-
 [/v/'s Recommended Games Wiki](https://vsrecommendedgames.miraheze.org/wiki/Main_Page)
 
 [List of great homebrew games](https://www.reddit.com/r/MiyooMini/comments/1b3qmj8/my_list_of_great_homebrew_games/)
@@ -172,7 +182,9 @@
 
 [Game of the month list from r/EmulationOnAndroid](https://www.reddit.com/r/EmulationOnAndroid/wiki/gotm/)
 
-[]()
+[D-pad only games](https://docs.google.com/spreadsheets/d/112l0zithCgB3pQRxW9NJwoayHTo60lRziXgg4_Ck3ko/edit?gid=359772601#gid=359772601)
+
+[Recommended DS games that require little to no touchpad controls](https://docs.google.com/spreadsheets/d/1gVtPEthhrM9hTZoNCDMVzqb4U9RGclv2YAr55rlQ59E/edit?gid=0#gid=0)
 
 []()
 
