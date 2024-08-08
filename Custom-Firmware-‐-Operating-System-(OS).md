@@ -15,19 +15,11 @@
 | :memo:        | Refer to the [Guides](https://github.com/manster-zz/R36S-LINKS/wiki/Guides-%E2%80%90-Tutorials-%E2%80%90-How%E2%80%90To's) section or the provided links below for help with installing / flashing these firmwares.       |
 |---------------|:---------------------------------------------|
 
-***
-
 >[!TIP]
 > The recommended Firmwares are **Community Maintained ArkOS** and **AmberELEC**. [Firmware and SD Card Test](https://github.com/manster-zz/R36S-LINKS/wiki/Firmware-and-SD-Card-Test)
 
-***
-
 >[!CAUTION]
 > ⚠️ The stock microSD cards cause a lot of problems and can get corrupted/defect any time. Change them as soon as possible. Please refer to the [SD Card](https://github.com/manster-zz/R36S-LINKS/wiki/Compatibility-Lists#sd-cards) section and [Compatibility List](https://github.com/manster-zz/R36S-LINKS/wiki/Compatibility-Lists#r3xs-tf2-microsd-card-and-wifi-dongle-compatibility-list).
-
-***
-
-These custom firmwares usually have a special version of [EmulationStation](https://emulation.gametechwiki.com/index.php/EmulationStation) as a Frontend.
 
 ***
 
