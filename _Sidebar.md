@@ -3,6 +3,7 @@
 ### Introduction
 * [Home](https://github.com/manster-zz/R36S-LINKS/wiki)
 * [The R36S](https://github.com/manster-zz/R36S-LINKS/wiki/The-R36S)
+* [R36S Buying Guide](https://github.com/manster-zz/R36S-LINKS/wiki/R36S-Buying-Guide)
 
 ***
 
