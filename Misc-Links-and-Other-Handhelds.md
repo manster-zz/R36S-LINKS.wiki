@@ -188,7 +188,7 @@
 
 [Retro Handhelds](https://www.youtube.com/@retrohandhelds)
 
-[RetroDodo](https://www.youtube.com/@RetroDodo)
+
 
 []()
 
