@@ -3,7 +3,7 @@ The cheapest prices are on AliExpress. Only downside there is the delivery time 
 
 ## The R36S
 
-#### Cheapest listings:
+#### Cheapest Listings:
 
 * [Best Current Handheld Deals](https://docs.google.com/spreadsheets/d/1-3yJqvvcqd1hzTdHzBrL-mhuw0i6Aw6vXLq51sEGnhA/edit?gid=0#gid=0) (affiliate links) 💰
 * [CrownPuff's list of deals: No affiliate kickbacks](https://docs.google.com/spreadsheets/d/1x_PmVHiQNHyw5t05peEDG1DcCKDCvH_UPd3p7yCw4xg/edit?gid=0#gid=0) 💰
@@ -17,15 +17,13 @@ The cheapest prices are on AliExpress. Only downside there is the delivery time 
 * [Factory Game Direct Store](https://www.aliexpress.com/store/1103935248)
 * [ProQueen Store](https://www.aliexpress.com/store/1103310510)
 
-## General AliExpress Advice
+## General AliExpress Advice and Tips
 * Only order products that have positive reviews and pictures of the delivered item.
 * Avoid shops with "Shop23566811113444" name.
 * Only order from "Choice" stores to avoid shipping fees.
 * Prices are not the same in every country, and availability varies by region.
 * Wait for [sales on AliExpress](https://www.google.com/search?q=aliexpress+sale+dates).
 * Use promo codes (if available for your country) and AliExpress coins.
-
-## AliExpress Tips
 
 #### Check Reviews
 <table>
@@ -43,10 +41,10 @@ The cheapest prices are on AliExpress. Only downside there is the delivery time 
   </tr>
 </table>
 
-
+#### Double check the item selection
+<a href='https://github.com/user-attachments/assets/cb3cdd70-12f9-447e-9152-692ddc3e7368'><img src="https://github.com/user-attachments/assets/cb3cdd70-12f9-447e-9152-692ddc3e7368"  width="300" />
 
 # SD cards
-
 It's not recommended to buy SD cards on AliExpress. Buy them on Amazon or from a local shop instead. Check the [R3XS SD card Compatibility List](https://docs.google.com/spreadsheets/d/1gWxtr-GmwWop-_qGUq022RXxK2aTLpPg9Qra68TQLI8/edit?gid=0#gid=0) for which card to buy.
 
 <img width="142" alt="Screenshot 2024-08-09 at 13-06-16 ProQueen Store - Onlineshop für kleine Bestellungen populäre und mehr auf AliExpress" src="https://github.com/user-attachments/assets/33cfef75-bb65-451c-8223-97574ec7ec65">
@@ -55,7 +53,7 @@ It's not recommended to buy SD cards on AliExpress. Buy them on Amazon or from a
 
 ***
 
-# Cheap accessoires
+# Cheap Accessories
 
 ## WiFi Dongle
 Prices are from August 9, 2024.
