@@ -108,7 +108,9 @@
 
 [Handheld Devices With The Rockchp RK3326 SoC](https://manster-zz.github.io/RK3326/)
 
-[Best price for each Handhelds Spreadsheet](https://docs.google.com/spreadsheets/d/1-3yJqvvcqd1hzTdHzBrL-mhuw0i6Aw6vXLq51sEGnhA/edit?gid=0#gid=0)
+[Best Current Handheld Deals](https://docs.google.com/spreadsheets/d/1-3yJqvvcqd1hzTdHzBrL-mhuw0i6Aw6vXLq51sEGnhA/edit?gid=0#gid=0) (affiliate links) :moneybag:
+
+[CrownPuff's list of deals: No affiliate kickbacks](https://docs.google.com/spreadsheets/d/1x_PmVHiQNHyw5t05peEDG1DcCKDCvH_UPd3p7yCw4xg/edit?gid=0#gid=0) :moneybag:
 
 ***
 
