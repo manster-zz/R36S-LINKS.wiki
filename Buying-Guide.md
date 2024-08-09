@@ -1,22 +1,64 @@
-
-
 # Where to buy
-
-## General AliExpress Advice
-
-Only order products that have positive reviews and pictures of the delivered item. 
-
-Prices are not the same in every country, and availability varies by region.
+The cheapest prices are on AliExpress. Only downside there is the delivery time (up to 2 weeks).
 
 ## The R36S
 
-## SD cards
+#### Cheapest listings:
 
-It's not recommended to buy SD cards on AliExpress. Buy them on Amazon or from a local shop instead.
+* [Best Current Handheld Deals](https://docs.google.com/spreadsheets/d/1-3yJqvvcqd1hzTdHzBrL-mhuw0i6Aw6vXLq51sEGnhA/edit?gid=0#gid=0) (affiliate links) 💰
+* [CrownPuff's list of deals: No affiliate kickbacks](https://docs.google.com/spreadsheets/d/1x_PmVHiQNHyw5t05peEDG1DcCKDCvH_UPd3p7yCw4xg/edit?gid=0#gid=0) 💰
+* Prices are usually between 35-45€. During sale they can drop to 25-35€.
+<img width="251" alt="5aa6cjf0ey3d1" src="https://github.com/user-attachments/assets/130affa0-525a-4fd1-82b2-90176e8f83c9">
+
+#### Recommended Sellers:
+
+* [3C MOKER Store](https://www.aliexpress.com/store/1102650913)
+* [BOYHOM Store](https://www.aliexpress.com/store/1102694328)
+* [Factory Game Direct Store](https://www.aliexpress.com/store/1103935248)
+* [ProQueen Store](https://www.aliexpress.com/store/1103310510)
+
+## General AliExpress Advice
+* Only order products that have positive reviews and pictures of the delivered item.
+* Avoid shops with "Shop23566811113444" name.
+* Only order from "Choice" stores to avoid shipping fees.
+* Prices are not the same in every country, and availability varies by region.
+* Wait for [sales on AliExpress](https://www.google.com/search?q=aliexpress+sale+dates).
+* Use promo codes (if available for your country) and AliExpress coins.
+
+## AliExpress Tips
+
+#### Check Reviews
+<table>
+  <tr>
+    <td><a href='https://github.com/user-attachments/assets/a0527317-13cf-4062-aaca-c2997cd14af8'><img src="https://github.com/user-attachments/assets/a0527317-13cf-4062-aaca-c2997cd14af8"  width="300" /></a></td>
+    <td><a href='https://github.com/user-attachments/assets/250f693c-7fa2-469d-b675-9b5d8f8b98de'><img src="https://github.com/user-attachments/assets/250f693c-7fa2-469d-b675-9b5d8f8b98de"  width="300" /></a></td>
+  </tr>
+</table>
+
+#### Check Cheapest Price
+<table>
+  <tr>
+    <td><a href='https://github.com/user-attachments/assets/b59beb60-f6d1-48ed-9f26-3555ecb092a6'><img src="https://github.com/user-attachments/assets/b59beb60-f6d1-48ed-9f26-3555ecb092a6"  width="300" /></a></td>
+    <td><a href='https://github.com/user-attachments/assets/fee81537-81d6-497b-b8ea-ac0166f1c39f'><img src="https://github.com/user-attachments/assets/fee81537-81d6-497b-b8ea-ac0166f1c39f"  width="300" /></a></td>
+  </tr>
+</table>
+
+
+
+# SD cards
+
+It's not recommended to buy SD cards on AliExpress. Buy them on Amazon or from a local shop instead. Check the [R3XS SD card Compatibility List](https://docs.google.com/spreadsheets/d/1gWxtr-GmwWop-_qGUq022RXxK2aTLpPg9Qra68TQLI8/edit?gid=0#gid=0) for which card to buy.
+
+<img width="142" alt="Screenshot 2024-08-09 at 13-06-16 ProQueen Store - Onlineshop für kleine Bestellungen populäre und mehr auf AliExpress" src="https://github.com/user-attachments/assets/33cfef75-bb65-451c-8223-97574ec7ec65">
+<img width="129" alt="amazon-logo" src="https://github.com/user-attachments/assets/f5c64b46-8c9a-4e64-9d63-a360f2b6c574">
+
+
+***
 
 # Cheap accessoires
 
 ## WiFi Dongle
+Prices are from August 9, 2024.
 <table><thead>
   <tr>
     <th>Image</th>
@@ -52,7 +94,43 @@ It's not recommended to buy SD cards on AliExpress. Buy them on Amazon or from a
 </table>
 
 ## USB C to USB A adapter
+Prices are from August 9, 2024.
+<table><thead>
+  <tr>
+    <th>Image</th>
+    <th>Price</th>
+    <th>Type</th>
+    <th>Where to buy</th>
+  </tr></thead>
+<tbody>
+  <tr>
+    <td><a href='https://github.com/user-attachments/assets/24499c04-9cb4-46de-bf67-e79c2f827066'><img src="https://github.com/user-attachments/assets/24499c04-9cb4-46de-bf67-e79c2f827066"  width="100" /></a></td>
+    <td>1,00€</td>
+    <td>Type C to USB A Adapter</td>
+    <td><a href='https://www.aliexpress.com/item/1005005991190196.html'>link</a> (AliExpress)</td>
+  </tr>
+  <tr>
+    <td><a href='https://github.com/user-attachments/assets/711284d6-2baf-4d4a-b3df-04094d916cdb'><img src="https://github.com/user-attachments/assets/711284d6-2baf-4d4a-b3df-04094d916cdb"  width="100" /></a></td>
+    <td>1,06€</td>
+    <td>Type C to USB A Adapter</td>
+    <td><a href='https://www.aliexpress.com/item/1005006892212645.html'>link</a> (AliExpress)</td>
+  </tr>
+  <tr>
+    <td><a href='https://github.com/user-attachments/assets/eaddfde7-cd7d-4f49-af16-38cf229aa0cd'><img src="https://github.com/user-attachments/assets/eaddfde7-cd7d-4f49-af16-38cf229aa0cd"  width="100" /></a></td>
+    <td>1,29€</td>
+    <td>Type C to USB A Adapter - ultra small</td>
+    <td><a href='https://www.aliexpress.com/item/1005006840820449.html'>link</a> (AliExpress)</td>
+  </tr>
+  <tr>
+    <td><a href='https://github.com/user-attachments/assets/789795fa-7387-4d0a-9b03-f0846265b1be'><img src="https://github.com/user-attachments/assets/789795fa-7387-4d0a-9b03-f0846265b1be"  width="100" /></a></td>
+    <td>$1.39</td>
+    <td>Type C to USB A Adapter</td>
+    <td><a href='https://www.ebay.com/itm/123887787736'>link</a> (ebay)</td>
+  </tr>
+</table>
+
 
 
 ## Storage Cases ‐ Bags
 test in the next few weeks
+[Storage Cases ‐ Bags](https://github.com/manster-zz/R36S-LINKS/wiki/Storage-Cases-%E2%80%90-Bags)
