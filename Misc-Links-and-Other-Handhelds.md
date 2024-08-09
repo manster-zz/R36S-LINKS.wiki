@@ -223,9 +223,9 @@
 
 [Racket Boy Hidden Gems List](https://racketboy.com/guide/hidden-gems)
 
-[]()
+[PortMaster](https://portmaster.games/) (GUI for downloading and installation of game ports)
 
-[]()
+[PICO-8](https://www.lexaloffle.com/pico-8.php) (a virtual console for creating and playing retro games)
 
 ***
 
