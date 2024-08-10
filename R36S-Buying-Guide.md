@@ -25,6 +25,14 @@ The cheapest prices are on AliExpress. Only downside there is the delivery time 
 * Wait for [sales on AliExpress](https://www.google.com/search?q=aliexpress+sale+dates).
 * Use promo codes (if available for your country) and AliExpress coins.
 
+#### Save More Money With coins
+Thanks to [Bender2k22](https://www.reddit.com/r/R36S/comments/1enyos2/comment/lhg109z/) for this tip
+> If you have (enough) coins, then add the console to your cart. (Preferably when it is on sale ofc)
+> Wait a minute and go to the coin area in the AliExpress Smartphone App. Click on "Discount finder".
+> The console in your cart should appear under the "History" area but with the option to get a bigger additional discount using coins.
+> Do not add it to the cart there (as this wont allow you to use the higher coin discount) but instead buy it directly using "Buy now".
+> That way i could buy mine for 20,21€ in June. (Sale + Coupon + Coins) 
+
 #### Check Reviews
 <table>
   <tr>
