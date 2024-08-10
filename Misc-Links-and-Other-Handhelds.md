@@ -229,6 +229,11 @@
 
 ***
 
+# Other
+[Buying on AliExpress Advice and Tips](https://github.com/manster-zz/R36S-LINKS/wiki/R36S-Buying-Guide#general-aliexpress-advice-and-tips)
+ 
+***
+
 If there are any errors or important links missing, please send me a message at [reddit](https://www.reddit.com/user/_manster_/).
 
 ***
