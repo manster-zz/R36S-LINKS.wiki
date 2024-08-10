@@ -1,23 +1,25 @@
 # Where to buy
 The cheapest prices are on AliExpress. Only downside there is the delivery time (up to 2 weeks).
 
-## The R36S
+# The R36S
 
-#### Cheapest Listings:
+### Cheapest Listings:
 
 * [Best Current Handheld Deals](https://docs.google.com/spreadsheets/d/1-3yJqvvcqd1hzTdHzBrL-mhuw0i6Aw6vXLq51sEGnhA/edit?gid=0#gid=0) (affiliate links) 💰
 * [CrownPuff's list of deals: No affiliate kickbacks](https://docs.google.com/spreadsheets/d/1x_PmVHiQNHyw5t05peEDG1DcCKDCvH_UPd3p7yCw4xg/edit?gid=0#gid=0) 💰
 * Prices are usually between 35-45€. During sale they can drop to 25-35€.
 <img width="251" alt="5aa6cjf0ey3d1" src="https://github.com/user-attachments/assets/130affa0-525a-4fd1-82b2-90176e8f83c9">
 
-#### Recommended Sellers:
+### Recommended Sellers:
 
 * [3C MOKER Store](https://www.aliexpress.com/store/1102650913)
 * [BOYHOM Store](https://www.aliexpress.com/store/1102694328)
 * [Factory Game Direct Store](https://www.aliexpress.com/store/1103935248)
 * [ProQueen Store](https://www.aliexpress.com/store/1103310510)
 
-## General AliExpress Advice and Tips
+***
+
+# General AliExpress Advice and Tips
 * Only order products that have positive reviews and pictures of the delivered item.
 * Avoid shops with "Shop23566811113444" name.
 * Only order from "Choice" stores to avoid shipping fees.
@@ -25,7 +27,7 @@ The cheapest prices are on AliExpress. Only downside there is the delivery time 
 * Wait for [sales on AliExpress](https://www.google.com/search?q=aliexpress+sale+dates).
 * Use promo codes (if available for your country) and AliExpress coins.
 
-#### Save More Money With coins
+### Save More Money With Coins
 Thanks to [Bender2k22](https://www.reddit.com/r/R36S/comments/1enyos2/comment/lhg109z/) for this tip
 > If you have (enough) coins, then add the console to your cart. (Preferably when it is on sale ofc)
 > Wait a minute and go to the coin area in the AliExpress Smartphone App. Click on "Discount finder".
@@ -33,7 +35,7 @@ Thanks to [Bender2k22](https://www.reddit.com/r/R36S/comments/1enyos2/comment/lh
 > Do not add it to the cart there (as this wont allow you to use the higher coin discount) but instead buy it directly using "Buy now".
 > That way i could buy mine for 20,21€ in June. (Sale + Coupon + Coins) 
 
-#### Check Reviews
+### Check Reviews
 <table>
   <tr>
     <td><a href='https://github.com/user-attachments/assets/a0527317-13cf-4062-aaca-c2997cd14af8'><img src="https://github.com/user-attachments/assets/a0527317-13cf-4062-aaca-c2997cd14af8"  width="300" /></a></td>
@@ -41,7 +43,7 @@ Thanks to [Bender2k22](https://www.reddit.com/r/R36S/comments/1enyos2/comment/lh
   </tr>
 </table>
 
-#### Check Cheapest Price
+### Check Cheapest Price
 <table>
   <tr>
     <td><a href='https://github.com/user-attachments/assets/b59beb60-f6d1-48ed-9f26-3555ecb092a6'><img src="https://github.com/user-attachments/assets/b59beb60-f6d1-48ed-9f26-3555ecb092a6"  width="300" /></a></td>
@@ -49,8 +51,10 @@ Thanks to [Bender2k22](https://www.reddit.com/r/R36S/comments/1enyos2/comment/lh
   </tr>
 </table>
 
-#### Double check the item selection
+### Double check the item selection
 <a href='https://github.com/user-attachments/assets/cb3cdd70-12f9-447e-9152-692ddc3e7368'><img src="https://github.com/user-attachments/assets/cb3cdd70-12f9-447e-9152-692ddc3e7368"  width="300" />
+
+***
 
 # SD cards
 It's not recommended to buy SD cards on AliExpress. Buy them on Amazon or from a local shop instead. Check the [R3XS SD card Compatibility List](https://docs.google.com/spreadsheets/d/1gWxtr-GmwWop-_qGUq022RXxK2aTLpPg9Qra68TQLI8/edit?gid=0#gid=0) for which card to buy.
