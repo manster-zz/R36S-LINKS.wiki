@@ -27,7 +27,9 @@ The cheapest prices are on AliExpress. Only downside there is the delivery time 
 * Wait for [sales on AliExpress](https://www.google.com/search?q=aliexpress+sale+dates).
 * Use promo codes (if available for your country) and AliExpress coins.
 
-### Save More Money With Coins
+***
+
+# Save More Money With Coins
 Thanks to [Bender2k22](https://www.reddit.com/r/R36S/comments/1enyos2/comment/lhg109z/) for this tip
 > If you have (enough) coins, then add the console to your cart. (Preferably when it is on sale ofc)
 > Wait a minute and go to the coin area in the AliExpress Smartphone App. Click on "Discount finder".
@@ -53,25 +55,27 @@ Thanks to [Bender2k22](https://www.reddit.com/r/R36S/comments/1enyos2/comment/lh
 </table>
 
 
+***
 
-### Check Reviews
-<table>
-  <tr>
-    <td><a href='https://github.com/user-attachments/assets/a0527317-13cf-4062-aaca-c2997cd14af8'><img src="https://github.com/user-attachments/assets/a0527317-13cf-4062-aaca-c2997cd14af8"  width="500" /></a></td>
-    <td><a href='https://github.com/user-attachments/assets/250f693c-7fa2-469d-b675-9b5d8f8b98de'><img src="https://github.com/user-attachments/assets/250f693c-7fa2-469d-b675-9b5d8f8b98de"  width="500" /></a></td>
-  </tr>
-</table>
 
-### Check Cheapest Price
-<table>
-  <tr>
-    <td><a href='https://github.com/user-attachments/assets/b59beb60-f6d1-48ed-9f26-3555ecb092a6'><img src="https://github.com/user-attachments/assets/b59beb60-f6d1-48ed-9f26-3555ecb092a6"  width="500" /></a></td>
-    <td><a href='https://github.com/user-attachments/assets/fee81537-81d6-497b-b8ea-ac0166f1c39f'><img src="https://github.com/user-attachments/assets/fee81537-81d6-497b-b8ea-ac0166f1c39f"  width="500" /></a></td>
-  </tr>
-</table>
+# Check Reviews
 
-### Double check the item selection
-<a href='https://github.com/user-attachments/assets/cb3cdd70-12f9-447e-9152-692ddc3e7368'><img src="https://github.com/user-attachments/assets/cb3cdd70-12f9-447e-9152-692ddc3e7368"  width="500" />
+<a href='https://github.com/user-attachments/assets/a0527317-13cf-4062-aaca-c2997cd14af8'><img src="https://github.com/user-attachments/assets/a0527317-13cf-4062-aaca-c2997cd14af8"  width="800" /></a>
+
+<a href='https://github.com/user-attachments/assets/250f693c-7fa2-469d-b675-9b5d8f8b98de'><img src="https://github.com/user-attachments/assets/250f693c-7fa2-469d-b675-9b5d8f8b98de"  width="800" /></a>
+
+***
+
+
+# Check Cheapest Price
+
+<a href='https://github.com/user-attachments/assets/b59beb60-f6d1-48ed-9f26-3555ecb092a6'><img src="https://github.com/user-attachments/assets/b59beb60-f6d1-48ed-9f26-3555ecb092a6"  width="800" /></a>
+
+<a href='https://github.com/user-attachments/assets/fee81537-81d6-497b-b8ea-ac0166f1c39f'><img src="https://github.com/user-attachments/assets/fee81537-81d6-497b-b8ea-ac0166f1c39f"  width="800" /></a>
+
+
+# Double check the item selection
+<a href='https://github.com/user-attachments/assets/cb3cdd70-12f9-447e-9152-692ddc3e7368'><img src="https://github.com/user-attachments/assets/cb3cdd70-12f9-447e-9152-692ddc3e7368"  width="800" />
 
 ***
 
