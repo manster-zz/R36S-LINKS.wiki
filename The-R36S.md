@@ -241,7 +241,7 @@ First spotted: 08 / 2024
 
 Known differences:
 
-* Uses the same firmware as the <a href='https://github.com/user-attachments/assets/eddc3734-34a5-4d98-b613-85b107906edd'>Gaminja/Kinhank K36</a> (EmuELEC)
+* Uses the same firmware as the <a href='https://github.com/user-attachments/assets/eddc3734-34a5-4d98-b613-85b107906edd'>Gaminja/Kinhank K36</a> (EmuELEC ES V4.7)
 * ArkOS/AmbELEC not working
 * Charging animation when the device is turned off
 * New battery label/type
