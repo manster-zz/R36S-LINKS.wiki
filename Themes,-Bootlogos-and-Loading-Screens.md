@@ -17,7 +17,8 @@
 # Themes for AmberELEC
 > A few themes display the playtime in the gamelist. Tested on R36S with AmberELEC prerelease-20240616.
 
-### [Elementerial patch for playtime](https://github.com/manster-zz/R36S-LINKS/tree/main/es-theme-elementerial%20AmberELEC%20playtime%20patch)
+### [Elementerial patch for playtime](https://github.com/manster-zz/R36S-LINKS/tree/main/es-theme-elementerial%20AmberELEC%20playtime%20patch) ![icons8-zeit-48](https://github.com/user-attachments/assets/4058eb22-2c33-4ebb-a83a-eb58dbeabf20)
+
 <table>
   <tr>
     <td><a href='https://github.com/user-attachments/assets/70184a36-478c-4455-bd09-786c8f51ecad'><img src="https://github.com/user-attachments/assets/70184a36-478c-4455-bd09-786c8f51ecad"  width="300" /></a></td>
@@ -25,7 +26,7 @@
   </tr>
 </table>
 
-### [Handheld-Simple](https://github.com/SzalikDesigns/amberelec-handheld-simple)
+### [Handheld-Simple](https://github.com/SzalikDesigns/amberelec-handheld-simple) ![icons8-zeit-48](https://github.com/user-attachments/assets/4058eb22-2c33-4ebb-a83a-eb58dbeabf20)
 <table>
   <tr>
     <td><a href='https://github.com/user-attachments/assets/bad48688-a4cc-4fb7-8dbc-778bc7fd5a04'><img src="https://github.com/user-attachments/assets/bad48688-a4cc-4fb7-8dbc-778bc7fd5a04"  width="300" /></a></td>
@@ -33,7 +34,7 @@
   </tr>
 </table>
 
-### [351noir](https://github.com/SzalikDesigns/amberelec-351noir)
+### [351noir](https://github.com/SzalikDesigns/amberelec-351noir) ![icons8-zeit-48](https://github.com/user-attachments/assets/4058eb22-2c33-4ebb-a83a-eb58dbeabf20)
 <table>
   <tr>
     <td><a href='https://github.com/user-attachments/assets/30f936a4-576f-4d0c-91da-2f06aeac2316'><img src="https://github.com/user-attachments/assets/30f936a4-576f-4d0c-91da-2f06aeac2316"  width="300" /></a></td>
