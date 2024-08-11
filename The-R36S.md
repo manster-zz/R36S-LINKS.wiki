@@ -235,6 +235,31 @@ It's unclear where/how those clones are sold. If you look at "Data Frog R36S" li
 
 ***
 
+# Another Clone
+
+First spotted: 08 / 2024
+
+Known differences:
+
+* Uses the same firmware as the <a href='https://github.com/user-attachments/assets/eddc3734-34a5-4d98-b613-85b107906edd'>Gaminja/Kinhank K36</a> (EmuELEC)
+* ArkOS/AmbELEC not working
+* Charging animation when the device is turned off
+* New battery label/type
+
+<table>
+  <tr>
+    <td><a href='https://github.com/user-attachments/assets/557be962-d274-460d-a0c3-61d94030cdaf'><img src="https://github.com/user-attachments/assets/557be962-d274-460d-a0c3-61d94030cdaf"  width="300" /></a></td>
+    <td><a href='https://github.com/user-attachments/assets/fc4c192c-8b88-4177-bc73-3efccc93b9b5'><img src="https://github.com/user-attachments/assets/fc4c192c-8b88-4177-bc73-3efccc93b9b5"  width="300" /></a></td>
+    <td><a href='https://github.com/user-attachments/assets/6fdae953-8e94-4dea-b551-066abf5e4eac'><img src="https://github.com/user-attachments/assets/6fdae953-8e94-4dea-b551-066abf5e4eac"  width="300" /></a></td>
+  </tr>
+</table>
+
+<td><a href='https://github.com/user-attachments/assets/d9f2d04a-efd2-4383-86c8-01540c0c95de'><img src="https://github.com/user-attachments/assets/d9f2d04a-efd2-4383-86c8-01540c0c95de"  width="300" /></a></td>
+
+
+
+***
+
 # R33S
 
 Release date: 01 / 2024
