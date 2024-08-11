@@ -35,24 +35,43 @@ Thanks to [Bender2k22](https://www.reddit.com/r/R36S/comments/1enyos2/comment/lh
 > Do not add it to the cart there (as this wont allow you to use the higher coin discount) but instead buy it directly using "Buy now".
 > That way i could buy mine for 20,21€ in June. (Sale + Coupon + Coins) 
 
+<table>
+  <tr>
+    <td><a href='https://github.com/user-attachments/assets/565e9ef5-f7f8-4ecc-8329-28c3694291ac'><img src="https://github.com/user-attachments/assets/565e9ef5-f7f8-4ecc-8329-28c3694291ac"  width="300" /></a></td>
+    <td><a href='https://github.com/user-attachments/assets/6edb7b3c-20be-4751-8394-95d2c50e8d5c'><img src="https://github.com/user-attachments/assets/6edb7b3c-20be-4751-8394-95d2c50e8d5c"  width="300" /></a></td>
+    <td><a href='https://github.com/user-attachments/assets/39be88c7-8f4d-4411-85d1-a0fc2a159fc4'><img src="https://github.com/user-attachments/assets/39be88c7-8f4d-4411-85d1-a0fc2a159fc4"  width="300" /></a></td>
+
+  </tr>
+</table>
+<table>
+  <tr>
+    <td><a href='https://github.com/user-attachments/assets/60f33c8b-2e78-4002-a4b3-a684f97fa7ca'><img src="https://github.com/user-attachments/assets/60f33c8b-2e78-4002-a4b3-a684f97fa7ca"  width="300" /></a></td>
+    <td><a href='https://github.com/user-attachments/assets/f38b4f4d-504b-4283-bb4f-d72b2188b248'><img src="https://github.com/user-attachments/assets/f38b4f4d-504b-4283-bb4f-d72b2188b248"  width="300" /></a></td>
+    <td><a href='https://github.com/user-attachments/assets/c9948cd9-1fcd-4072-91ae-7b3ce5cb03dc'><img src="https://github.com/user-attachments/assets/c9948cd9-1fcd-4072-91ae-7b3ce5cb03dc"  width="300" /></a></td>
+
+  </tr>
+</table>
+
+
+
 ### Check Reviews
 <table>
   <tr>
-    <td><a href='https://github.com/user-attachments/assets/a0527317-13cf-4062-aaca-c2997cd14af8'><img src="https://github.com/user-attachments/assets/a0527317-13cf-4062-aaca-c2997cd14af8"  width="300" /></a></td>
-    <td><a href='https://github.com/user-attachments/assets/250f693c-7fa2-469d-b675-9b5d8f8b98de'><img src="https://github.com/user-attachments/assets/250f693c-7fa2-469d-b675-9b5d8f8b98de"  width="300" /></a></td>
+    <td><a href='https://github.com/user-attachments/assets/a0527317-13cf-4062-aaca-c2997cd14af8'><img src="https://github.com/user-attachments/assets/a0527317-13cf-4062-aaca-c2997cd14af8"  width="500" /></a></td>
+    <td><a href='https://github.com/user-attachments/assets/250f693c-7fa2-469d-b675-9b5d8f8b98de'><img src="https://github.com/user-attachments/assets/250f693c-7fa2-469d-b675-9b5d8f8b98de"  width="500" /></a></td>
   </tr>
 </table>
 
 ### Check Cheapest Price
 <table>
   <tr>
-    <td><a href='https://github.com/user-attachments/assets/b59beb60-f6d1-48ed-9f26-3555ecb092a6'><img src="https://github.com/user-attachments/assets/b59beb60-f6d1-48ed-9f26-3555ecb092a6"  width="300" /></a></td>
-    <td><a href='https://github.com/user-attachments/assets/fee81537-81d6-497b-b8ea-ac0166f1c39f'><img src="https://github.com/user-attachments/assets/fee81537-81d6-497b-b8ea-ac0166f1c39f"  width="300" /></a></td>
+    <td><a href='https://github.com/user-attachments/assets/b59beb60-f6d1-48ed-9f26-3555ecb092a6'><img src="https://github.com/user-attachments/assets/b59beb60-f6d1-48ed-9f26-3555ecb092a6"  width="500" /></a></td>
+    <td><a href='https://github.com/user-attachments/assets/fee81537-81d6-497b-b8ea-ac0166f1c39f'><img src="https://github.com/user-attachments/assets/fee81537-81d6-497b-b8ea-ac0166f1c39f"  width="500" /></a></td>
   </tr>
 </table>
 
 ### Double check the item selection
-<a href='https://github.com/user-attachments/assets/cb3cdd70-12f9-447e-9152-692ddc3e7368'><img src="https://github.com/user-attachments/assets/cb3cdd70-12f9-447e-9152-692ddc3e7368"  width="300" />
+<a href='https://github.com/user-attachments/assets/cb3cdd70-12f9-447e-9152-692ddc3e7368'><img src="https://github.com/user-attachments/assets/cb3cdd70-12f9-447e-9152-692ddc3e7368"  width="500" />
 
 ***
 
