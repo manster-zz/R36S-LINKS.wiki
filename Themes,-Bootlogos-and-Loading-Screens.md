@@ -15,7 +15,15 @@
 ***
 
 # Themes for AmberELEC
-> Handheld-Simple and 351noir themes display the playtime in the gamelist. Tested on R36S with AmberELEC prerelease-20240616.
+> A few themes display the playtime in the gamelist. Tested on R36S with AmberELEC prerelease-20240616.
+
+### [Elementerial patch for playtime](https://github.com/manster-zz/R36S-LINKS/tree/main/es-theme-elementerial%20AmberELEC%20playtime%20patch)
+<table>
+  <tr>
+    <td><a href='https://github.com/user-attachments/assets/70184a36-478c-4455-bd09-786c8f51ecad'><img src="https://github.com/user-attachments/assets/70184a36-478c-4455-bd09-786c8f51ecad"  width="300" /></a></td>
+    <td><a href='https://github.com/user-attachments/assets/70952b69-f0f7-477b-8c97-a48200f8ed6f'><img src="https://github.com/user-attachments/assets/70952b69-f0f7-477b-8c97-a48200f8ed6f"  width="300" /></a></td>
+  </tr>
+</table>
 
 ### [Handheld-Simple](https://github.com/SzalikDesigns/amberelec-handheld-simple)
 <table>
