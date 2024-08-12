@@ -3,7 +3,7 @@
 > [!NOTE]
 > All of them can fit a small charger and a usb-cable.
 
-### Test Winner is the "Red Zipper"
+### Test Winner is the "Red Zipper" bag
 * very cheap
 * very sturdy
 * good zipper
@@ -13,7 +13,7 @@
 <a href=''><img src=""  width="300"/></a>
 <a href=''><img src=""  width="300"/></a>
 
-### Second is the "Protective Layer" bag.
+### Second is the "Protective Layer" bag
 * soft inlay
 * highest one - can fit extra cables or a bigger charger
 * even with a charger plus cable the screen can face upwards
