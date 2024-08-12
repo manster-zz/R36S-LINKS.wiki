@@ -18,7 +18,7 @@
 * highest one - can fit extra cables or a bigger charger
 * even with a charger plus cable the screen can face upwards
 * R36S fits very tight - requires to touch the screen to get out
-* zipper sticks sometimetimes but is still good
+* zipper sticks sometimes but is still good
 
 <a href='https://github.com/user-attachments/assets/f3cffd0b-e369-4554-b346-f85c3657687c'><img src="https://github.com/user-attachments/assets/f3cffd0b-e369-4554-b346-f85c3657687c"  width="500" /></a>
 
