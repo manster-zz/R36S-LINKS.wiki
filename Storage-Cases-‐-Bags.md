@@ -1,5 +1,8 @@
 # Storage Cases/Bags Test
 
+> [!NOTE]
+> All of them can fit a small charger and a usb-cable.
+
 ### Test Winner is the "Red Zipper"
 * very cheap
 * very sturdy
