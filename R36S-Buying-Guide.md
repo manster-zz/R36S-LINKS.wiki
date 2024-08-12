@@ -165,5 +165,5 @@ Prices are from August 9, 2024.
 
 
 ## Storage Cases ‐ Bags
-test in the next few weeks
-[Storage Cases ‐ Bags](https://github.com/manster-zz/R36S-LINKS/wiki/Storage-Cases-%E2%80%90-Bags)
+
+Test at the [Storage Cases ‐ Bags](https://github.com/manster-zz/R36S-LINKS/wiki/Storage-Cases-%E2%80%90-Bags) page.
