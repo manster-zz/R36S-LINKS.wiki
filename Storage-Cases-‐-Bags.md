@@ -55,7 +55,7 @@
 
   <tr>
     <td><a href='https://www.aliexpress.com/item/1005006819188553.html'><img src="https://github.com/user-attachments/assets/d66992ed-e12a-42e2-beec-b2d1c44d5c9a"  width="150"/></a></td>
-    <td>$5.06 / 4,742€</td>
+    <td>$5.06 / 4,72€</td>
     <td>"Protective Layer"</td>
     <td>:star::star::star::star::star:</td>
     <td>:star::star::star::star:</td>
