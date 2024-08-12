@@ -53,7 +53,7 @@
     <td>:star::star::star::star::star:</td>
     <td>:star::star::star::star::star:</td>
     <td>:white_check_mark:</td>
-    <td><a href='https://www.aliexpress.com/item/1005006748070218.html'>AliExpress</a></td>
+    <td><a href='https://www.aliexpress.com/item/1005006748070218.html'>AliExpress #1</a> | <a href='https://www.aliexpress.com/item/1005006860899897.html'>AliExpress #2</a></td>
   </tr>
 
   <tr>
