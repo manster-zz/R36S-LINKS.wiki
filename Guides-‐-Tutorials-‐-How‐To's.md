@@ -39,7 +39,7 @@ The :page_facing_up:**`rk3326-r35s-linux.dtb`** from the :file_folder:BOOT parti
 ***
 
 >[!CAUTION]
-> ⚠️ Most of these guides are not up to date and do not include the steps to avoid/fix the [Black Screen](https://github.com/manster-zz/R36S-LINKS/wiki/Problems-and-Troubleshooting#black-screen-with-backlight) issue with the [different Display Panels](https://github.com/manster-zz/R36S-LINKS/wiki/The-R36S#different-display-panels--screen-versions).
+> ⚠️ Most of these guides are not up to date and do not include the steps to avoid/fix the [Black Screen](https://github.com/manster-zz/R36S-LINKS/wiki/Problems-and-Troubleshooting#black-screen) issue with the [different Display Panels](https://github.com/manster-zz/R36S-LINKS/wiki/The-R36S#different-display-panels--screen-versions).
 
 >[!IMPORTANT]
 > Only follow these guides after backing up your files and changing the [SD Card](https://github.com/manster-zz/R36S-LINKS/wiki/Compatibility-Lists#sd-cards).
@@ -82,7 +82,7 @@ The :page_facing_up:**`rk3326-r35s-linux.dtb`** from the :file_folder:BOOT parti
 
 ***
 >[!CAUTION]
-> ⚠️ Most of these guides are not up to date and do not include the steps to avoid/fix the [Black Screen](https://github.com/manster-zz/R36S-LINKS/wiki/Problems-and-Troubleshooting#black-screen-with-backlight) issue with the [different Display Panels](https://github.com/manster-zz/R36S-LINKS/wiki/The-R36S#different-display-panels--screen-versions).
+> ⚠️ Most of these guides are not up to date and do not include the steps to avoid/fix the [Black Screen](https://github.com/manster-zz/R36S-LINKS/wiki/Problems-and-Troubleshooting#black-screen) issue with the [different Display Panels](https://github.com/manster-zz/R36S-LINKS/wiki/The-R36S#different-display-panels--screen-versions).
 
 >[!IMPORTANT]
 > Only follow these guides after backing up your files and changing the [SD Card](https://github.com/manster-zz/R36S-LINKS/wiki/Compatibility-Lists#sd-cards).
