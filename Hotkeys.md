@@ -2,7 +2,7 @@
 
 ***
 > [!TIP]
-> The Function (FN) button was not working / not supported at the release of the R36s. If you are using a firmware from before 01/2024, then it is the Select button instead of FN. Just keep your firmwares updated and those combinations / hotkeys in the links below are working as intended.
+> The Function <kbd>FN</kbd> button was not working and not supported at the release of the R36s. If you are using a firmware from before 01/2024, then it is the <kbd>SELECT</kbd> button instead of <kbd>FN</kbd>. Just keep your firmwares updated and those combinations / hotkeys in the links below are working as intended.
 
 ***
 
