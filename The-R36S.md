@@ -241,10 +241,11 @@ First spotted: 08 / 2024
 
 Known differences:
 
+* Onboard storage for the OS
 * Uses the same firmware as the <a href='https://github.com/user-attachments/assets/eddc3734-34a5-4d98-b613-85b107906edd'>Gaminja/Kinhank K36</a> (EmuELEC ES V4.7)
-* ArkOS/AmbELEC not working
+* ArkOS/AmberELEC not working (as of August 14, 2024)
 * Charging animation when the device is turned off
-* New battery label/type
+* New? battery label/type
 
 <table>
   <tr>
