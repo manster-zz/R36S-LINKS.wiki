@@ -208,3 +208,9 @@ Download Template Here:
 ### [Highlight Buttons and Slots with marker](https://doc.ubuntu-fr.org/r36s#modifications_hardware)
 
 <a href='https://i.imgur.com/2hxVCQP.jpeg'><img src="https://github.com/user-attachments/assets/18e27be9-1768-4c12-9912-f9e7e8734505"  width="300"/></a>
+
+### [Safety Cord](https://www.reddit.com/r/R36S/comments/1eojnqh/safety_cord/)
+<a href='https://github.com/user-attachments/assets/adca367b-be9b-46b6-b244-678373f7b328'><img src="https://github.com/user-attachments/assets/adca367b-be9b-46b6-b244-678373f7b328"  width="300"/></a>
+
+
+
