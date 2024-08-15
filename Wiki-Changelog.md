@@ -1,6 +1,9 @@
 #### 15.08.2024
 * added link to [Minimalistic Pokémon Gen1 Boot Screens](https://new.reddit.com/r/R36S/comments/1esy8k6/minimalistic_pok%C3%A9mon_gen1_boot_screens_feel_free/)
 
+#### 12.08.2024
+* [Storage Cases/Bags Test](https://github.com/manster-zz/R36S-LINKS/wiki/Storage-Cases-%E2%80%90-Bags)
+
 #### 11.08.2024
 * added [Another Clone](https://github.com/manster-zz/R36S-LINKS/wiki/The-R36S#another-clone)
 
