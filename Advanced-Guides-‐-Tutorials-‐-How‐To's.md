@@ -20,7 +20,7 @@
 
 ### [R36S Handheld Battery Replacement & Common Issues](https://techtactician.com/r36s-handheld-battery-replacement/) 
 
-### [Cool things to do with the R36s besides gaming](https://www.reddit.com/r/SBCGaming/comments/1e28m66/does_anyone_know_some_cool_things_to_do_with_the/)
+### [Cool things to do with the R36s besides gaming](https://www.reddit.com/r/SBCGaming/comments/1e28m66/does_anyone_know_some_cool_things_to_do_with_the/) ![](https://img.shields.io/badge/Reddit-%23FF4500.svg?style=flat&logo=Reddit&logoColor=white)
 
 ***
 
