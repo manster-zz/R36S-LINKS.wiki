@@ -3,6 +3,7 @@
      * [Minimalistic Pokémon Gen1 Boot Screens](https://www.reddit.com/r/R36S/comments/1esy8k6/minimalistic_pok%C3%A9mon_gen1_boot_screens_feel_free/)
      * [Guide: Using Syncthing with Retro Handhelds](https://retrogamecorps.com/2024/08/11/guide-using-syncthing-with-retro-handhelds/)
      * [Solder new tactile/silent switches](https://www.reddit.com/r/R36S/comments/194qt67/anyone_have_a_fix_for_the_stiffloud_shoulder/)
+     * [Cool things to do with the R36s besides gaming](https://www.reddit.com/r/SBCGaming/comments/1e28m66/does_anyone_know_some_cool_things_to_do_with_the/)
 
 
 #### 12.08.2024
