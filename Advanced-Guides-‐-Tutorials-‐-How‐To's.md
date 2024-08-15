@@ -63,6 +63,8 @@ Thanks to No-Anywhere-8127 for this tip!
 
 ### [ROCKNIX Syncthing and Rclone](https://rocknix.org/configure/cloud-sync/)
 
+### [Guide: Using Syncthing with Retro Handhelds](https://retrogamecorps.com/2024/08/11/guide-using-syncthing-with-retro-handhelds/)
+
 ***
 
 # Things you can do with a internet connection
