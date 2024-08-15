@@ -24,6 +24,13 @@
 
 <a href='https://www.reddit.com/r/R36S/comments/1b9yll0/button_silencer_mod_progress_trigger_and_face/'><img src="https://github.com/user-attachments/assets/ea44125b-acea-4540-98f0-1b853df375db"  width="300"/></a>
 
+### [Solder new tactile/silent switches](https://www.reddit.com/r/R36S/comments/194qt67/anyone_have_a_fix_for_the_stiffloud_shoulder/) ![](https://img.shields.io/badge/Reddit-%23FF4500.svg?style=flat&logo=Reddit&logoColor=white)
+
+<a href='https://www.reddit.com/r/R36S/comments/194qt67/anyone_have_a_fix_for_the_stiffloud_shoulder/'><img src="https://github.com/user-attachments/assets/4f677eb9-3736-4136-a8d1-72593ba0497a"  width="300"/></a>
+
+
+
+
 ***
 
 # D-pad and Buttons Fix / Improvement
