@@ -1,5 +1,9 @@
 #### 15.08.2024
-* added link to [Minimalistic Pokémon Gen1 Boot Screens](https://new.reddit.com/r/R36S/comments/1esy8k6/minimalistic_pok%C3%A9mon_gen1_boot_screens_feel_free/)
+* added links: 
+     * [Minimalistic Pokémon Gen1 Boot Screens](https://www.reddit.com/r/R36S/comments/1esy8k6/minimalistic_pok%C3%A9mon_gen1_boot_screens_feel_free/)
+     * [Guide: Using Syncthing with Retro Handhelds](https://retrogamecorps.com/2024/08/11/guide-using-syncthing-with-retro-handhelds/)
+     * [Solder new tactile/silent switches](https://www.reddit.com/r/R36S/comments/194qt67/anyone_have_a_fix_for_the_stiffloud_shoulder/)
+
 
 #### 12.08.2024
 * [Storage Cases/Bags Test](https://github.com/manster-zz/R36S-LINKS/wiki/Storage-Cases-%E2%80%90-Bags)
