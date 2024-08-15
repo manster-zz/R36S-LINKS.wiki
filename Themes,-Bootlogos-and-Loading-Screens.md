@@ -246,7 +246,7 @@
 
 ### [Loading GIF ](https://www.reddit.com/r/R36S/comments/1dywozr/loading_gif/) (by S3iry)
 
-### [Minimalistic Pokémon Gen1 Boot Screens](https://new.reddit.com/r/R36S/comments/1esy8k6/minimalistic_pok%C3%A9mon_gen1_boot_screens_feel_free/)
+### [Minimalistic Pokémon Gen1 Boot Screens](https://www.reddit.com/r/R36S/comments/1esy8k6/minimalistic_pok%C3%A9mon_gen1_boot_screens_feel_free/)
 
 ***
 
