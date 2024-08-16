@@ -62,7 +62,7 @@ You need to use the correct .dtb file. After flashing [ArkOS Community Maintaine
 In case you didn't backup you original :page_facing_up:**`rk3326-r35s-linux.dtb`** file, here's a link to all the different versions : [R36S-Device Tree Blob](https://github.com/AeolusUX/R36S-DTB)
 
 #### AmberELEC
-Rename your original :page_facing_up:**`rk3326-r35s-linux.dtb`** to :page_facing_up:**`rk3326-rg351mp-linux.dtb`** and replace this file on the :file_folder:`AMBRELC` partition. If you have no sound, use the .dtb file from here: [AmberELEC compatible dtb for R36s with screen type 4 (v5)](https://github.com/tech4bot/r35s/tree/main/new_displays)
+Rename your original :page_facing_up:**`rk3326-r35s-linux.dtb`** to :page_facing_up:**`rk3326-rg351mp-linux.dtb`** and replace this file on the :file_folder:`AMBRELC` partition. If you have no sound, use the .dtb file from here: [AmberELEC compatible dtb for R36s with screen type 4 (v5)](https://github.com/tech4bot/r35s/tree/main/new_displays) or use this to fix the sound + the FN button: [Panel 4 (V5) AmberELEC sound + FN button fix](https://github.com/manster-zz/R36S-LINKS/tree/main/Panel%204%20(V5)%20AmberELEC%20sound%20%2B%20FN%20button%20fix)
 
 ## Further Troubleshooting
 * Try the Panel 4 (V5) version of [ArkOS Community Maintained Image](https://github.com/manster-zz/R36S-LINKS/wiki/Custom-Firmware-%E2%80%90-Operating-System-(OS)#arkos-community-maintained-image)
