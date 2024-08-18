@@ -28,7 +28,7 @@
 
 > Tested on R36S with AmberELEC prerelease-20240616.
 
-### Edited [ES-Theme-Tiled](https://github.com/manster-zz/amberelec-es-theme-tiled) ![icons8-zeit-48](https://github.com/user-attachments/assets/4058eb22-2c33-4ebb-a83a-eb58dbeabf20) for 4:3 640x480 (by me)
+### Edited [ES-Theme-Tiled](https://github.com/manster-zz/amberelec-es-theme-tiled) for 4:3 640x480 ![icons8-zeit-48](https://github.com/user-attachments/assets/4058eb22-2c33-4ebb-a83a-eb58dbeabf20)
 
 <table>
   <tr>
