@@ -15,7 +15,17 @@
 ***
 
 # Themes for AmberELEC
-> A few themes display the playtime in the gamelist. Tested on R36S with AmberELEC prerelease-20240616.
+> Themes with the clock symbol display the playtime in the gamelist. Tested on R36S with AmberELEC prerelease-20240616.
+
+### [ES-Theme-Tiled](https://github.com/manster-zz/amberelec-es-theme-tiled) ![icons8-zeit-48](https://github.com/user-attachments/assets/4058eb22-2c33-4ebb-a83a-eb58dbeabf20)
+
+<table>
+  <tr>
+    <td><a href='https://github.com/user-attachments/assets/5c2547f6-31e7-4841-b7d7-adf93a99e5fb'><img src="https://github.com/user-attachments/assets/5c2547f6-31e7-4841-b7d7-adf93a99e5fb"  width="300" /></a></td>
+    <td><a href='https://github.com/user-attachments/assets/22f1c453-5aa8-4ca7-bf83-b776fa16e89f'><img src="https://github.com/user-attachments/assets/22f1c453-5aa8-4ca7-bf83-b776fa16e89f"  width="300" /></a></td>
+    <td><a href='https://github.com/user-attachments/assets/c80fdc0a-0d59-494d-b1a5-d4dc4ae53a68'><img src="https://github.com/user-attachments/assets/c80fdc0a-0d59-494d-b1a5-d4dc4ae53a68"  width="300" /></a></td>
+  </tr>
+</table>
 
 ### [Elementerial patch for playtime](https://github.com/manster-zz/R36S-LINKS/tree/main/es-theme-elementerial%20AmberELEC%20playtime%20patch) ![icons8-zeit-48](https://github.com/user-attachments/assets/4058eb22-2c33-4ebb-a83a-eb58dbeabf20)
 
