@@ -1,5 +1,6 @@
 #### 18.08.2024
-* added [ES-Theme-Tiled](https://github.com/manster-zz/amberelec-es-theme-tiled)
+* added link to my edited [ES-Theme-Tiled](https://github.com/manster-zz/amberelec-es-theme-tiled) version
+* added link: [151 Pokémon boot screens for R36S 640x480](https://new.reddit.com/r/R36S/comments/1eval8b/151_pok%C3%A9mon_boot_screens_for_r36s_640x480_all/)
 
 #### 16.08.2024
 * added [Panel 4 (V5) AmberELEC sound + FN button fix](https://github.com/manster-zz/R36S-LINKS/tree/main/Panel%204%20(V5)%20AmberELEC%20sound%20%2B%20FN%20button%20fix) to the Troubleshooting page.
