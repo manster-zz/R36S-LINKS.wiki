@@ -258,6 +258,8 @@
 
 ### [Minimalistic Pokémon Gen1 Boot Screens](https://www.reddit.com/r/R36S/comments/1esy8k6/minimalistic_pok%C3%A9mon_gen1_boot_screens_feel_free/)
 
+### [151 Pokémon boot screens for R36S 640x480](https://new.reddit.com/r/R36S/comments/1eval8b/151_pok%C3%A9mon_boot_screens_for_r36s_640x480_all/)
+
 ***
 
 # Single Bootlogos
