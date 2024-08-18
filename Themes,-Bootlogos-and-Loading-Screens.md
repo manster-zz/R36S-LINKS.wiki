@@ -1,7 +1,6 @@
 # Table of Contents
 - [Emulationstation Theme Gallery](#emulationstation-theme-gallery)
 - [Themes for AmberELEC](#themes-for-amberelec)
-- [Random EmulationStation Themes](#random-emulationstation-themes)
 - [Bootlogos and Loading Screens](#bootlogos-and-loading-screens)
 - [Single Bootlogos](#single-bootlogos)
 - [Guides](#guides)
@@ -14,8 +13,20 @@
 
 ***
 
+# Themes for ArkOS
+
+### [Custom Themes and french Emulationstation translation](https://github.com/chronoss09/Theme-retro-consoles) (by chronoss09)
+
+### [Alekfull-Solo for ArkOS](https://www.youtube.com/watch?v=dVBRjZcsfu0) (by AeolusUX)
+
+***
+
 # Themes for AmberELEC
-> Themes with the clock symbol display the playtime in the gamelist. Tested on R36S with AmberELEC prerelease-20240616.
+> AmberELEC uses a different emulationstation version than ArkOS. That means some of these themes are not compatible with ArkOS
+
+> Themes with the clock symbol display the playtime in the gamelist. 
+
+> Tested on R36S with AmberELEC prerelease-20240616.
 
 ### Edited [ES-Theme-Tiled](https://github.com/manster-zz/amberelec-es-theme-tiled) ![icons8-zeit-48](https://github.com/user-attachments/assets/4058eb22-2c33-4ebb-a83a-eb58dbeabf20) for 4:3 640x480 (by me)
 
@@ -134,8 +145,6 @@
   </tr>
 </table>
 
-
-
 ### [Supreme](https://github.com/SzalikDesigns/amberelec-supreme)
 <table>
   <tr>
@@ -151,26 +160,6 @@
     <td><a href='https://github.com/user-attachments/assets/472aa490-0507-43e9-a4f7-47cf44c25d73'><img src="https://github.com/user-attachments/assets/472aa490-0507-43e9-a4f7-47cf44c25d73"  width="300" /></a></td>
   </tr>
 </table>
-
-***
-
-<table>
-  <tr>
-    <td><a href='https://github.com/manster-zz/R36S-LINKS/wiki/Random-Page#themes-that-do-not-work-correctly-see-images'>Themes that do not work correctly</a></td>
-  </tr>
-</table>
-
-***
-
-# Random EmulationStation Themes
-
-### [Custom Themes and french Emulationstation translation](https://github.com/chronoss09/Theme-retro-consoles) (by chronoss09)
-
-### [Alekfull-Solo for ArkOS](https://www.youtube.com/watch?v=dVBRjZcsfu0) (by AeolusUX)
-
-***
-
-> Themes below have been tested by me on a R36S with AmberELEC prerelease-20240616.
 
 ### [Nintendo 3DS](https://github.com/Malixx92/es-theme-3ds)
 <table>
@@ -233,6 +222,13 @@
   <tr>
     <td><a href='https://github.com/user-attachments/assets/08880665-1f8e-443a-9c4a-d7e5f2fe5a36'><img src="https://github.com/user-attachments/assets/08880665-1f8e-443a-9c4a-d7e5f2fe5a36"  width="300" /></a></td>
     <td><a href='https://github.com/user-attachments/assets/65e87bd7-4b04-4e30-91e8-14158022d02c'><img src="https://github.com/user-attachments/assets/65e87bd7-4b04-4e30-91e8-14158022d02c"  width="300" /></a></td>
+  </tr>
+</table>
+
+
+<table>
+  <tr>
+    <td><a href='https://github.com/manster-zz/R36S-LINKS/wiki/Random-Page#themes-that-do-not-work-correctly-see-images'>Themes that do not work correctly</a></td>
   </tr>
 </table>
 
