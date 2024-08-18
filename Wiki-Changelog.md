@@ -1,3 +1,6 @@
+#### 18.08.2024
+* added [ES-Theme-Tiled](https://github.com/manster-zz/amberelec-es-theme-tiled)
+
 #### 16.08.2024
 * added [Panel 4 (V5) AmberELEC sound + FN button fix](https://github.com/manster-zz/R36S-LINKS/tree/main/Panel%204%20(V5)%20AmberELEC%20sound%20%2B%20FN%20button%20fix) to the Troubleshooting page.
 
