@@ -17,7 +17,7 @@
 # Themes for AmberELEC
 > Themes with the clock symbol display the playtime in the gamelist. Tested on R36S with AmberELEC prerelease-20240616.
 
-### [ES-Theme-Tiled](https://github.com/manster-zz/amberelec-es-theme-tiled) ![icons8-zeit-48](https://github.com/user-attachments/assets/4058eb22-2c33-4ebb-a83a-eb58dbeabf20)
+### Edited [ES-Theme-Tiled](https://github.com/manster-zz/amberelec-es-theme-tiled) ![icons8-zeit-48](https://github.com/user-attachments/assets/4058eb22-2c33-4ebb-a83a-eb58dbeabf20) for 4:3 640x480 (by me)
 
 <table>
   <tr>
