@@ -232,6 +232,10 @@
 # Other
 [Buying on AliExpress Advice and Tips](https://github.com/manster-zz/R36S-LINKS/wiki/R36S-Buying-Guide#general-aliexpress-advice-and-tips)
  
+[X18S, 405M & RG505 Compatibility Sheet](https://docs.google.com/spreadsheets/d/1hPQXrhr0VgCCQBv_klgIVZ5_CowY8G3iQOUNS9bsnhM/edit?gid=580546752#gid=580546752)
+
+[Anbernic 505/405 Compatibility List](https://docs.google.com/spreadsheets/d/1HOCRKHuDFc5A9q3L69YhxMDCi16sNqLvixdA2nTJE2g/edit?gid=326258789#gid=326258789)
+
 ***
 
 If there are any errors or important links missing, please send me a message at [reddit](https://www.reddit.com/user/_manster_/).
