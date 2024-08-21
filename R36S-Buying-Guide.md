@@ -3,6 +3,10 @@ The cheapest prices are on AliExpress. Only downside there is the delivery time 
 
 # The R36S
 
+> [!WARNING]
+> **To avoid getting a [clone](https://github.com/manster-zz/R36S-LINKS/wiki/The-R36S#another-clone), dont buy from these sellers: FORYOUD Store, HIFUN GAME Store**
+
+
 ### Cheapest Listings:
 
 * [Best Current Handheld Deals](https://docs.google.com/spreadsheets/d/1-3yJqvvcqd1hzTdHzBrL-mhuw0i6Aw6vXLq51sEGnhA/edit?gid=0#gid=0) (affiliate links) 💰
