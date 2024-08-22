@@ -4,7 +4,7 @@ The cheapest prices are on AliExpress. Only downside there is the delivery time 
 # The R36S
 
 > [!WARNING]
-> **To avoid getting a [clone](https://github.com/manster-zz/R36S-LINKS/wiki/The-R36S#another-clone) with EmuELLEC firmware that does not support ArkOS or AmberELEC, dont buy from these sellers: FORYOUD Store, HIFUN GAME Store, TT Super Player Store**
+> **To avoid getting a [clone](https://github.com/manster-zz/R36S-LINKS/wiki/The-R36S#another-clone) with EmuELLEC firmware that does not support ArkOS or AmberELEC, I suggest to not buy from these sellers: FORYOUD Store, HIFUN GAME Store, TT Super Player Store (as of August 2024)**
 
 
 ### Cheapest Listings:
