@@ -329,12 +329,5 @@ Release date: 07 / 2024
   </tr>
 </table>
 
-&nbsp;<br/>&nbsp;<br/>&nbsp;<br/>&nbsp;
-
-<div align="center">
-<table>
-  <tr>
-    <td><sup><a href="#page-top">Back to top</a></sup></a></td>
-  </tr>
-</table>
-</div>
+|:arrow_left: Previous Page: [Home](https://github.com/manster-zz/R36S-LINKS/wiki)       |              ⬆️ <a href="#page-top">Back to top</a>              |:arrow_right: Next Page: [R36S Buying Guide](https://github.com/manster-zz/R36S-LINKS/wiki/R36S-Buying-Guide)
+|---------------------------|---------------------------|---------------------------|
