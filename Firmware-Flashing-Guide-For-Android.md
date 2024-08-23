@@ -132,7 +132,7 @@ Have fun playing!
 
 Replace the :page_facing_up:**`rk3326-r35s-linux.dtb`** file on the new card with the one you made a backup of in step 1.
 
-## Other problems
+### Other problems
 
 Refer to the [Help section](https://github.com/manster-zz/R36S-LINKS/wiki/Problems-and-Troubleshooting#black-screen) on the wiki.
 
