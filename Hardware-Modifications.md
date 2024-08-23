@@ -222,6 +222,6 @@ Download Template Here:
 
 &nbsp;<br/>&nbsp;<br/>&nbsp;<br/>&nbsp;
 
-|:arrow_left: Previous Page: [Advanced Guides ‐ Tutorials](https://github.com/manster-zz/R36S-LINKS/wiki/Advanced-Guides-%E2%80%90-Tutorials-%E2%80%90-How%E2%80%90To's)       |              ⬆️ <a href="#page-top">Back to top</a>              |:arrow_right: Next Page:[Problems and Troubleshooting](https://github.com/manster-zz/R36S-LINKS/wiki/Problems-and-Troubleshooting) 
+|:arrow_left: Previous Page: [Advanced Guides ‐ Tutorials](https://github.com/manster-zz/R36S-LINKS/wiki/Advanced-Guides-%E2%80%90-Tutorials-%E2%80%90-How%E2%80%90To's)       |              ⬆️ <a href="#page-top">Back to top</a>              |:arrow_right: Next Page: [Problems and Troubleshooting](https://github.com/manster-zz/R36S-LINKS/wiki/Problems-and-Troubleshooting) 
 |---------------------------|---------------------------|---------------------------|
 
