@@ -1,3 +1,5 @@
+<a name="page-top"></a>
+
 # Table of Contents
 - [SD Cards](#sd-cards)
 - [WiFi Dongles](#wifi-dongles)
@@ -342,3 +344,9 @@ The R36S has 2 microSD card slots. Users can choose between a 1 card and a 2 car
 > A comprehensive list and reddit thread of confirmed working [PortMaster](https://portmaster.games/games.html) games.
 
 ### [Portmaster Games Tested & Working on R36S ArkOS (v07042024)](https://www.reddit.com/r/R36S/comments/1e7j92p/portmaster_games_tested_working_on_r36s_arkos/)
+
+
+&nbsp;<br/>&nbsp;<br/>&nbsp;<br/>&nbsp;
+
+|:arrow_left: Previous Page: [Hotkeys](https://github.com/manster-zz/R36S-LINKS/wiki/Hotkeys)       |              ⬆️ <a href="#page-top">Back to top</a>              |:arrow_right: Next Page: [Themes, Bootlogos, Loading Screens](https://github.com/manster-zz/R36S-LINKS/wiki/Themes,-Bootlogos-and-Loading-Screens)
+|---------------------------|---------------------------|---------------------------|
