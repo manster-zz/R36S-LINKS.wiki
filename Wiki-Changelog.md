@@ -1,3 +1,9 @@
+<a name="page-top"></a>
+
+#### 23.08.2024
+* added page navigation to all sites
+
+
 #### 18.08.2024
 * added link to my edited [ES-Theme-Tiled](https://github.com/manster-zz/amberelec-es-theme-tiled) version
 * added link: [151 Pokémon boot screens for R36S 640x480](https://new.reddit.com/r/R36S/comments/1eval8b/151_pok%C3%A9mon_boot_screens_for_r36s_640x480_all/)
@@ -64,3 +70,7 @@
 * fixed/added ArkOS download links
 * minor additions/fixes to the [R36S Clone / Revision](https://github.com/manster-zz/R36S-LINKS/wiki/The-R36S#r36s-clone--revision) section
 
+&nbsp;<br/>&nbsp;<br/>&nbsp;<br/>&nbsp;
+
+|:arrow_left: Previous Page: [Glossary](https://github.com/manster-zz/R36S-LINKS/wiki/Glossary)       |              ⬆️ <a href="#page-top">Back to top</a>              |:arrow_right: Next Page: [Home](https://github.com/manster-zz/R36S-LINKS/wiki)
+|---------------------------|---------------------------|---------------------------|
