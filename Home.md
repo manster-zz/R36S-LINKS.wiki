@@ -1,3 +1,4 @@
+<a name="page-top"></a>
 <div align="center">
 
 # Welcome to the R36S Handheld Wiki!
@@ -201,3 +202,13 @@ If you have any suggestions or questions, please contact me [here](https://www.r
 
 
  -->
+
+&nbsp;<br/>&nbsp;<br/>&nbsp;<br/>&nbsp;
+
+<div align="center">
+<table>
+  <tr>
+    <td><sup><a href="#page-top">Back to top</a></sup></a></td>
+  </tr>
+</table>
+</div>
