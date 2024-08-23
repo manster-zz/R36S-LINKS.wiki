@@ -25,6 +25,6 @@
 
 &nbsp;<br/>&nbsp;<br/>&nbsp;<br/>&nbsp;
 
-|:arrow_left: Previous Page: [Custom Firmware ‐ Operating System](https://github.com/manster-zz/R36S-LINKS/wiki/Custom-Firmware-%E2%80%90-Operating-System-(OS))       |        ⬆️ <a href="#page-top">Back to top</a>        |:arrow_right: Next Page: [Compatibility Lists](https://github.com/manster-zz/R36S-LINKS/wiki/Compatibility-Lists)
+|:arrow_left: Previous Page: [Custom Firmware ‐ Operating System](https://github.com/manster-zz/R36S-LINKS/wiki/Custom-Firmware-%E2%80%90-Operating-System-(OS))|        ⬆️ <a href="#page-top">Back to top</a>        |:arrow_right: Next Page: [Compatibility Lists](https://github.com/manster-zz/R36S-LINKS/wiki/Compatibility-Lists)
 |---------------------------|---------------------------|---------------------------|
 
