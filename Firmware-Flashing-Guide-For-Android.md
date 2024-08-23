@@ -1,6 +1,4 @@
-# Firmware Flashing Guide For Android
 <a name="page-top"></a>
-![t](https://github.com/user-attachments/assets/bb61c157-face-4cd0-85dc-47ea3a387fa6)
 
 <sup>Tested on Huawei P30 Pro</sup>
 
