@@ -1,3 +1,5 @@
+<a name="page-top"></a>
+
 # Retro Handhelds Glossary
 
 ## A
@@ -305,3 +307,8 @@ A graphical user interface developed by Sony for the PlayStation series and othe
 
 **Zero Lag**  
 Refers to the ideal of having no input delay in a gaming setup, crucial for fast-paced games.
+
+&nbsp;<br/>&nbsp;<br/>&nbsp;<br/>&nbsp;
+
+|:arrow_left: Previous Page: [Credits & Thanks](https://github.com/manster-zz/R36S-LINKS/wiki/Credits-&-Thanks)       |              ⬆️ <a href="#page-top">Back to top</a>              |:arrow_right: Next Page: [Wiki Changelog](https://github.com/manster-zz/R36S-LINKS/wiki/Wiki-Changelog)
+|---------------------------|---------------------------|---------------------------|
