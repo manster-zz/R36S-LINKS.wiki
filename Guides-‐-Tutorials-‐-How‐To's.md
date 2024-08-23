@@ -122,5 +122,5 @@ alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
 
 &nbsp;<br/>&nbsp;<br/>&nbsp;<br/>&nbsp;
 
-|:arrow_left: Previous Page: [R36S Buying Guide](https://github.com/manster-zz/R36S-LINKS/wiki/R36S-Buying-Guide)       |              ⬆️ <a href="#page-top">Back to top</a>              |:arrow_right: Next Page: [Custom Firmware ‐ Operating System](https://github.com/manster-zz/R36S-LINKS/wiki/Custom-Firmware-%E2%80%90-Operating-System-(OS))
+|:arrow_left: Previous Page: [R36S Buying Guide](https://github.com/manster-zz/R36S-LINKS/wiki/R36S-Buying-Guide)       |⬆️ <a href="#page-top">Back to top</a>|:arrow_right: Next Page: [Custom Firmware ‐ Operating System](https://github.com/manster-zz/R36S-LINKS/wiki/Custom-Firmware-%E2%80%90-Operating-System-(OS))
 |---------------------------|---------------------------|---------------------------|
