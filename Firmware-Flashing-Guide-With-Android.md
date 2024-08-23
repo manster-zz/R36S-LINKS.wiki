@@ -126,6 +126,7 @@ Have fun playing!
 
 &nbsp;<br/>&nbsp;<br/>&nbsp;<br/>&nbsp;
 
+![t](https://github.com/user-attachments/assets/bb61c157-face-4cd0-85dc-47ea3a387fa6)
 
 ## Troubleshooting
 
@@ -136,6 +137,8 @@ Replace the :page_facing_up:**`rk3326-r35s-linux.dtb`** file on the new card wit
 ## Other problems
 
 Refer to the [Help section](https://github.com/manster-zz/R36S-LINKS/wiki/Problems-and-Troubleshooting#black-screen) on the wiki.
+
+![t](https://github.com/user-attachments/assets/bb61c157-face-4cd0-85dc-47ea3a387fa6)
 
 &nbsp;<br/>&nbsp;<br/>&nbsp;<br/>&nbsp;
 
