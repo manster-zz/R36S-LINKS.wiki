@@ -10,7 +10,6 @@ The cheapest prices are on AliExpress. Only downside there is the delivery time 
 
 ### Cheapest Listings:
 
-* [Best Current Handheld Deals](https://docs.google.com/spreadsheets/d/1-3yJqvvcqd1hzTdHzBrL-mhuw0i6Aw6vXLq51sEGnhA/edit?gid=0#gid=0) (affiliate links) 💰
 * [CrownPuff's list of deals: No affiliate kickbacks](https://docs.google.com/spreadsheets/d/1x_PmVHiQNHyw5t05peEDG1DcCKDCvH_UPd3p7yCw4xg/edit?gid=0#gid=0) 💰
 * Prices are usually between 35-45€. During sale they can drop to 25-35€.
 <img width="251" alt="5aa6cjf0ey3d1" src="https://github.com/user-attachments/assets/130affa0-525a-4fd1-82b2-90176e8f83c9">
