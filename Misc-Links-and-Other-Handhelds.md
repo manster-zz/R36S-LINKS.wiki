@@ -1,8 +1,7 @@
+<a name="page-top"></a>
+
 # Essential Links for Retro Handheld Gaming Enthusiasts 
-
 ***
-
-
 # Table of Contents
 
 - [Big Communities <img src="https://github.com/user-attachments/assets/19b5fd7e-e20f-4eb3-8ed3-d9ca61ecc3e8"  width="30"/>](#big-communities-)
@@ -243,3 +242,9 @@ If there are any errors or important links missing, please send me a message at 
 ***
 
 <sub>Icons from [Icons8](https://icons8.com/)</sub>
+
+
+&nbsp;<br/>&nbsp;<br/>&nbsp;<br/>&nbsp;
+
+|:arrow_left: Previous Page: [Problems and Troubleshooting](https://github.com/manster-zz/R36S-LINKS/wiki/Problems-and-Troubleshooting)       |              ⬆️ <a href="#page-top">Back to top</a>              |:arrow_right: Next Page: [Credits & Thanks](https://github.com/manster-zz/R36S-LINKS/wiki/Credits-&-Thanks)
+|---------------------------|---------------------------|---------------------------|
