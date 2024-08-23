@@ -3,6 +3,7 @@
 #### 23.08.2024
 * added page navigation to all sites
 * removed "Best Current Handheld Deals" spreadsheet link because of [vote manipulation on reddit](https://medium.com/@CrownPuff/tragedy-of-the-commons-reddit-vote-manipulation-and-affiliate-marketing-6f9b01fea7eb)
+* added [Firmware Flashing Guide For Android](https://github.com/manster-zz/R36S-LINKS/wiki/Firmware-Flashing-Guide-For-Android)
 
 
 #### 18.08.2024
