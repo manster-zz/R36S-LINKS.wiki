@@ -1,3 +1,4 @@
+<a name="page-top"></a>
 # Table of Contents
 - [General Guides](#general-guides)
 - [RetroArch Guides](#retroarch-guides)
@@ -88,3 +89,8 @@ Thanks to No-Anywhere-8127 for this tip!
 * [Game Streaming/Moonlight](https://retrogamecorps.com/2021/09/23/guide-moonlight-on-retro-handhelds/)
 
 * [rclone cloud backup](https://amberelec.org/guides/getting-to-know-amberelec#cloud-backup)
+
+&nbsp;<br/>&nbsp;<br/>&nbsp;<br/>&nbsp;
+
+|:arrow_left: Previous Page: [Themes, Bootlogos, Loading Screens](https://github.com/manster-zz/R36S-LINKS/wiki/Themes,-Bootlogos-and-Loading-Screens)       |              ⬆️ <a href="#page-top">Back to top</a>              |:arrow_right: Next Page: [Hardware Modifications](https://github.com/manster-zz/R36S-LINKS/wiki/Hardware-Modifications)
+|---------------------------|---------------------------|---------------------------|
