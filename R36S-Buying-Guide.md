@@ -1,3 +1,4 @@
+<a name="page-top"></a>
 # Where to buy
 The cheapest prices are on AliExpress. Only downside there is the delivery time (up to 2 weeks).
 
@@ -285,6 +286,21 @@ I tested a few different cases. Here are the results:
 
 <sup>1</sup> as of August 12, 2024 (USA and Germany prices)
 
-
-
 More details at the [Storage Cases ‐ Bags](https://github.com/manster-zz/R36S-LINKS/wiki/Storage-Cases-%E2%80%90-Bags) page.
+
+&nbsp;<br/>&nbsp;<br/>&nbsp;<br/>&nbsp;
+<div align="center">
+
+|:arrow_left: Previous Page: <a href='https://github.com/manster-zz/R36S-LINKS/wiki/The-R36S'>The R36S</a>                |                          :arrow_up: <a href="#page-top">Back to top</a>|:arrow_right: Next Page: [R36S Buying Guide](https://github.com/manster-zz/R36S-LINKS/wiki/R36S-Buying-Guide)
+|---------------------------|---------------------------|---------------------------|
+
+</div>
+&nbsp;<br/>&nbsp;<br/>&nbsp;<br/>&nbsp;
+
+
+&nbsp;<br/>&nbsp;<br/>&nbsp;<br/>&nbsp;
+
+|:arrow_left: Previous Page: <a href='https://github.com/manster-zz/R36S-LINKS/wiki/The-R36S'>The R36S</a>                      |                                           :arrow_up: <a href="#page-top">Back to top</a>                                                 | :arrow_right: Next Page: [R36S Buying Guide](https://github.com/manster-zz/R36S-LINKS/wiki/R36S-Buying-Guide)
+|---------------------------|---------------------------|---------------------------|
+
+&nbsp;<br/>&nbsp;<br/>&nbsp;<br/>&nbsp;
