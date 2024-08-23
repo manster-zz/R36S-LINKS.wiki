@@ -2,6 +2,7 @@
 
 #### 23.08.2024
 * added page navigation to all sites
+* removed "Best Current Handheld Deals" spreadsheet link because of [vote manipulation on reddit](https://medium.com/@CrownPuff/tragedy-of-the-commons-reddit-vote-manipulation-and-affiliate-marketing-6f9b01fea7eb)
 
 
 #### 18.08.2024
