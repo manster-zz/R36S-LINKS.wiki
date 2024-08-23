@@ -7,7 +7,7 @@
 - [Read the FAQ on the r/R36S subreddit](#read-the-faq-on-the-rr36s-subreddit)
 - [Written Guides - Tutorials - How-To's](#-written-guides---tutorials---how-tos)
 - [Video Guides - Tutorials - How-To's](#-video-guides---tutorials---how-tos)
-- [Firmware Flashing Guide With Android](#firmware-flashing-guide-with-android)
+- [Firmware Flashing Guide For Android](#firmware-flashing-guide-for-android)
 
 ![t](https://github.com/user-attachments/assets/bb61c157-face-4cd0-85dc-47ea3a387fa6)
 
@@ -120,9 +120,9 @@ alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
 
 ![t](https://github.com/user-attachments/assets/bb61c157-face-4cd0-85dc-47ea3a387fa6)
 
-# Firmware Flashing Guide With Android
+# Firmware Flashing Guide For Android
 
-[Firmware Flashing Guide With Android @ R36S Wiki](https://github.com/manster-zz/R36S-LINKS/wiki/Firmware-Flashing-Guide-With-Android)
+[Firmware Flashing Guide For Android @ R36S Wiki](https://github.com/manster-zz/R36S-LINKS/wiki/Firmware-Flashing-Guide-For-Android)
 
 &nbsp;<br/>&nbsp;<br/>&nbsp;<br/>&nbsp;
 
