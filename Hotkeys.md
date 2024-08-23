@@ -1,3 +1,5 @@
+<a name="page-top"></a>
+
 # 🎮 Hotkeys
 
 ***
@@ -21,4 +23,8 @@
 
 ### [Getting to Know AmberELEC - Controls and Hot Keys](https://amberelec.org/guides/getting-to-know-amberelec#controls-and-hot-keys)
 
+&nbsp;<br/>&nbsp;<br/>&nbsp;<br/>&nbsp;
+
+|:arrow_left: Previous Page: [Custom Firmware ‐ Operating System](https://github.com/manster-zz/R36S-LINKS/wiki/Custom-Firmware-%E2%80%90-Operating-System-(OS))       |              ⬆️ <a href="#page-top">Back to top</a>              |:arrow_right: Next Page: [Compatibility Lists](https://github.com/manster-zz/R36S-LINKS/wiki/Compatibility-Lists)
+|---------------------------|---------------------------|---------------------------|
 
