@@ -290,5 +290,5 @@ More details at the [Storage Cases ‐ Bags](https://github.com/manster-zz/R36S-
 
 &nbsp;<br/>&nbsp;<br/>&nbsp;<br/>&nbsp;
 
-|:arrow_left: Previous Page: <a href='https://github.com/manster-zz/R36S-LINKS/wiki/The-R36S'>The R36S</a>       |              ⬆️ <a href="#page-top">Back to top</a>              |:arrow_right: Next Page: [R36S Buying Guide](https://github.com/manster-zz/R36S-LINKS/wiki/R36S-Buying-Guide)
+|:arrow_left: Previous Page: <a href='https://github.com/manster-zz/R36S-LINKS/wiki/The-R36S'>The R36S</a>       |              ⬆️ <a href="#page-top">Back to top</a>              |:arrow_right: Next Page: [Guides ‐ Tutorials ‐ How‐To's](https://github.com/manster-zz/R36S-LINKS/wiki/Guides-%E2%80%90-Tutorials-%E2%80%90-How%E2%80%90To's)
 |---------------------------|---------------------------|---------------------------|
