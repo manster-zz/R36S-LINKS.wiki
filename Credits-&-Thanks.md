@@ -1,3 +1,5 @@
+<a name="page-top"></a>
+
 #  In this section I would like to say thanks to all contributors, teams, developers, projects and communities! Please pardon me if I have not acknowledged any individuals, teams, or projects involved.
 
 ## CFW
@@ -173,7 +175,10 @@ Aliexpress reviewers and Ebay sellers where I found some of the images used in t
 <img src="https://github.com/user-attachments/assets/bcd80b76-73eb-45b2-9664-d5e49d00e88f"  width="300"/>
 <img src="https://github.com/user-attachments/assets/a8176237-0214-4f05-bb81-eb496e495f34"  width="300"/>
 
+&nbsp;<br/>&nbsp;<br/>&nbsp;<br/>&nbsp;
 
+|:arrow_left: Previous Page: [Misc Links and Other Handhelds](https://github.com/manster-zz/R36S-LINKS/wiki/Misc-Links-and-Other-Handhelds)       |              ⬆️ <a href="#page-top">Back to top</a>              |:arrow_right: Next Page: [Glossary](https://github.com/manster-zz/R36S-LINKS/wiki/Glossary)
+|---------------------------|---------------------------|---------------------------|
 
 
 
