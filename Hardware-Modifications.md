@@ -1,3 +1,4 @@
+<a name="page-top"></a>
 # Table of Contents
 - [Shoulder Buttons / Noise Reduction](#shoulder-buttons--noise-reduction)
 - [D-pad and Buttons Fix / Improvement](#d-pad-and-buttons-fix--improvement)
@@ -219,5 +220,8 @@ Download Template Here:
 ### [Safety Cord](https://www.reddit.com/r/R36S/comments/1eojnqh/safety_cord/)
 <a href='https://github.com/user-attachments/assets/adca367b-be9b-46b6-b244-678373f7b328'><img src="https://github.com/user-attachments/assets/adca367b-be9b-46b6-b244-678373f7b328"  width="300"/></a>
 
+&nbsp;<br/>&nbsp;<br/>&nbsp;<br/>&nbsp;
 
+|:arrow_left: Previous Page: [Advanced Guides ‐ Tutorials](https://github.com/manster-zz/R36S-LINKS/wiki/Advanced-Guides-%E2%80%90-Tutorials-%E2%80%90-How%E2%80%90To's)       |              ⬆️ <a href="#page-top">Back to top</a>              |:arrow_right: Next Page:[Problems and Troubleshooting](https://github.com/manster-zz/R36S-LINKS/wiki/Problems-and-Troubleshooting) 
+|---------------------------|---------------------------|---------------------------|
 
