@@ -205,10 +205,5 @@ If you have any suggestions or questions, please contact me [here](https://www.r
 
 &nbsp;<br/>&nbsp;<br/>&nbsp;<br/>&nbsp;
 
-<div align="center">
-<table>
-  <tr>
-    <td><sup><a href="#page-top">Back to top</a></sup></a></td>
-  </tr>
-</table>
-</div>
+|                                            |              ⬆️ <a href="#page-top">Back to top</a>              |:arrow_right: Next Page: [The R36S](https://github.com/manster-zz/R36S-LINKS/wiki/The-R36S)
+|---------------------------|---------------------------|---------------------------|
