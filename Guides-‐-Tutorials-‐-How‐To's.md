@@ -7,8 +7,9 @@
 - [Read the FAQ on the r/R36S subreddit](#read-the-faq-on-the-rr36s-subreddit)
 - [Written Guides - Tutorials - How-To's](#-written-guides---tutorials---how-tos)
 - [Video Guides - Tutorials - How-To's](#-video-guides---tutorials---how-tos)
+- [Firmware Flashing Guide With Android](#firmware-flashing-guide-with-android)
 
-***
+![t](https://github.com/user-attachments/assets/bb61c157-face-4cd0-85dc-47ea3a387fa6)
 
 # Backup your stock SD card
 
@@ -19,14 +20,14 @@ The :page_facing_up:**`rk3326-r35s-linux.dtb`** from the :file_folder:BOOT parti
 > [!IMPORTANT]
 > There are at least 5 different screen / display panel versions for the R36S that often cause problems ([black screen issue](https://github.com/manster-zz/R36S-LINKS/wiki/Problems-and-Troubleshooting#black-screen)) within the firmware flashing/install process.
 
-***
+![t](https://github.com/user-attachments/assets/bb61c157-face-4cd0-85dc-47ea3a387fa6)
 
 # Change the stock SD card
 
 >[!CAUTION]
 > ⚠️ The stock microSD cards cause a lot of problems and can get corrupted/defect any time. Change them as soon as possible. Please refer to the [SD Card](https://github.com/manster-zz/R36S-LINKS/wiki/Compatibility-Lists#sd-cards) section and [Compatibility List](https://github.com/manster-zz/R36S-LINKS/wiki/Compatibility-Lists#r3xs-tf2-microsd-card-and-wifi-dongle-compatibility-list).
 
-***
+![t](https://github.com/user-attachments/assets/bb61c157-face-4cd0-85dc-47ea3a387fa6)
 
 # Read the FAQ on the r/R36S subreddit
 
@@ -34,11 +35,9 @@ The :page_facing_up:**`rk3326-r35s-linux.dtb`** from the :file_folder:BOOT parti
 
 ### [r/R36S](https://www.reddit.com/r/R36S/)
 
-***
+![t](https://github.com/user-attachments/assets/bb61c157-face-4cd0-85dc-47ea3a387fa6)
 
 # Written Guides - Tutorials - How-To's
-
-***
 
 >[!CAUTION]
 > ⚠️ Most of these guides are not up to date and do not include the steps to avoid/fix the [Black Screen](https://github.com/manster-zz/R36S-LINKS/wiki/Problems-and-Troubleshooting#black-screen) issue with the [different Display Panels](https://github.com/manster-zz/R36S-LINKS/wiki/The-R36S#different-display-panels--screen-versions).
@@ -46,7 +45,7 @@ The :page_facing_up:**`rk3326-r35s-linux.dtb`** from the :file_folder:BOOT parti
 >[!IMPORTANT]
 > Only follow these guides after backing up your files and changing the [SD Card](https://github.com/manster-zz/R36S-LINKS/wiki/Compatibility-Lists#sd-cards).
 
-***
+![t](https://github.com/user-attachments/assets/bb61c157-face-4cd0-85dc-47ea3a387fa6)
 
 <details>
 <summary>➡️ CLICK HERE TO SHOW THE GUIDES ⬅️</summary>
@@ -78,18 +77,17 @@ The :page_facing_up:**`rk3326-r35s-linux.dtb`** from the :file_folder:BOOT parti
 ### [[FRENCH] R36S guide/wiki](https://doc.ubuntu-fr.org/r36s) (by Daebis)
 </details>
 
-***
+![t](https://github.com/user-attachments/assets/bb61c157-face-4cd0-85dc-47ea3a387fa6)
 
 # Video Guides - Tutorials - How-To's
 
-***
 >[!CAUTION]
 > ⚠️ Most of these guides are not up to date and do not include the steps to avoid/fix the [Black Screen](https://github.com/manster-zz/R36S-LINKS/wiki/Problems-and-Troubleshooting#black-screen) issue with the [different Display Panels](https://github.com/manster-zz/R36S-LINKS/wiki/The-R36S#different-display-panels--screen-versions).
 
 >[!IMPORTANT]
 > Only follow these guides after backing up your files and changing the [SD Card](https://github.com/manster-zz/R36S-LINKS/wiki/Compatibility-Lists#sd-cards).
 
-***
+![t](https://github.com/user-attachments/assets/bb61c157-face-4cd0-85dc-47ea3a387fa6)
 
 <details>
 <summary>➡️ CLICK HERE TO SHOW THE GUIDES ⬅️</summary>
@@ -119,6 +117,12 @@ alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
 " target="_blank"><img src="http://img.youtube.com/vi/Pm6OWx2awyM/0.jpg" 
 alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
 </details>
+
+![t](https://github.com/user-attachments/assets/bb61c157-face-4cd0-85dc-47ea3a387fa6)
+
+# Firmware Flashing Guide With Android
+
+[Firmware Flashing Guide With Android @ R36S Wiki](https://github.com/manster-zz/R36S-LINKS/wiki/Firmware-Flashing-Guide-With-Android)
 
 &nbsp;<br/>&nbsp;<br/>&nbsp;<br/>&nbsp;
 
