@@ -1,3 +1,4 @@
+<a name="page-top"></a>
 # Table of Contents
 - [Emulationstation Theme Gallery](#emulationstation-theme-gallery)
 - [Themes for AmberELEC](#themes-for-amberelec)
@@ -297,3 +298,8 @@
 ### [How to change and customize the theme](https://www.youtube.com/watch?v=YadeY6Xh3sw) ![](https://img.shields.io/badge/YouTube-FF0000?style=flat&logo=youtube&logoColor=white)
 
 ### [ArkOS - How to replace loading image and bootscreen](https://www.youtube.com/watch?v=si2GRM8AcnE) ![](https://img.shields.io/badge/YouTube-FF0000?style=flat&logo=youtube&logoColor=white)
+
+&nbsp;<br/>&nbsp;<br/>&nbsp;<br/>&nbsp;
+
+|:arrow_left: Previous Page: [Compatibility Lists](https://github.com/manster-zz/R36S-LINKS/wiki/Compatibility-Lists)       |              ⬆️ <a href="#page-top">Back to top</a>              |:arrow_right: Next Page: [Advanced Guides ‐ Tutorials](https://github.com/manster-zz/R36S-LINKS/wiki/Advanced-Guides-%E2%80%90-Tutorials-%E2%80%90-How%E2%80%90To's)
+|---------------------------|---------------------------|---------------------------|
