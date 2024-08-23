@@ -1,3 +1,4 @@
+<a name="page-top"></a>
 # Table of Contents
 - [Stock SD Cards]()
 - [Black Screen](#black-screen)
@@ -251,3 +252,8 @@ Don't forget to [save the RetroArch configuration file](https://www.youtube.com/
 
 >[!CAUTION]
 > ⚠️ The stock microSD cards cause a lot of problems and can get corrupted/defect any time. Change them as soon as possible. Please refer to the [SD Card](https://github.com/manster-zz/R36S-LINKS/wiki/Compatibility-Lists#sd-cards) section and [Compatibility List](https://github.com/manster-zz/R36S-LINKS/wiki/Compatibility-Lists#r3xs-tf2-microsd-card-and-wifi-dongle-compatibility-list).
+
+&nbsp;<br/>&nbsp;<br/>&nbsp;<br/>&nbsp;
+
+|:arrow_left: Previous Page: [Hardware Modifications](https://github.com/manster-zz/R36S-LINKS/wiki/Hardware-Modifications)       |              ⬆️ <a href="#page-top">Back to top</a>              |:arrow_right: Next Page: [Black Screen Fix](https://github.com/manster-zz/R36S-LINKS/wiki/Problems-and-Troubleshooting#black-screen)
+|---------------------------|---------------------------|---------------------------|
