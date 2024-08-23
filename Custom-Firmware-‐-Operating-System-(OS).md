@@ -1,3 +1,4 @@
+<a name="page-top"></a>
 # Table of Contents
 - [ArkOS Community Maintained Image](#arkos-community-maintained-image)
 - [AmberELEC](#amberelec)
@@ -149,3 +150,7 @@ XFCE, LXDE and LXQT Desktop Environment on the R36S
 ### How-To
 #### https://www.reddit.com/r/R36S/comments/1cz27iq/gentoo_for_r36s_status_update/
 
+&nbsp;<br/>&nbsp;<br/>&nbsp;<br/>&nbsp;
+
+|:arrow_left: Previous Page: [Guides ‐ Tutorials ‐ How‐To's](https://github.com/manster-zz/R36S-LINKS/wiki/Guides-%E2%80%90-Tutorials-%E2%80%90-How%E2%80%90To's)       |              ⬆️ <a href="#page-top">Back to top</a>              |:arrow_right: Next Page: [Hotkeys](https://github.com/manster-zz/R36S-LINKS/wiki/Hotkeys)
+|---------------------------|---------------------------|---------------------------|
