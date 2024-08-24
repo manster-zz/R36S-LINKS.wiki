@@ -1,5 +1,9 @@
 <a name="page-top"></a>
 
+#### 24.08.2024
+* added [Minecraft Classic clone (Classicube)](https://www.youtube.com/watch?v=0ctSh02cp4k) video to the Compatibility page
+* testing new horizontal line to divide sections on a few pages
+
 #### 23.08.2024
 * added page navigation to all sites
 * removed "Best Current Handheld Deals" spreadsheet link because of [vote manipulation on reddit](https://medium.com/@CrownPuff/tragedy-of-the-commons-reddit-vote-manipulation-and-affiliate-marketing-6f9b01fea7eb)
