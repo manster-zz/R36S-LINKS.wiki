@@ -1,7 +1,8 @@
 <a name="page-top"></a>
 # Table of Contents
-- [Stock SD Cards]()
+- [Stock SD Cards](#stock-sd-cards)
 - [Black Screen](#black-screen)
+- [No rk3326-r35s-linux.dtb on SD card](#no-rk3326-r35s-linuxdtb-on-sd-card)
 - [Stuck On The Bootlogo](#stuck-on-the-bootlogo)
 - [Stuck During Loading Emulationstation](#stuck-during-loading-emulationstation)
 - [White Lines](#white-lines)
@@ -14,7 +15,7 @@
 - [Games Not Saving](#games-not-saving)
 - [Emulator Settings Keep Resetting](#emulator-settings-keep-resetting)
 
-***
+![t](https://github.com/user-attachments/assets/bb61c157-face-4cd0-85dc-47ea3a387fa6)
 
 # Stock SD Cards
 >[!CAUTION]
@@ -44,7 +45,7 @@ Use quality/branded microSD cards. Please refer to the [SD Card](https://github.
 >[!NOTE]
 > Not every card will work in the TF2 slot.
 
-***
+![t](https://github.com/user-attachments/assets/bb61c157-face-4cd0-85dc-47ea3a387fa6)
 
 # Black Screen
 <table>
@@ -57,13 +58,13 @@ Use quality/branded microSD cards. Please refer to the [SD Card](https://github.
 ## Cause
 Wrong "device tree blob" files (.dtb) in the BOOT partition. There are at least 5 different screen versions for the R36S.
 
-## Solution
+## Solution (ArkOS)
 You need to use the correct .dtb file. After flashing [ArkOS Community Maintained Image](https://github.com/manster-zz/R36S-LINKS/wiki/Custom-Firmware-%E2%80%90-Operating-System-(OS)#arkos-community-maintained-image) to the SD card and before booting up your device, replace the :page_facing_up:**`rk3326-r35s-linux.dtb`** file in the :file_folder:`BOOT` partition with the one from your original/stock SD card (see [Backup](https://github.com/manster-zz/R36S-LINKS/wiki/Guides-%E2%80%90-Tutorials-%E2%80%90-How%E2%80%90To's#backup-your-stock-sd-card)).
 
 In case you didn't backup you original :page_facing_up:**`rk3326-r35s-linux.dtb`** file, here's a link to all the different versions : [R36S-Device Tree Blob](https://github.com/AeolusUX/R36S-DTB)
 
-#### AmberELEC
-Rename your original :page_facing_up:**`rk3326-r35s-linux.dtb`** to :page_facing_up:**`rk3326-rg351mp-linux.dtb`** and replace this file on the :file_folder:`AMBRELC` partition. If you have no sound, use the .dtb file from here: [AmberELEC compatible dtb for R36s with screen type 4 (v5)](https://github.com/tech4bot/r35s/tree/main/new_displays) or use this to fix the sound + the FN button: [Panel 4 (V5) AmberELEC sound + FN button fix](https://github.com/manster-zz/R36S-LINKS/tree/main/Panel%204%20(V5)%20AmberELEC%20sound%20%2B%20FN%20button%20fix)
+## Solution (AmberELEC)
+Rename your original :page_facing_up:**`rk3326-r35s-linux.dtb`** to :page_facing_up:**`rk3326-rg351mp-linux.dtb`** and replace this file on the :file_folder:`AMBRELC` partition. If you have no sound, use the .dtb files from this link:[new DTB files for AmberELEC)](https://github.com/tech4bot/r35s/tree/main/new_displays) or use this to fix the sound + the FN button: [Panel 4 (V5) AmberELEC sound + FN button fix](https://github.com/manster-zz/R36S-LINKS/tree/main/Panel%204%20(V5)%20AmberELEC%20sound%20%2B%20FN%20button%20fix)
 
 ## Further Troubleshooting
 * Try the Panel 4 (V5) version of [ArkOS Community Maintained Image](https://github.com/manster-zz/R36S-LINKS/wiki/Custom-Firmware-%E2%80%90-Operating-System-(OS)#arkos-community-maintained-image)
@@ -74,7 +75,14 @@ Rename your original :page_facing_up:**`rk3326-r35s-linux.dtb`** to :page_facing
 * Use a different tool for flashing (Rufus, Win32DiskImager, ApplePi-Baker). balenaEtcher is not recommended
 * Flash the firmware image on a different PC
 
-***
+![t](https://github.com/user-attachments/assets/bb61c157-face-4cd0-85dc-47ea3a387fa6)
+
+# No rk3326-r35s-linux.dtb on SD card
+<a href='https://github.com/user-attachments/assets/5c1a6a01-68eb-4ee4-bc40-c309a79d56be'><img src="https://github.com/user-attachments/assets/5c1a6a01-68eb-4ee4-bc40-c309a79d56be"  width="300"/></a>
+
+If your stock SD card dtb file is :page_facing_up:**`rk3326-evb-lp3-v12-linux.dtb`**, you got the [EmuELEC clone](https://github.com/manster-zz/R36S-LINKS/wiki/The-R36S#emuelec-clone) that is not compatible with ArkOS/AmberELEC.
+
+![t](https://github.com/user-attachments/assets/bb61c157-face-4cd0-85dc-47ea3a387fa6)
 
 # Stuck On The Bootlogo
 <table>
@@ -90,7 +98,7 @@ SD card problem. That's the bootlogo from the stock SD cards with an outdated fi
 ## Solution
 Change the [SD Card](https://github.com/manster-zz/R36S-LINKS/wiki/Compatibility-Lists#sd-cards).
 
-***
+![t](https://github.com/user-attachments/assets/bb61c157-face-4cd0-85dc-47ea3a387fa6)
 
 # Stuck During Loading Emulationstation
 <table>
@@ -106,7 +114,7 @@ SD card problem (corrupted roms/bios or other files)
 ## Solution
 Change the [SD Card](https://github.com/manster-zz/R36S-LINKS/wiki/Compatibility-Lists#sd-cards) or re-flash your good card.
 
-***
+![t](https://github.com/user-attachments/assets/bb61c157-face-4cd0-85dc-47ea3a387fa6)
 
 # White Lines
 <table>
@@ -124,7 +132,7 @@ Battery is empty. It says something like "Voltage level" if you look closely.
 ## Solution
 Charge the device with a 5V 1.5A-2A adapter and a USB-A to USB-C cable. Charging via Computer/Laptop USB ports also works fine.
 
-***
+![t](https://github.com/user-attachments/assets/bb61c157-face-4cd0-85dc-47ea3a387fa6)
 
 # Small Blinking Line / Blinking Cursor
 <table>
@@ -144,10 +152,9 @@ Wrong card setting in the menu
 ## Solution
 Re-flash the TF1 OS [SD Card](https://github.com/manster-zz/R36S-LINKS/wiki/Compatibility-Lists#sd-cards), or change the rom card slot via a script. Read the comments in [this thread](https://www.reddit.com/r/R36S/comments/1bz2l05/blinking_cursor_top_left_after_flashing_new_sd/) for a possible solution.
 
-***
+![t](https://github.com/user-attachments/assets/bb61c157-face-4cd0-85dc-47ea3a387fa6)
 
 # Themes Keep Disappearing
-
 <table>
   <tr>
     <td><a href='https://www.reddit.com/r/R36S/comments/1cpff43/theme_is_gone_from_r36s/'><img src="https://github.com/user-attachments/assets/4c819b8f-6636-47e9-890f-de92efcd0d15"  width="300" /></a></td>
@@ -161,9 +168,7 @@ SD card problem - SD card is slowly corrupting/dying
 ## Solution
 Change the [SD Card](https://github.com/manster-zz/R36S-LINKS/wiki/Compatibility-Lists#sd-cards)
 
-
-
-***
+![t](https://github.com/user-attachments/assets/bb61c157-face-4cd0-85dc-47ea3a387fa6)
 
 # Stuck on Boot
 <a href='https://www.reddit.com/r/SBCGaming/comments/17a6bws/rk3326_handheld_troubleshoot/'><img src="https://github.com/user-attachments/assets/9a31b394-cca8-4d66-9ed3-6d2c929f5e24"  width="300" /></a>
@@ -174,7 +179,7 @@ Another SD card problem
 ## Solution
 Change the [SD Card](https://github.com/manster-zz/R36S-LINKS/wiki/Compatibility-Lists#sd-cards)
 
-***
+![t](https://github.com/user-attachments/assets/bb61c157-face-4cd0-85dc-47ea3a387fa6)
 
 # Stuck in RetroArch
 <table>
@@ -204,7 +209,7 @@ Reboot the device and hold B to enter "Boot and Recovery Tools" (BaRT) and choos
   </tr>
 </table>
 
-***
+![t](https://github.com/user-attachments/assets/bb61c157-face-4cd0-85dc-47ea3a387fa6)
 
 # No Gamepads Detected
 <a href='https://www.reddit.com/r/R36S/comments/1cmg10p/no_gamepads_detected/'><img src="https://github.com/user-attachments/assets/a729ebfa-4e15-40e0-a822-55b7bbe93783"  width="300"/></a>
@@ -217,7 +222,7 @@ Or a SD card problem
 ## Solution
 Use the correct .dtb files or change the [SD Card](https://github.com/manster-zz/R36S-LINKS/wiki/Compatibility-Lists#sd-cards)
 
-***
+![t](https://github.com/user-attachments/assets/bb61c157-face-4cd0-85dc-47ea3a387fa6)
 
 # Joystick Problems - Stick Drift
 
@@ -235,20 +240,19 @@ Read [this thread](https://www.reddit.com/r/SBCGaming/comments/18dbyxe/r36s_left
 
 <a href='https://github.com/user-attachments/assets/8b9727dc-568b-4807-aaf7-ff2a8a7d986d'><img src="https://github.com/user-attachments/assets/8b9727dc-568b-4807-aaf7-ff2a8a7d986d"  width="300"/></a>
 
-***
+![t](https://github.com/user-attachments/assets/bb61c157-face-4cd0-85dc-47ea3a387fa6)
 
 # Games Not Saving
 Bad rom dumps can cause this (stock sd cards).
 
 Can also be a user error like not shutting down the device correctly which causes problems with the auto-save feature.
 
-***
+![t](https://github.com/user-attachments/assets/bb61c157-face-4cd0-85dc-47ea3a387fa6)
 
 # Emulator Settings Keep Resetting
-
 Don't forget to [save the RetroArch configuration file](https://www.youtube.com/watch?v=NJRAL4DBs9U) after changing things or use [overrides](https://docs.libretro.com/guides/overrides/).
 
-***
+![t](https://github.com/user-attachments/assets/bb61c157-face-4cd0-85dc-47ea3a387fa6)
 
 >[!CAUTION]
 > ⚠️ The stock microSD cards cause a lot of problems and can get corrupted/defect any time. Change them as soon as possible. Please refer to the [SD Card](https://github.com/manster-zz/R36S-LINKS/wiki/Compatibility-Lists#sd-cards) section and [Compatibility List](https://github.com/manster-zz/R36S-LINKS/wiki/Compatibility-Lists#r3xs-tf2-microsd-card-and-wifi-dongle-compatibility-list).
