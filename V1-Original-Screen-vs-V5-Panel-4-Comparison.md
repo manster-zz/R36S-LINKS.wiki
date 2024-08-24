@@ -1,9 +1,12 @@
+<a name="page-top"></a>
 ## Conclusion
 * both displays are great
 * both are bright enough to play under direct sunlight
 * V1 is the better display in my opinion
 * contrast and saturation differ a lot between these two
 * leaving a device running with fast-forward enabled under direct sunlight at 32° for 20 minutes creates a "funky electronics smell"
+
+![t](https://github.com/user-attachments/assets/bb61c157-face-4cd0-85dc-47ea3a387fa6)
 
 ## Under direct sunlight
 Transparent black (left) = V1 Original Screen
@@ -25,6 +28,8 @@ Transparent purple (right) = V5 Panel 4
 ![IMG_20240824_103333](https://github.com/user-attachments/assets/0d6272a1-d3a1-462c-9b59-77b2e6e31000)
 
 ![IMG_20240824_103340](https://github.com/user-attachments/assets/42cf9c0e-7f23-48e3-9b47-95ce5607c7b3)
+
+![t](https://github.com/user-attachments/assets/bb61c157-face-4cd0-85dc-47ea3a387fa6)
 
 ## At dusk / night
 Transparent black (left) = V1 Original Screen
@@ -65,3 +70,6 @@ Transparent purple (right) = V5 Panel 4
 
 ![IMG_20240824_204059](https://github.com/user-attachments/assets/a245952d-5299-4857-9c48-ffc62f621b2f)
 
+&nbsp;<br/>&nbsp;<br/>&nbsp;<br/>&nbsp;
+
+⬆️ <a href="#page-top">Back to top</a>
