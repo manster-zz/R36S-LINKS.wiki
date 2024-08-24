@@ -11,7 +11,7 @@
 - [Xorg](#xorg)
 - [Gentoo](#gentoo)
 
-***
+![t](https://github.com/user-attachments/assets/bb61c157-face-4cd0-85dc-47ea3a387fa6)
 
 | :memo:        | Refer to the [Guides](https://github.com/manster-zz/R36S-LINKS/wiki/Guides-%E2%80%90-Tutorials-%E2%80%90-How%E2%80%90To's) section or the provided links below for help with installing / flashing these firmwares.       |
 |---------------|:---------------------------------------------|
@@ -22,7 +22,7 @@
 >[!CAUTION]
 > ⚠️ The stock microSD cards cause a lot of problems and can get corrupted/defect any time. Change them as soon as possible. Please refer to the [SD Card](https://github.com/manster-zz/R36S-LINKS/wiki/Compatibility-Lists#sd-cards) section and [Compatibility List](https://github.com/manster-zz/R36S-LINKS/wiki/Compatibility-Lists#r3xs-tf2-microsd-card-and-wifi-dongle-compatibility-list).
 
-***
+![t](https://github.com/user-attachments/assets/bb61c157-face-4cd0-85dc-47ea3a387fa6)
 
 # ArkOS Community Maintained Image
 
@@ -39,7 +39,7 @@
 ### Changelogs (includes instructions for added features)
 #### https://raw.githubusercontent.com/AeolusUX/ArkOS-R3XS-Updater/main/R3XS-Changelogs
 
-***
+![t](https://github.com/user-attachments/assets/bb61c157-face-4cd0-85dc-47ea3a387fa6)
 
 # AmberELEC
 
@@ -52,7 +52,7 @@
 #### https://amberelec.org/guides/getting-started
 #### https://amberelec.org/faq
 
-***
+![t](https://github.com/user-attachments/assets/bb61c157-face-4cd0-85dc-47ea3a387fa6)
 
 # ArkOS
 
@@ -65,7 +65,7 @@
 ### Wiki / Documentation / FAQ / How-To
 #### https://github.com/christianhaitian/arkos/wiki
 
-***
+![t](https://github.com/user-attachments/assets/bb61c157-face-4cd0-85dc-47ea3a387fa6)
 
 # cHAos multi panel R3xS 
 
@@ -79,7 +79,7 @@ Debug image, supports 3 different display panels, fork of AmberELEC.
 ### Wiki / Documentation / FAQ / How-To
 #### https://amberelec.org/guides/getting-started
 
-***
+![t](https://github.com/user-attachments/assets/bb61c157-face-4cd0-85dc-47ea3a387fa6)
 
 # ROCKNIX
 
@@ -93,7 +93,7 @@ Debug image, supports 3 different display panels, fork of AmberELEC.
 
 >ROCKNIX started as a fork of JELOS by a few of the former JELOS team members.
 
-*** 
+![t](https://github.com/user-attachments/assets/bb61c157-face-4cd0-85dc-47ea3a387fa6)
 
 # JELOS
 
@@ -103,7 +103,7 @@ Debug image, supports 3 different display panels, fork of AmberELEC.
 
 ROCKNIX is a continuation of JELOS.
 
-***
+![t](https://github.com/user-attachments/assets/bb61c157-face-4cd0-85dc-47ea3a387fa6)
 
 # UnofficialOS 
 
@@ -116,7 +116,8 @@ Outdated / Last Update Apr 27, 2023
 ### Wiki / Documentation / FAQ / How-To
 #### https://github.com/RetroGFX/UnofficialOS/wiki
 
-***
+![t](https://github.com/user-attachments/assets/bb61c157-face-4cd0-85dc-47ea3a387fa6)
+
 # Lakka 
 
 [<img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/76f01f24-fef7-409a-98c3-67099a5ef5e4"  width="300"  />](https://www.lakka.tv/)
@@ -127,7 +128,7 @@ Outdated / lightweight Linux distribution with RetroArch interface
 ### Wiki / Documentation / FAQ / How-To
 #### https://www.lakka.tv/doc/Home/
 
-***
+![t](https://github.com/user-attachments/assets/bb61c157-face-4cd0-85dc-47ea3a387fa6)
 
 # Xorg 
 
@@ -140,7 +141,7 @@ XFCE, LXDE and LXQT Desktop Environment on the R36S
 ### Wiki / Documentation / FAQ / How-To
 #### https://github.com/OkJacket2022/R36S-Xorg?tab=readme-ov-file#xorg-on-the-r36s
 
-***
+![t](https://github.com/user-attachments/assets/bb61c157-face-4cd0-85dc-47ea3a387fa6)
 
 # Gentoo
 
