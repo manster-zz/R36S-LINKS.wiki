@@ -129,6 +129,13 @@ Rename your original :page_facing_up:**`rk3326-r35s-linux.dtb`** to :page_facing
 
 > "device tree blob" - They indicate to the actual driver the location and type of the display hardware (and everything else in the system), because there's no automatic discovery on ARM platforms ([source](https://www.reddit.com/r/SBCGaming/comments/1e9o5nc/comment/lemam7s/?utm_source=share&utm_medium=web3x&utm_name=web3xcss&utm_term=1&utm_content=share_button))
 
+## V1 Original Screen vs V5 Panel 4
+Click on the images to get to the comparison test
+
+<a href='https://github.com/manster-zz/R36S-LINKS/wiki/V1-Original-Screen-vs-V5-Panel-4-Comparison'><img src="https://github.com/user-attachments/assets/21b141fd-84bb-47b6-848b-aad7be1041aa"  width="300"/></a>
+
+<a href='https://github.com/manster-zz/R36S-LINKS/wiki/V1-Original-Screen-vs-V5-Panel-4-Comparison'><img src="https://github.com/user-attachments/assets/a245952d-5299-4857-9c48-ffc62f621b2f"  width="300"/></a>
+
 ![t](https://github.com/user-attachments/assets/bb61c157-face-4cd0-85dc-47ea3a387fa6)
 
 # Different Colors
