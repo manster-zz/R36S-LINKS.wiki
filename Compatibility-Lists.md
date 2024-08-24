@@ -8,7 +8,7 @@
 - [Game Compatability Videos](#game-compatability-videos-)
 - [Portmaster Compatibility](#portmaster-compatibility)
 
-***
+![t](https://github.com/user-attachments/assets/bb61c157-face-4cd0-85dc-47ea3a387fa6)
 
 # SD Cards
 
@@ -40,14 +40,14 @@ The R36S has 2 microSD card slots. Users can choose between a 1 card and a 2 car
 
 * You can swap rom cards between devices that have different display panels.
 
-***
+![t](https://github.com/user-attachments/assets/bb61c157-face-4cd0-85dc-47ea3a387fa6)
 
 # WiFi Dongles
 
 ### [R3XS TF2 microSD Card and WiFi Dongle Compatibility List](https://docs.google.com/spreadsheets/d/1gWxtr-GmwWop-_qGUq022RXxK2aTLpPg9Qra68TQLI8/edit?gid=0#gid=0)
 [<img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/8ddaa6fb-a532-4335-9946-c065c97bcc73"  width="250"  />](https://docs.google.com/spreadsheets/d/1gWxtr-GmwWop-_qGUq022RXxK2aTLpPg9Qra68TQLI8/edit?gid=0#gid=0)
 
-***
+![t](https://github.com/user-attachments/assets/bb61c157-face-4cd0-85dc-47ea3a387fa6)
 
 # N64 Compatability List
 
@@ -55,14 +55,14 @@ The R36S has 2 microSD card slots. Users can choose between a 1 card and a 2 car
 > Old list from a different handheld, but R36S has the same specs as the RG351. Firmware updates may have improved compatibility with different games.
 ### https://docs.google.com/spreadsheets/d/e/2PACX-1vQrnqN-SW5xPtu9Apk9qw5jcROI4f0ibio_KxkwPKk4JK5O_I6qwBbmnxNz7FDNkZ32yplxzJjD8hu8/pubhtml#
 
-***
+![t](https://github.com/user-attachments/assets/bb61c157-face-4cd0-85dc-47ea3a387fa6)
 
 # PSP Compatability List
 > [!NOTE]  
 > Old list from a different handheld, but R36S has the same specs as the RG351. Firmware updates may have improved compatibility with different games.
 ### https://github.com/jserodio/rg351p-ppsspp-settings/wiki
 
-***
+![t](https://github.com/user-attachments/assets/bb61c157-face-4cd0-85dc-47ea3a387fa6)
 
 # Game Compatability Videos ![](https://img.shields.io/badge/YouTube-FF0000?style=flat&logo=youtube&logoColor=white)
 
@@ -281,7 +281,7 @@ The R36S has 2 microSD card slots. Users can choose between a 1 card and a 2 car
 </details>
 
 
-***
+![t](https://github.com/user-attachments/assets/bb61c157-face-4cd0-85dc-47ea3a387fa6)
 
 ### Even more tests by Jacek Rusin
 <details>
@@ -305,7 +305,7 @@ The R36S has 2 microSD card slots. Users can choose between a 1 card and a 2 car
 </details>
 </details>
 
-***
+![t](https://github.com/user-attachments/assets/bb61c157-face-4cd0-85dc-47ea3a387fa6)
 
 ### Game Compatibility Playlist - Mostly Ports (by kadeshar)
 
@@ -329,7 +329,7 @@ The R36S has 2 microSD card slots. Users can choose between a 1 card and a 2 car
 * Portal [Port][Beta]
 </details>
 
-***
+![t](https://github.com/user-attachments/assets/bb61c157-face-4cd0-85dc-47ea3a387fa6)
 
 ###  Minecraft PSP
 
@@ -337,13 +337,16 @@ The R36S has 2 microSD card slots. Users can choose between a 1 card and a 2 car
 
 ### https://www.youtube.com/watch?v=fUYQRxpeUW0
 
-***
+![t](https://github.com/user-attachments/assets/bb61c157-face-4cd0-85dc-47ea3a387fa6)
 
 # Portmaster Compatibility
 
-> A comprehensive list and reddit thread of confirmed working [PortMaster](https://portmaster.games/games.html) games.
+### Comprehensive list and reddit thread of confirmed working [PortMaster](https://portmaster.games/games.html) games
+[Portmaster Games Tested & Working on R36S ArkOS (v07042024)](https://www.reddit.com/r/R36S/comments/1e7j92p/portmaster_games_tested_working_on_r36s_arkos/)
 
-### [Portmaster Games Tested & Working on R36S ArkOS (v07042024)](https://www.reddit.com/r/R36S/comments/1e7j92p/portmaster_games_tested_working_on_r36s_arkos/)
+### Minecraft Classic clone (Classicube)
+<a href="https://www.youtube.com/watch?v=0ctSh02cp4k" target="_blank"><img src="http://img.youtube.com/vi/0ctSh02cp4k/0.jpg" 
+alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
 
 
 &nbsp;<br/>&nbsp;<br/>&nbsp;<br/>&nbsp;
