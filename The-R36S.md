@@ -8,11 +8,12 @@
 - [Different Boxes and Labels](#different-packaging---boxes---labels---sellers)
 - [Clone of a Clone of a Clone?](#clone-of-a-clone-of-a-clone)
 - [R36S Clone / Revision](#r36s-clone--revision)
+- [EmuELEC Clone](#emuelec-clone)
 - [R33S](#r33s)
 - [R35S](#r35s)
 - [More Clones or Similar Devices](#more-clones-or-similar-devices)
 
-***
+![t](https://github.com/user-attachments/assets/bb61c157-face-4cd0-85dc-47ea3a387fa6)
 
 # Overview
 
@@ -33,7 +34,7 @@
 
 [<img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/26feb2a3-7598-4223-94b0-6aebcd0cce7b"  width="600" />](https://github.com/manster-zz/R36S-LINKS/assets/876960/26feb2a3-7598-4223-94b0-6aebcd0cce7b)
 
-***
+![t](https://github.com/user-attachments/assets/bb61c157-face-4cd0-85dc-47ea3a387fa6)
 
 # Specification
 
@@ -69,7 +70,7 @@ Brand: GAME CONSOLE | GAME STATION | POCKET BOY
 
 > <sup>2</sup> needs confirmation
 
-***
+![t](https://github.com/user-attachments/assets/bb61c157-face-4cd0-85dc-47ea3a387fa6)
 
 # Reviews
 
@@ -98,8 +99,7 @@ Brand: GAME CONSOLE | GAME STATION | POCKET BOY
 > alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
 </details>
 
-
-***
+![t](https://github.com/user-attachments/assets/bb61c157-face-4cd0-85dc-47ea3a387fa6)
 
 # Different Display Panels / Screen Versions
 
@@ -122,14 +122,14 @@ Rename your original :page_facing_up:**`rk3326-r35s-linux.dtb`** to :page_facing
 * Use a different tool for flashing (Rufus, Win32DiskImager, ApplePi-Baker). balenaEtcher is not recommended
 * Flash the firmware image on a different PC
 
-***
+![t](https://github.com/user-attachments/assets/bb61c157-face-4cd0-85dc-47ea3a387fa6)
 
 ## Tool to identify your screen version (backed up .dtb file needed)
 [Which Screen Do I Have?](https://aeolusux.github.io/ArkOS-R3XS/tools/dtbIdentify.htm)
 
 > "device tree blob" - They indicate to the actual driver the location and type of the display hardware (and everything else in the system), because there's no automatic discovery on ARM platforms ([source](https://www.reddit.com/r/SBCGaming/comments/1e9o5nc/comment/lemam7s/?utm_source=share&utm_medium=web3x&utm_name=web3xcss&utm_term=1&utm_content=share_button))
 
-***
+![t](https://github.com/user-attachments/assets/bb61c157-face-4cd0-85dc-47ea3a387fa6)
 
 # Different Colors
 
@@ -149,9 +149,7 @@ Rename your original :page_facing_up:**`rk3326-r35s-linux.dtb`** to :page_facing
 |Transparent Red|<a href='https://github.com/user-attachments/assets/bad59b64-e3ec-4908-8d75-c22d156f46ba'><img src="https://github.com/user-attachments/assets/bad59b64-e3ec-4908-8d75-c22d156f46ba"  width="300"/></a>|<a href='https://www.youtube.com/watch?v=EqNoimuq59k'><img src="https://github.com/user-attachments/assets/06ad98f1-705a-47d7-8c2f-3c69c8a44cf8"  width="300"/></a>|first seen at the end of July 2024|
 | ? | <a href='https://github.com/manster-zz/R36S-LINKS/wiki/Unreleased-color'><img src="https://github.com/user-attachments/assets/0885a015-8a4e-467f-8571-e732fdbda639"  width="300"/></a> | |[unreleased color](https://github.com/manster-zz/R36S-LINKS/wiki/Unreleased-color)|
 
-
-
-***
+![t](https://github.com/user-attachments/assets/bb61c157-face-4cd0-85dc-47ea3a387fa6)
 
 # Different Packaging - Boxes - Labels - Sellers
 
@@ -193,8 +191,7 @@ Thanks to [AeolusUX (u/norucus)](https://www.reddit.com/user/norucus/) for helpi
 
 If you have a new one, or one of the missing back labels, please [share them here](https://www.reddit.com/r/R36S/comments/1dssln7/every_different_r36s_box_and_label_i_could_find/).
 
-
-***
+![t](https://github.com/user-attachments/assets/bb61c157-face-4cd0-85dc-47ea3a387fa6)
 
 # Clone of a Clone of a Clone?
 
@@ -202,7 +199,7 @@ The R36S is the successor of the R35S, which is a clone of the Powkiddy RGB20S, 
 
 [<img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/8ef2e12a-1998-4d71-bb6c-9da656fe25b6"  width="600" />](https://github.com/manster-zz/R36S-LINKS/assets/876960/8ef2e12a-1998-4d71-bb6c-9da656fe25b6)
 
-***
+![t](https://github.com/user-attachments/assets/bb61c157-face-4cd0-85dc-47ea3a387fa6)
 
 # R36S Clone / Revision
 
@@ -234,9 +231,9 @@ It's unclear where/how those clones are sold. If you look at "Data Frog R36S" li
 
 <a href='https://github.com/manster-zz/R36S-LINKS/assets/876960/dbda7b49-90be-4b74-9c1c-3c113b3e8c9d'><img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/dbda7b49-90be-4b74-9c1c-3c113b3e8c9d"  width="150" /></a>
 
-***
+![t](https://github.com/user-attachments/assets/bb61c157-face-4cd0-85dc-47ea3a387fa6)
 
-# Another Clone
+# EmuELEC Clone
 
 First spotted: 08 / 2024
 
@@ -244,9 +241,8 @@ Known differences:
 
 * Onboard storage for the OS
 * Uses the same firmware as the <a href='https://github.com/user-attachments/assets/eddc3734-34a5-4d98-b613-85b107906edd'>Gaminja/Kinhank K36</a> (EmuELEC ES V4.7)
-* ArkOS/AmberELEC not working (as of August 14, 2024)
+* ArkOS/AmberELEC not working (as of August 24, 2024)
 * Charging animation when the device is turned off
-* New? battery label/type
 
 <table>
   <tr>
@@ -257,10 +253,15 @@ Known differences:
 </table>
 
 <td><a href='https://github.com/user-attachments/assets/d9f2d04a-efd2-4383-86c8-01540c0c95de'><img src="https://github.com/user-attachments/assets/d9f2d04a-efd2-4383-86c8-01540c0c95de"  width="300" /></a></td>
+<a href='https://github.com/user-attachments/assets/ef0355ba-66f1-4f6b-813f-db860bd378ea'><img src="https://github.com/user-attachments/assets/ef0355ba-66f1-4f6b-813f-db860bd378ea"  width="300" /></a>
 
 
+Sources:
+* https://www.reddit.com/r/Handhelds/comments/1eoa25l/needing_help_from_fellow_r36s_owners_i_have_just/
+* https://www.reddit.com/r/R36S/comments/1emqh3b/new_sd_card_can_not_boot/
+* https://discord.gg/retrohandhelds
 
-***
+![t](https://github.com/user-attachments/assets/bb61c157-face-4cd0-85dc-47ea3a387fa6)
 
 # R33S
 
@@ -270,7 +271,7 @@ The [R33S](https://www.youtube.com/watch?v=ph71tLt_YUw) is basically a R36S in a
 
 [<img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/cb621606-b7a1-45d5-a9fd-74a555525b45"  width="250" />](https://www.reddit.com/r/MiyooMini/comments/18re418/r33s_vs_miyoo_mini/)
 
-***
+![t](https://github.com/user-attachments/assets/bb61c157-face-4cd0-85dc-47ea3a387fa6)
 
 # R35S
 
@@ -280,14 +281,17 @@ Predecessor of the R36S. The [R35S](https://www.youtube.com/watch?v=sM7tBkRTWUY)
 
 [<img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/7348e57e-83e6-413a-8499-c9fcfcce3a63"  width="400" />](https://github.com/manster-zz/R36S-LINKS/assets/876960/7348e57e-83e6-413a-8499-c9fcfcce3a63)
 
-***
+![t](https://github.com/user-attachments/assets/bb61c157-face-4cd0-85dc-47ea3a387fa6)
 
 # More Clones or Similar Devices
 
+***
 
 ### Handheld Devices With The Rockchp RK3326 SoC
 
 [<img src="https://manster-zz.github.io/RK3326/assets/logo.png"  width="300" />](https://manster-zz.github.io/RK3326/)
+
+***
 
 ### R40S
 
@@ -297,6 +301,8 @@ A bad [Powkiddy RGB30](https://www.youtube.com/watch?v=_x74m1lbaEU) clone.
 
 <a href='https://retrohandhelds.gg/r40s-first-impressions/'><img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/71d770be-6a13-4f48-80fa-cf6f0ef854f8"  width="300" /></a>
 
+***
+
 ### R40S Pro
 
 Release date: 07 / 2024
@@ -305,6 +311,9 @@ Exactly the same as the R36S aside from the rounded bottom. Not to confuse with 
 
 <a href='https://www.youtube.com/watch?v=EjEzKeIpPHk'><img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/24cb2351-7b46-4330-9521-4a7d74a76706"  width="300" /></a>
 <a href='https://www.youtube.com/watch?v=a77HkmPCSpU'><img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/6c32e040-6d6a-4c74-96c0-2c0ab8a07d03"  width="300" /></a>
+
+***
+
 ### R50S
 
 Release date: ? 
@@ -314,6 +323,8 @@ Release date: ?
 <a href='https://github.com/manster-zz/R36S-LINKS/assets/876960/7ad296b4-2008-40e4-8855-a89ff37d330f'><img src="https://github.com/manster-zz/R36S-LINKS/assets/876960/7ad296b4-2008-40e4-8855-a89ff37d330f"  width="300" /></a>
 
 <a href="https://www.youtube.com/watch?v=3u4qIIVUEL8" target="_blank"><img src="http://img.youtube.com/vi/3u4qIIVUEL8/0.jpg" alt="IMAGE ALT TEXT HERE" width="300" /></a>
+
+***
 
 ## O30S
 
@@ -328,6 +339,8 @@ Release date: 07 / 2024
     <td><a href='https://www.youtube.com/watch?v=ZnnaYYJaiP8'><img src="http://img.youtube.com/vi/ZnnaYYJaiP8/0.jpg"  width="300" /></a></td>
   </tr>
 </table>
+
+&nbsp;<br/>&nbsp;<br/>&nbsp;<br/>&nbsp;
 
 |:arrow_left: Previous Page: [Home](https://github.com/manster-zz/R36S-LINKS/wiki)       |              ⬆️ <a href="#page-top">Back to top</a>              |:arrow_right: Next Page: [R36S Buying Guide](https://github.com/manster-zz/R36S-LINKS/wiki/R36S-Buying-Guide)
 |---------------------------|---------------------------|---------------------------|
