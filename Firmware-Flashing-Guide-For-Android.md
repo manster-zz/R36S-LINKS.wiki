@@ -95,10 +95,14 @@ Open EtchDroid and follow the steps below.
 <table>
   <tr>
     <td><img src="https://github.com/user-attachments/assets/1ca13427-b052-47b4-a33f-8d4bc24c831c"  width="300"/></td>
+    <td><img src="https://github.com/user-attachments/assets/8d31ecc6-6417-4483-9d0b-653ab6bef0b7"  width="300"/></td>
     <td><img src="https://github.com/user-attachments/assets/707920d9-92b6-4947-a580-5340764e4757"  width="300"/></td>
     <td><img src="https://github.com/user-attachments/assets/9a9a3bc7-d86d-4aa0-95f9-95d37eae8724"  width="300"/></td>
   </tr>
 </table>
+
+
+
 
 <table>
   <tr>
