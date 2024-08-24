@@ -1,5 +1,8 @@
 <a name="page-top"></a>
 
+> [!NOTE]
+> This guide is for flashing various Linux CFW distributions using an android device instead of needing a pc.
+
 <sup>Tested on Huawei P30 Pro</sup>
 
 ## Hardware needed
