@@ -3,6 +3,7 @@
 #### 24.08.2024
 * added [Minecraft Classic clone (Classicube)](https://www.youtube.com/watch?v=0ctSh02cp4k) video to the Compatibility page
 * testing new horizontal line to divide sections on a few pages
+* added [V1 Original Screen vs V5 Panel 4 Comparison](https://github.com/manster-zz/R36S-LINKS/wiki/V1-Original-Screen-vs-V5-Panel-4-Comparison#page-top)
 
 #### 23.08.2024
 * added page navigation to all sites
