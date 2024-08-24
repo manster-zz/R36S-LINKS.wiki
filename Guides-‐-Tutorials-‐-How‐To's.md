@@ -20,6 +20,10 @@ The :page_facing_up:**`rk3326-r35s-linux.dtb`** from the :file_folder:BOOT parti
 > [!IMPORTANT]
 > There are at least 5 different screen / display panel versions for the R36S that often cause problems ([black screen issue](https://github.com/manster-zz/R36S-LINKS/wiki/Problems-and-Troubleshooting#black-screen)) within the firmware flashing/install process.
 
+## I don't have rk3326-r35s-linux.dtb on my SD card
+
+If your dtb file is rk3326-evb-lp3-v12-linux.dtb, you got the [EmuELEC clone](https://github.com/manster-zz/R36S-LINKS/wiki/The-R36S#emuelec-clone) that is not compatible with ArkOS/AmberELEC.
+
 ![t](https://github.com/user-attachments/assets/bb61c157-face-4cd0-85dc-47ea3a387fa6)
 
 # Change the stock SD card
