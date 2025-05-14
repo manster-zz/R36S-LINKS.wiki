@@ -1,9 +1,11 @@
 > [!IMPORTANT]
-> Wiki moved to [Miraheze](https://handhelds.miraheze.org/wiki/R36S_Handheld_Wiki) due to some problems with GitHub. New content and updates will only be on the new site. Will leave this here as a backup (last changes on August 24, 2024).
+> Wiki moved to the [Handhelds Wiki](https://handhelds.wiki/R36S_Handheld_Wiki). Will leave this here as a backup (last changes on August 24, 2024).
 
-# [Link to the new R36S Handheld Wiki](https://handhelds.miraheze.org/wiki/R36S_Handheld_Wiki)
+# [Link to the new R36S Handheld Wiki](https://handhelds.wiki/R36S_Guides_%E2%80%90_Tutorials_%E2%80%90_How%E2%80%90To%27s)
 
 ***
+<details>
+<summary>CLICK HERE TO EXPAND</summary>
 <a name="page-top"></a>
 
 # Table of Contents
@@ -138,3 +140,4 @@ alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
 
 |:arrow_left: Previous Page: [R36S Buying Guide](https://github.com/manster-zz/R36S-LINKS/wiki/R36S-Buying-Guide)       |⬆️ <a href="#page-top">Back to top</a>|:arrow_right: Next Page: [Custom Firmware ‐ Operating System](https://github.com/manster-zz/R36S-LINKS/wiki/Custom-Firmware-%E2%80%90-Operating-System-(OS))
 |---------------------------|---------------------------|---------------------------|
+</details>
