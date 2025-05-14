@@ -1,9 +1,13 @@
 > [!IMPORTANT]
-> Wiki moved to [Miraheze](https://handhelds.miraheze.org/wiki/R36S_Handheld_Wiki) due to some problems with GitHub. New content and updates will only be on the new site. Will leave this here as a backup (last changes on August 24, 2024).
+> Wiki moved to the [Handhelds Wiki](https://handhelds.wiki/R36S_Handheld_Wiki). 
 
-# [Link to the new R36S Handheld Wiki](https://handhelds.miraheze.org/wiki/R36S_Handheld_Wiki)
+# [Link to the new R36S Handheld Wiki](https://handhelds.wiki/R36S_Buying_Guide)
 
 ***
+
+Will leave this here as a backup (last changes on August 24, 2024):
+<details>
+<summary>CLICK HERE TO EXPAND</summary>
 <a name="page-top"></a>
 # Where to buy
 The cheapest prices are on AliExpress. Only downside there is the delivery time (up to 2 weeks).
@@ -297,3 +301,5 @@ More details at the [Storage Cases ‐ Bags](https://github.com/manster-zz/R36S-
 
 |:arrow_left: Previous Page: <a href='https://github.com/manster-zz/R36S-LINKS/wiki/The-R36S'>The R36S</a>       |              ⬆️ <a href="#page-top">Back to top</a>              |:arrow_right: Next Page: [Guides ‐ Tutorials ‐ How‐To's](https://github.com/manster-zz/R36S-LINKS/wiki/Guides-%E2%80%90-Tutorials-%E2%80%90-How%E2%80%90To's)
 |---------------------------|---------------------------|---------------------------|
+
+</details>
