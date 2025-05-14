@@ -1,9 +1,11 @@
 > [!IMPORTANT]
-> Wiki moved to [Miraheze](https://handhelds.miraheze.org/wiki/R36S_Handheld_Wiki) due to some problems with GitHub. New content and updates will only be on the new site. Will leave this here as a backup (last changes on August 24, 2024).
+> Wiki moved to the [Handhelds Wiki](https://handhelds.wiki/R36S_Handheld_Wiki). Will leave this here as a backup (last changes on August 24, 2024).
 
-# [Link to the new R36S Handheld Wiki](https://handhelds.miraheze.org/wiki/R36S_Handheld_Wiki)
+# [Link to the new R36S Handheld Wiki](https://handhelds.wiki/R36S_Custom_Firmware)
 
 ***
+<details>
+<summary>CLICK HERE TO EXPAND</summary>
 <a name="page-top"></a>
 # Table of Contents
 - [ArkOS Community Maintained Image](#arkos-community-maintained-image)
@@ -161,3 +163,4 @@ XFCE, LXDE and LXQT Desktop Environment on the R36S
 
 |:arrow_left: Previous Page: [Guides ‐ Tutorials ‐ How‐To's](https://github.com/manster-zz/R36S-LINKS/wiki/Guides-%E2%80%90-Tutorials-%E2%80%90-How%E2%80%90To's)       |              ⬆️ <a href="#page-top">Back to top</a>              |:arrow_right: Next Page: [Hotkeys](https://github.com/manster-zz/R36S-LINKS/wiki/Hotkeys)
 |---------------------------|---------------------------|---------------------------|
+</details>
