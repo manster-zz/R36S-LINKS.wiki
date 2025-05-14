@@ -1,9 +1,13 @@
 > [!IMPORTANT]
-> Wiki moved to [Miraheze](https://handhelds.miraheze.org/wiki/R36S_Handheld_Wiki) due to some problems with GitHub. New content and updates will only be on the new site. Will leave this here as a backup (last changes on August 24, 2024).
+> Wiki moved to the [Handhelds Wiki](https://handhelds.wiki/R36S_Handheld_Wiki). 
 
-# [Link to the new R36S Handheld Wiki](https://handhelds.miraheze.org/wiki/R36S_Handheld_Wiki)
+# [Link to the new R36S Handheld Wiki](https://handhelds.wiki/R36S_Hardware_Modifications)
 
 ***
+Will leave this here as a backup (last changes on August 24, 2024):
+<details>
+<summary>CLICK HERE TO EXPAND</summary>
+
 <a name="page-top"></a>
 # Table of Contents
 - [Shoulder Buttons / Noise Reduction](#shoulder-buttons--noise-reduction)
@@ -230,4 +234,5 @@ Download Template Here:
 
 |:arrow_left: Previous Page: [Advanced Guides ‐ Tutorials](https://github.com/manster-zz/R36S-LINKS/wiki/Advanced-Guides-%E2%80%90-Tutorials-%E2%80%90-How%E2%80%90To's)       |              ⬆️ <a href="#page-top">Back to top</a>              |:arrow_right: Next Page: [Problems and Troubleshooting](https://github.com/manster-zz/R36S-LINKS/wiki/Problems-and-Troubleshooting) 
 |---------------------------|---------------------------|---------------------------|
+</details>
 
