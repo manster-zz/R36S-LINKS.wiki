@@ -1,9 +1,13 @@
 > [!IMPORTANT]
-> Wiki moved to [Miraheze](https://handhelds.miraheze.org/wiki/R36S_Handheld_Wiki) due to some problems with GitHub. New content and updates will only be on the new site. Will leave this here as a backup (last changes on August 24, 2024).
+> Wiki moved to the [Handhelds Wiki](https://handhelds.wiki/R36S_Handheld_Wiki). 
 
-# [Link to the new R36S Handheld Wiki](https://handhelds.miraheze.org/wiki/R36S_Handheld_Wiki)
+# [Link to the new R36S Handheld Wiki](https://handhelds.wiki/R36S_Advanced_Guides_%E2%80%90_Tutorials)
 
 ***
+Will leave this here as a backup (last changes on August 24, 2024):
+<details>
+<summary>CLICK HERE TO EXPAND</summary>
+
 <a name="page-top"></a>
 # Table of Contents
 - [General Guides](#general-guides)
@@ -100,3 +104,4 @@ Thanks to No-Anywhere-8127 for this tip!
 
 |:arrow_left: Previous Page: [Themes, Bootlogos, Loading Screens](https://github.com/manster-zz/R36S-LINKS/wiki/Themes,-Bootlogos-and-Loading-Screens)       |              ⬆️ <a href="#page-top">Back to top</a>              |:arrow_right: Next Page: [Hardware Modifications](https://github.com/manster-zz/R36S-LINKS/wiki/Hardware-Modifications)
 |---------------------------|---------------------------|---------------------------|
+</details>
